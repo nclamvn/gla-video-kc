@@ -1,0 +1,14 @@
+Số câu: 849; số KC có câu: 283/283
+Lỗi chặn: 0
+Cảnh báo (độ phủ mã lỗi, độ dài): 1
+  TH_01_SO_TRU100_KN: chưa có phương án sai cho L2 (Ở mỗi cột lấy số lớn trừ số bé bất kể trên dưới)
+Số câu có biểu thức tính lại đáp án: 536/849
+Tự kiểm răng (làm hỏng bản sao, máy phải bắt):
+  CẮN: đáp án sai
+  CẮN: mã lỗi không tồn tại
+  CẮN: ký tự cấm
+  CẮN: kiến thức lớp trên (thập phân ở lớp 1)
+  CẮN: phương án trùng
+  CẮN: thiếu câu của một KC
+  CẮN: phương án sai bằng giá trị đúng
+  CẮN: xoá biểu thức tính lại

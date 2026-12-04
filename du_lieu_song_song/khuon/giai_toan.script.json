@@ -1,0 +1,280 @@
+{
+ "video_id": "TH_04_SO_BAITOAN_TONG_HIEU__KN",
+ "kc": "TH_04_SO_BAITOAN_TONG_HIEU",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "giai_toan",
+ "tieu_de": "Tìm hai số khi biết tổng và hiệu",
+ "chip": "Tổng và hiệu",
+ "ten_tep": "giai_toan",
+ "yccd": "Giải quyết được bài toán có đến hai hoặc ba bước tính liên quan đến tìm hai số khi biết tổng và hiệu của hai số đó.",
+ "muc_tieu": "Sau video, học sinh dùng sơ đồ đoạn thẳng tìm được hai số khi biết tổng và hiệu của chúng.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "cau_chuyen",
+   "loi_doc": "Mai và Tũn có tất cả năm mươi quyển truyện. Mai có nhiều hơn Tũn mười quyển. Hỏi mỗi bạn có bao nhiêu quyển?",
+   "hinh": "Mai và Tũn; thẻ tóm tắt hiện từng dòng.",
+   "chu": "Tóm tắt bài toán",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "so_do_doan",
+     "kieu": "tom_tat",
+     "dong": [
+      "Tổng: 50 quyển",
+      "Mai hơn Tũn: 10 quyển",
+      "Mai: ? quyển, Tũn: ? quyển"
+     ],
+     "o": [
+      160,
+      280,
+      1000,
+      300
+     ],
+     "luc_ve": 0.4,
+     "at": 0.4
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv_trai",
+     "co": 1.0,
+     "luc": 0,
+     "quay": false
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "so_do",
+   "loi_doc": "Vẽ sơ đồ: đoạn của Mai dài hơn đoạn của Tũn một phần, phần đó là mười quyển. Cả hai đoạn là năm mươi quyển.",
+   "hinh": "Sơ đồ đoạn thẳng, phần hơn tô cam, ngoặc tổng bên phải.",
+   "chu": "Sơ đồ đoạn thẳng",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "so_do_doan",
+     "lon": 30,
+     "be": 20,
+     "ten": [
+      "Mai",
+      "Tũn"
+     ],
+     "hieu": true,
+     "tong": true,
+     "nhan_hieu": "10 quyển",
+     "nhan_tong": "50 quyển",
+     "luc_hieu": "@phần đó",
+     "luc_tong": "@cả hai đoạn",
+     "o": [
+      110,
+      220,
+      1380,
+      640
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "vi_sao",
+   "loi_doc": "Bớt phần hơn của Mai đi thì hai đoạn bằng nhau, mỗi đoạn là số truyện của Tũn. Năm mươi trừ mười còn bốn mươi.",
+   "hinh": "Phần cam mờ đi, hai đoạn bằng nhau; ngoặc dưới ghi Tũn.",
+   "chu": "Bớt phần hơn: hai đoạn bằng nhau",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "so_do_doan",
+     "lon": 30,
+     "be": 20,
+     "ten": [
+      "Mai",
+      "Tũn"
+     ],
+     "hieu": true,
+     "tong": true,
+     "nhan_hieu": "10 quyển",
+     "nhan_tong": "50 quyển",
+     "luc_ve": -5,
+     "luc_hieu": -5,
+     "luc_tong": -5,
+     "bot_hieu": {},
+     "luc_bot_hieu": "@bớt phần hơn",
+     "nhan_be": "Tũn",
+     "o": [
+      110,
+      220,
+      1380,
+      560
+     ]
+    },
+    {
+     "loai": "chu",
+     "s": "50 − 10 = 40",
+     "kieu": "dung",
+     "o": [
+      110,
+      790,
+      1380,
+      140
+     ],
+     "luc": "@năm mươi trừ mười",
+     "co": 56
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "tinh",
+   "loi_doc": "Số truyện của Tũn là bốn mươi chia hai, bằng hai mươi quyển. Số truyện của Mai là hai mươi cộng mười, bằng ba mươi quyển.",
+   "hinh": "Hai dòng phép tính hiện lần lượt, đáp số.",
+   "chu": "Tũn 20 quyển, Mai 30 quyển",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Tũn: 40 : 2 = 20 (quyển)",
+     "kieu": "bang",
+     "o": [
+      110,
+      300,
+      1340,
+      180
+     ],
+     "luc": 0,
+     "co": 64
+    },
+    {
+     "loai": "chu",
+     "s": "Mai: 20 + 10 = 30 (quyển)",
+     "kieu": "bang",
+     "o": [
+      110,
+      560,
+      1340,
+      180
+     ],
+     "luc": "@số truyện của mai",
+     "co": 64
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "hoan_ho",
+     "bieu_cam": "cuoi",
+     "o": "nv",
+     "co": 1.15,
+     "luc": "@bằng ba mươi",
+     "quay": true
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Nhớ nhé: số bé bằng tổng trừ hiệu rồi chia hai. Số lớn bằng số bé cộng hiệu.",
+   "hinh": "Thẻ chốt hai dòng.",
+   "chu": "Số bé = (tổng − hiệu) : 2",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Số bé = (tổng − hiệu) : 2",
+     "kieu": "chot",
+     "o": [
+      110,
+      300,
+      1340,
+      200
+     ],
+     "luc": 0
+    },
+    {
+     "loai": "chu",
+     "s": "Số lớn = số bé + hiệu",
+     "kieu": "dung",
+     "o": [
+      110,
+      580,
+      1340,
+      180
+     ],
+     "luc": "@số lớn"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: hai túi có tất cả ba mươi quả cam, túi to nhiều hơn túi nhỏ sáu quả. Túi to có mấy quả?",
+   "hinh": "Thẻ tóm tắt câu hỏi; đồng hồ cát, đếm 3-2-1.",
+   "chu": "Túi to có mấy quả?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "so_do_doan",
+     "kieu": "tom_tat",
+     "dong": [
+      "Tổng: 30 quả",
+      "Túi to hơn: 6 quả",
+      "Túi to: ? quả"
+     ],
+     "o": [
+      160,
+      300,
+      1000,
+      300
+     ]
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Hai túi có tất cả ba mươi quả cam, túi to nhiều hơn túi nhỏ sáu quả. Túi to có mấy quả?",
+  "lang_s": 3,
+  "dap_an": "18 quả",
+  "giai": "Mười tám quả. Túi nhỏ: ba mươi trừ sáu, chia hai, được mười hai; túi to: mười hai cộng sáu bằng mười tám.",
+  "phuong_an": [
+   {
+    "text": "18 quả",
+    "ma_loi": null
+   },
+   {
+    "text": "15 quả",
+    "ma_loi": "L1"
+   },
+   {
+    "text": "6 quả",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Số bé = (tổng − hiệu) : 2",
+ "ghi_chu": "Kịch bản mẫu nhánh C2 để thử bộ hình vẽ của khuôn; chưa qua duyệt."
+}

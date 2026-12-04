@@ -1,0 +1,100 @@
+{
+ "video_id": "TH_04_SO_PS_RUTGON_L4__KN",
+ "kc": "TH_04_SO_PS_RUTGON_L4",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "quy_trinh_tinh",
+ "tieu_de": "Rút gọn phân số",
+ "yccd": "Thực hiện được việc rút gọn phân số trong những trường hợp đơn giản.",
+ "muc_tieu": "Học sinh rút gọn được phân số đơn giản về phân số tối giản bằng cách chia cả tử và mẫu cho cùng một số.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Bà nội cắt bánh chưng thành tám phần bằng nhau. Tũn ăn bốn phần, tức là bốn phần tám chiếc bánh. Có cách nói gọn hơn không?",
+   "hinh": "Bánh chưng 8 phần đều, Tũn đã ăn 4 phần, má phồng. Thẻ 4/8 cạnh bánh.",
+   "chu": "Tũn ăn 4/8 chiếc bánh",
+   "vat": {
+    "phan": 8,
+    "to_mau": 4
+   },
+   "lang_s": 0
+  },
+  {
+   "id": 2,
+   "nhip": "mo_hinh",
+   "loi_doc": "Nhìn bánh: bốn phần Tũn ăn chiếm đúng một nửa chiếc bánh. Vậy bốn phần tám bằng một phần hai.",
+   "hinh": "Đường kẻ chia bánh làm đôi; nửa đã ăn trùng đúng 4 phần. Dấu bằng giữa 4/8 và 1/2.",
+   "chu": "4/8 = 1/2",
+   "vat": {
+    "phan": 8,
+    "to_mau": 4
+   },
+   "lang_s": 0
+  },
+  {
+   "id": 3,
+   "nhip": "tung_buoc",
+   "loi_doc": "Rút gọn là chia cả tử số và mẫu số cho cùng một số. Bốn và tám cùng chia hết cho hai, được hai phần tư. Hai và bốn lại cùng chia hết cho hai, được một phần hai.",
+   "hinh": "Chuỗi thẻ 4/8 → 2/4 → 1/2, mỗi mũi tên có nhãn \":2\" ở cả tử và mẫu. Bánh gom dần 8 → 4 → 2 phần.",
+   "chu": "4/8 = 2/4 = 1/2",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 4,
+   "nhip": "thu_lai",
+   "loi_doc": "Một và hai không còn cùng chia hết cho số nào lớn hơn một, nên một phần hai là phân số tối giản. Muốn nhanh hơn, có thể chia ngay cả tử và mẫu cho bốn.",
+   "hinh": "Thẻ 1/2 có nhãn \"tối giản\". Đường tắt 4/8 → 1/2 với nhãn \":4\".",
+   "chu": "Tối giản: không chia tiếp được",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Rút gọn: chia cả tử số và mẫu số cho cùng một số, đến khi được phân số tối giản.",
+   "hinh": "Thẻ tóm tắt: hai mũi tên cùng \":\" trên và dưới, đích là chữ \"tối giản\".",
+   "chu": "Cùng chia tử và mẫu, đến khi tối giản",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: rút gọn sáu phần mười hai, ta được phân số tối giản nào?",
+   "hinh": "Thẻ 6/12, Mai cầm bút chờ. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Rút gọn 6/12",
+   "vat": {},
+   "lang_s": 3
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Rút gọn sáu phần mười hai được phân số tối giản nào?",
+  "lang_s": 3,
+  "dap_an": "1/2",
+  "giai": "Một phần hai. Sáu và mười hai cùng chia hết cho sáu: sáu chia sáu bằng một, mười hai chia sáu bằng hai.",
+  "phuong_an": [
+   {
+    "text": "1/2",
+    "ma_loi": null
+   },
+   {
+    "text": "3/4",
+    "ma_loi": "L1"
+   },
+   {
+    "text": "3/6",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Cùng chia tử và mẫu, đến khi tối giản"
+}

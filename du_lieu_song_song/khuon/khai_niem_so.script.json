@@ -1,0 +1,334 @@
+{
+ "video_id": "TH_01_SO_CHUC_DONVI__KN",
+ "kc": "TH_01_SO_CHUC_DONVI",
+ "lop": 1,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "khai_niem_so",
+ "tieu_de": "Chục và đơn vị",
+ "chip": "Chục và đơn vị",
+ "ten_tep": "khai_niem_so",
+ "yccd": "Nhận biết được chục và đơn vị, số tròn chục.",
+ "muc_tieu": "Sau video, học sinh đếm được số que theo chục và đơn vị, đọc và viết được số tròn chục.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Bà nội đưa Tũn một nắm que tính và hỏi: có tất cả bao nhiêu que? Đếm từng que một thì vừa lâu vừa dễ nhầm.",
+   "hinh": "Bà đưa nắm que; Tũn băn khoăn đứng cạnh 13 que rời.",
+   "chu": "Có bao nhiêu que tính?",
+   "vat": {
+    "que": 13
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Có bao nhiêu que tính?",
+     "kieu": "bang",
+     "o": "tren",
+     "luc": 0
+    },
+    {
+     "loai": "que_tinh",
+     "le": 13,
+     "o": [
+      430,
+      250,
+      1040,
+      640
+     ],
+     "luc": 0.3
+    },
+    {
+     "loai": "nv",
+     "ai": "ba",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv_trai",
+     "co": 1.0,
+     "luc": 0,
+     "quay": false
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "doi": [
+      [
+       "@dễ nhầm",
+       "om",
+       "met"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "vat_that",
+   "loi_doc": "Mình đếm đủ mười que rồi buộc lại thành một bó. Một bó mười que gọi là một chục.",
+   "hinh": "Mười que dồn lại, buộc dây cam thành một bó.",
+   "chu": "Mười que là một chục",
+   "vat": {
+    "bo": 1,
+    "le": 3
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "que_tinh",
+     "le": 13,
+     "o": [
+      110,
+      250,
+      1340,
+      640
+     ],
+     "luc": 0,
+     "luc_buoc": "@buộc lại"
+    },
+    {
+     "loai": "chu",
+     "s": "Mười que là một chục",
+     "kieu": "dung",
+     "o": "tren",
+     "luc": "@gọi là"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "chi",
+     "bieu_cam": "ngac_nhien",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "doi": [
+      [
+       "@gọi là",
+       "like",
+       "cuoi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "goi_ten",
+   "loi_doc": "Một bó là một chục, ba que lẻ là ba đơn vị. Một chục và ba đơn vị là mười ba.",
+   "hinh": "Bó và que lẻ có nhãn; bảng chục – đơn vị điền 1 và 3.",
+   "chu": "1 chục 3 đơn vị: 13",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "que_tinh",
+     "bo": 1,
+     "le": 3,
+     "label": true,
+     "o": [
+      110,
+      230,
+      760,
+      600
+     ]
+    },
+    {
+     "loai": "bang_gtcs",
+     "rows": [
+      [
+       1,
+       3
+      ]
+     ],
+     "o": [
+      930,
+      330,
+      520,
+      300
+     ],
+     "luc": "@một chục và",
+     "at": [
+      0.4,
+      1.0
+     ]
+    },
+    {
+     "loai": "chu",
+     "s": "Mười ba",
+     "kieu": "dung",
+     "o": [
+      930,
+      680,
+      520,
+      140
+     ],
+     "luc": "@là mười ba"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "doi_bieu_dien",
+   "loi_doc": "Bốn bó là bốn chục, ta viết bốn mươi. Trên tia số, bốn mươi nằm sau ba mươi và trước năm mươi.",
+   "hinh": "Bốn bó sáng lần lượt 10, 20, 30, 40; tia số 0–100 đánh dấu 40.",
+   "chu": "4 chục = 40",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "que_tinh",
+     "bo": 4,
+     "o": [
+      110,
+      160,
+      1340,
+      470
+     ],
+     "luc_dem": 0.2
+    },
+    {
+     "loai": "tia_so",
+     "start": 0,
+     "end": 100,
+     "step": 10,
+     "o": [
+      160,
+      640,
+      1300,
+      260
+     ],
+     "luc": "@trên tia số",
+     "marks": [
+      {
+       "v": 40,
+       "col": "acc",
+       "label": "40",
+       "at": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Nhớ nhé: mười đơn vị là một chục. Số tròn chục có chữ số không ở hàng đơn vị.",
+   "hinh": "Thẻ chốt; bảng chục – đơn vị: 4 | 0, ô đơn vị sáng.",
+   "chu": "Mười đơn vị là một chục",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Mười đơn vị là một chục",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": 0
+    },
+    {
+     "loai": "bang_gtcs",
+     "rows": [
+      [
+       4,
+       0
+      ]
+     ],
+     "highlight": 1,
+     "o": [
+      400,
+      380,
+      700,
+      300
+     ],
+     "luc": 0.8
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "like",
+     "bieu_cam": "cuoi",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: Mai có hai bó que tính, mỗi bó mười que. Mai có tất cả bao nhiêu que tính?",
+   "hinh": "Hai bó que; thẻ câu hỏi; đồng hồ cát, đếm 3-2-1.",
+   "chu": "Hai bó là bao nhiêu que?",
+   "vat": {
+    "bo": 2
+   },
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "que_tinh",
+     "bo": 2,
+     "o": [
+      110,
+      250,
+      560,
+      520
+     ]
+    },
+    {
+     "loai": "cau_hoi",
+     "s": "2 bó = ? que",
+     "o": [
+      640,
+      300,
+      700,
+      400
+     ],
+     "luc": 0.4
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": "nv_trai",
+     "co": 1.0,
+     "luc": 0,
+     "quay": false
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Hai bó que tính, mỗi bó mười que. Có tất cả bao nhiêu que?",
+  "lang_s": 3,
+  "dap_an": "20",
+  "giai": "Hai mươi que. Mỗi bó là một chục; hai bó là hai chục, hai chục là hai mươi que tính.",
+  "phuong_an": [
+   {
+    "text": "20",
+    "ma_loi": null
+   },
+   {
+    "text": "2",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Mười đơn vị là một chục",
+ "ghi_chu": "Kịch bản mẫu nhánh C2 để thử bộ hình vẽ của khuôn; chưa qua duyệt."
+}

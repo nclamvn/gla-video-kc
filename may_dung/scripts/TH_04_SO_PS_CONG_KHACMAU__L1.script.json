@@ -1,0 +1,327 @@
+{
+ "video_id": "TH_04_SO_PS_CONG_KHACMAU__L1",
+ "kc": "TH_04_SO_PS_CONG_KHACMAU",
+ "lop": 4,
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Cộng tử với tử, mẫu với mẫu",
+ "khuon": "video_loi",
+ "tieu_de": "Lỗi hay gặp: Cộng tử với tử, mẫu với mẫu",
+ "yccd": "Thực hiện được phép cộng hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại.",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Cộng tử với tử, mẫu với mẫu\".",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "thay_loi",
+   "loi_doc": "Tũn tính một phần hai cộng một phần tư: cộng tử được hai, cộng mẫu được sáu. Tũn viết hai phần sáu.",
+   "hinh": "Tũn viết 1/2 + 1/4 = 2/6, mũi tên cộng ở cả tử và mẫu.",
+   "chu": "1/2 + 1/4 = 2/6 ?",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "1/2 + 1/4 = 2/6",
+     "o": [
+      250,
+      230,
+      980,
+      520
+     ],
+     "luc": 0.2,
+     "co": 120,
+     "the": true,
+     "sai": true,
+     "luc_kq": "@cộng tử",
+     "cung": "tu_mau:+",
+     "luc_cung": "@cộng tử",
+     "luc_cung2": "@cộng mẫu"
+    },
+    {
+     "loai": "hoi",
+     "o": [
+      1050,
+      240,
+      200,
+      200
+     ],
+     "luc": "@viết hai phần sáu+0.6",
+     "co": 0.55
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "chi",
+     "bieu_cam": "cuoi",
+     "o": [
+      1320,
+      300,
+      400,
+      665
+     ],
+     "co": 1.75,
+     "luc": 0,
+     "quay": true,
+     "seed": 1,
+     "doi": [
+      [
+       "@tũn viết",
+       "like",
+       "venh"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "kiem_hinh",
+   "loi_doc": "Trên hình: riêng một phần hai đã là nửa cái bánh. Còn hai phần sáu chưa tới nửa. Cộng thêm mà lại nhỏ đi, vô lý.",
+   "hinh": "Hai bánh: nửa bánh sáng (1/2) cạnh bánh 6 phần sáng 2 phần. Nửa bánh to hơn.",
+   "chu": "Cộng thêm mà lại nhỏ đi?",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "banh",
+     "n": 2,
+     "to": 1,
+     "o": "trai_t",
+     "luc": "@một phần hai",
+     "nhan": "1/2"
+    },
+    {
+     "loai": "banh",
+     "n": 6,
+     "to": 2,
+     "o": "phai_t",
+     "luc": "@hai phần sáu",
+     "nhan": "2/6",
+     "mau_nhan": "cam",
+     "nua": true,
+     "luc_nua": "@chưa tới nửa"
+    },
+    {
+     "loai": "chu",
+     "s": "Cộng thêm mà lại nhỏ đi?",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@cộng thêm"
+    },
+    {
+     "loai": "hoi",
+     "o": [
+      790,
+      430,
+      200,
+      200
+     ],
+     "luc": "@vô lý",
+     "co": 0.8
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "ngac_nhien",
+     "o": [
+      1490,
+      300,
+      400,
+      665
+     ],
+     "co": 1.25,
+     "luc": 0,
+     "quay": true,
+     "seed": 1,
+     "doi": [
+      [
+       "@cộng thêm",
+       null,
+       "bankhoan"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "cach_dung",
+   "loi_doc": "Quy đồng trước: một phần hai bằng hai phần tư. Rồi cộng tử, giữ mẫu: hai phần tư cộng một phần tư bằng ba phần tư.",
+   "hinh": "Nửa bánh cắt thành 2 phần tư, thêm 1 phần tư: 3 phần tư sáng. Thẻ 2/4 + 1/4 = 3/4.",
+   "chu": "2/4 + 1/4 = 3/4",
+   "vat": {
+    "phan": 4,
+    "to_mau": 3
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Quy đồng trước",
+     "kieu": "bang",
+     "o": "tren",
+     "luc": "dau"
+    },
+    {
+     "loai": "banh",
+     "n": 2,
+     "to": 1,
+     "o": [
+      230,
+      240,
+      740,
+      700
+     ],
+     "luc": 0.1,
+     "cat": 2,
+     "luc_cat": "@bằng hai phần tư-0.6",
+     "them": 1,
+     "luc_them": "@cộng một phần tư"
+    },
+    {
+     "loai": "bt",
+     "s": "1/2 = 2/4",
+     "o": [
+      880,
+      280,
+      760,
+      420
+     ],
+     "luc": "@một phần hai bằng",
+     "co": 120,
+     "cam": [
+      2
+     ],
+     "thay": [
+      [
+       "@hai phần tư cộng",
+       "2/4 + 1/4 = 3/4",
+       {
+        "cam": [
+         0
+        ],
+        "xanh": [
+         2
+        ]
+       }
+      ]
+     ],
+     "dung": true
+    },
+    {
+     "loai": "chu",
+     "s": "giữ mẫu số 4",
+     "kieu": "dung",
+     "o": [
+      900,
+      690,
+      720,
+      120
+     ],
+     "luc": "@bằng ba phần tư"
+    },
+    {
+     "loai": "dung_roi",
+     "o": [
+      1660,
+      250,
+      160,
+      160
+     ],
+     "luc": "@bằng ba phần tư+0.4"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "dung",
+     "bieu_cam": "vui",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 1,
+     "doi": [
+      [
+       "@bằng ba phần tư",
+       "like",
+       "cuoi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "cau_hoi",
+   "loi_doc": "Nhớ nhé: quy đồng trước, cộng tử sau. Đố con: một phần ba cộng một phần sáu bằng bao nhiêu?",
+   "hinh": "Thẻ 1/3 + 1/6 = ?. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Quy đồng trước, cộng tử sau",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Quy đồng trước, cộng tử sau",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": "dau"
+    },
+    {
+     "loai": "cau_hoi",
+     "s": "1/3 + 1/6 = ?",
+     "chu": null,
+     "o": "hoi",
+     "luc": "@đố con"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 2
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Một phần ba cộng một phần sáu bằng bao nhiêu?",
+  "lang_s": 3,
+  "dap_an": "3/6",
+  "giai": "Ba phần sáu, tức là một phần hai. Một phần ba bằng hai phần sáu; cộng một phần sáu được ba phần sáu.",
+  "phuong_an": [
+   {
+    "text": "3/6",
+    "ma_loi": null
+   },
+   {
+    "text": "2/9",
+    "ma_loi": "L1"
+   },
+   {
+    "text": "2/6",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Quy đồng trước, cộng tử sau"
+}

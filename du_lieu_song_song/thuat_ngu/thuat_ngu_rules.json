@@ -1,0 +1,971 @@
+{
+ "_doc": "Luật thuật ngữ cho kịch bản video Toán tiểu học. Áp vào: tieu_de, canh[].loi_doc, canh[].chu, canh[].hinh, cau_hoi.hoi/giai/phuong_an, chot. Khớp không phân biệt hoa thường, theo ranh giới từ. muc: loi = chặn; canh_bao = phải xem lại; goi_y = thông tin.",
+ "phien_ban": "1.0 (04/12/2026)",
+ "cam_tieu_hoc": [
+  {
+   "mau": "số nguyên",
+   "thay": null,
+   "ly_do": "Nội dung lớp 6.",
+   "muc": "loi"
+  },
+  {
+   "mau": "số âm",
+   "thay": null,
+   "ly_do": "Nội dung lớp 6.",
+   "muc": "loi"
+  },
+  {
+   "mau": "số hữu tỉ",
+   "thay": null,
+   "ly_do": "Nội dung lớp 7.",
+   "muc": "loi"
+  },
+  {
+   "mau": "(ẩn số|phương trình)",
+   "thay": "thành phần chưa biết",
+   "ly_do": "Thuật ngữ trung học.",
+   "muc": "loi"
+  },
+  {
+   "mau": "(lũy|luỹ) thừa",
+   "thay": null,
+   "ly_do": "Nội dung lớp 6.",
+   "muc": "loi"
+  },
+  {
+   "mau": "(ước chung( lớn nhất)?|bội chung( nhỏ nhất)?|ƯCLN|BCNN)",
+   "thay": null,
+   "ly_do": "Nội dung lớp 6; SGK lớp 4 không dùng khi rút gọn, quy đồng.",
+   "muc": "loi"
+  },
+  {
+   "mau": "mẫu số chung nhỏ nhất",
+   "thay": "mẫu số chung",
+   "ly_do": "Tiểu học không dùng; lớp 5 lấy mẫu số chung là tích hai mẫu số.",
+   "muc": "loi"
+  },
+  {
+   "mau": "tập hợp",
+   "thay": null,
+   "ly_do": "Nội dung lớp 6.",
+   "muc": "loi"
+  },
+  {
+   "mau": "dấu hiệu chia hết",
+   "thay": null,
+   "ly_do": "CT 2018 chuyển lên lớp 6 (Toán 6 KNTT Bài 9).",
+   "muc": "loi"
+  },
+  {
+   "mau": "tia(?! số)",
+   "thay": null,
+   "ly_do": "\"Tia\" là hình học lớp 6; tiểu học chỉ có \"tia số\".",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(góc đối đỉnh|đường trung trực|cạnh huyền|căn bậc hai)",
+   "thay": null,
+   "ly_do": "Thuật ngữ trung học.",
+   "muc": "loi"
+  },
+  {
+   "mau": "tỉ lệ (thuận|nghịch)",
+   "thay": "quan hệ phụ thuộc",
+   "ly_do": "CT 2018 tiểu học dùng \"quan hệ phụ thuộc trực tiếp\".",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "tam giác cân",
+   "thay": null,
+   "ly_do": "Không có trong YCCĐ tiểu học (lớp 5 chỉ có tam giác nhọn, vuông, tù, đều).",
+   "muc": "canh_bao"
+  }
+ ],
+ "theo_lop": [
+  {
+   "mau": "số\\ tròn\\ nghìn",
+   "lop_bat_dau": 3,
+   "id": "TN028",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "cấu\\ tạo\\ thập\\ phân",
+   "lop_bat_dau": 3,
+   "id": "TN029",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "chữ\\ số\\ La\\ Mã",
+   "lop_bat_dau": 3,
+   "id": "TN030",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "làm\\ tròn\\ số",
+   "lop_bat_dau": 3,
+   "id": "TN031",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "tính\\ chất\\ giao\\ hoán",
+   "lop_bat_dau": 3,
+   "id": "TN032",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "tính\\ chất\\ kết\\ hợp",
+   "lop_bat_dau": 3,
+   "id": "TN033",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "phép\\ chia\\ hết",
+   "lop_bat_dau": 3,
+   "id": "TN034",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "phép\\ chia\\ có\\ dư",
+   "lop_bat_dau": 3,
+   "id": "TN035",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "số\\ dư",
+   "lop_bat_dau": 3,
+   "id": "TN036",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "gấp\\ một\\ số\\ lên\\ một\\ số\\ lần",
+   "lop_bat_dau": 3,
+   "id": "TN037",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "giảm\\ một\\ số\\ đi\\ một\\ số\\ lần",
+   "lop_bat_dau": 3,
+   "id": "TN038",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "biểu\\ thức\\ số",
+   "lop_bat_dau": 3,
+   "id": "TN039",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "giá\\ trị\\ của\\ biểu\\ thức",
+   "lop_bat_dau": 3,
+   "id": "TN040",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "thành\\ phần\\ chưa\\ biết",
+   "lop_bat_dau": 3,
+   "id": "TN041",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "một\\ phần\\ mấy",
+   "lop_bat_dau": 3,
+   "id": "TN042",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "bài\\ toán\\ giải\\ bằng\\ hai\\ bước\\ tính",
+   "lop_bat_dau": 3,
+   "id": "TN043",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "so\\ sánh\\ số\\ lớn\\ gấp\\ mấy\\ lần\\ số\\ bé",
+   "lop_bat_dau": 3,
+   "id": "TN044",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "lớp\\ triệu",
+   "lop_bat_dau": 4,
+   "id": "TN045",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "hàng\\ và\\ lớp",
+   "lop_bat_dau": 4,
+   "id": "TN046",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "số\\ chẵn",
+   "lop_bat_dau": 4,
+   "id": "TN047",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "số\\ lẻ",
+   "lop_bat_dau": 4,
+   "id": "TN048",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "dãy\\ số\\ tự\\ nhiên",
+   "lop_bat_dau": 4,
+   "id": "TN049",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "số\\ trung\\ bình\\ cộng",
+   "lop_bat_dau": 4,
+   "id": "TN050",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "biểu\\ thức\\ chứa\\ chữ",
+   "lop_bat_dau": 4,
+   "id": "TN051",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "rút\\ về\\ đơn\\ vị",
+   "lop_bat_dau": 4,
+   "id": "TN054",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "phân\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN056",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "tử\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN057",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "mẫu\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN058",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "phân\\ số\\ và\\ phép\\ chia\\ số\\ tự\\ nhiên",
+   "lop_bat_dau": 4,
+   "id": "TN059",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "phân\\ số\\ bằng\\ nhau",
+   "lop_bat_dau": 4,
+   "id": "TN060",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "tính\\ chất\\ cơ\\ bản\\ của\\ phân\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN061",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "rút\\ gọn\\ phân\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN062",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "phân\\ số\\ tối\\ giản",
+   "lop_bat_dau": 4,
+   "id": "TN063",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "quy\\ đồng\\ mẫu\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN064",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "mẫu\\ số\\ chung",
+   "lop_bat_dau": 5,
+   "id": "TN065",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "cùng\\ mẫu\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN066",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "khác\\ mẫu\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN067",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "phép\\ cộng\\ phân\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN068",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "phép\\ trừ\\ phân\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN069",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "so\\ sánh\\ phân\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN070",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "phép\\ nhân\\ phân\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN071",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "phép\\ chia\\ phân\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN072",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "tìm\\ phân\\ số\\ của\\ một\\ số",
+   "lop_bat_dau": 4,
+   "id": "TN073",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "phân\\ số\\ thập\\ phân",
+   "lop_bat_dau": 5,
+   "id": "TN074",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "hỗn\\ số",
+   "lop_bat_dau": 5,
+   "id": "TN075",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "số\\ thập\\ phân",
+   "lop_bat_dau": 5,
+   "id": "TN076",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "phần\\ nguyên",
+   "lop_bat_dau": 5,
+   "id": "TN077",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "phần\\ thập\\ phân",
+   "lop_bat_dau": 5,
+   "id": "TN078",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "số\\ thập\\ phân\\ bằng\\ nhau",
+   "lop_bat_dau": 5,
+   "id": "TN079",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "làm\\ tròn\\ số\\ thập\\ phân",
+   "lop_bat_dau": 5,
+   "id": "TN080",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "tỉ\\ số",
+   "lop_bat_dau": 5,
+   "id": "TN081",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "tỉ\\ số\\ phần\\ trăm",
+   "lop_bat_dau": 5,
+   "id": "TN082",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "tỉ\\ lệ\\ bản\\ đồ",
+   "lop_bat_dau": 5,
+   "id": "TN083",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "máy\\ tính\\ cầm\\ tay",
+   "lop_bat_dau": 5,
+   "id": "TN085",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "quan\\ hệ\\ phụ\\ thuộc",
+   "lop_bat_dau": 5,
+   "id": "TN086",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "điểm\\ ở\\ giữa",
+   "lop_bat_dau": 3,
+   "id": "TN116",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "trung\\ điểm",
+   "lop_bat_dau": 3,
+   "id": "TN117",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "góc\\ vuông",
+   "lop_bat_dau": 3,
+   "id": "TN118",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "góc\\ không\\ vuông",
+   "lop_bat_dau": 3,
+   "id": "TN119",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "bán\\ kính",
+   "lop_bat_dau": 3,
+   "id": "TN121",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "đường\\ kính",
+   "lop_bat_dau": 3,
+   "id": "TN122",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "đường\\ tròn",
+   "lop_bat_dau": 3,
+   "id": "TN123",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "êke",
+   "lop_bat_dau": 3,
+   "id": "TN127",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "compa",
+   "lop_bat_dau": 3,
+   "id": "TN128",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "diện\\ tích",
+   "lop_bat_dau": 3,
+   "id": "TN129",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "chu\\ vi",
+   "lop_bat_dau": 3,
+   "id": "TN130",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "xăng\\-ti\\-mét\\ vuông",
+   "lop_bat_dau": 3,
+   "id": "TN131",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "mi\\-li\\-mét",
+   "lop_bat_dau": 3,
+   "id": "TN132",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "mi\\-li\\-lít",
+   "lop_bat_dau": 3,
+   "id": "TN134",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "nhiệt\\ độ",
+   "lop_bat_dau": 3,
+   "id": "TN135",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "góc\\ nhọn",
+   "lop_bat_dau": 4,
+   "id": "TN136",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "góc\\ tù",
+   "lop_bat_dau": 4,
+   "id": "TN137",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "góc\\ bẹt",
+   "lop_bat_dau": 4,
+   "id": "TN138",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "thước\\ đo\\ góc",
+   "lop_bat_dau": 4,
+   "id": "TN140",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "hai\\ đường\\ thẳng\\ vuông\\ góc",
+   "lop_bat_dau": 4,
+   "id": "TN141",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "hai\\ đường\\ thẳng\\ song\\ song",
+   "lop_bat_dau": 4,
+   "id": "TN142",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "hình\\ bình\\ hành",
+   "lop_bat_dau": 4,
+   "id": "TN143",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "hình\\ thoi",
+   "lop_bat_dau": 4,
+   "id": "TN144",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "đề\\-xi\\-mét\\ vuông",
+   "lop_bat_dau": 4,
+   "id": "TN146",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "mét\\ vuông",
+   "lop_bat_dau": 4,
+   "id": "TN147",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "mi\\-li\\-mét\\ vuông",
+   "lop_bat_dau": 4,
+   "id": "TN148",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "thế\\ kỉ",
+   "lop_bat_dau": 4,
+   "id": "TN150",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "hình\\ thang",
+   "lop_bat_dau": 5,
+   "id": "TN151",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "đường\\ cao",
+   "lop_bat_dau": 5,
+   "id": "TN153",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "hình\\ lập\\ phương",
+   "lop_bat_dau": 5,
+   "id": "TN154",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "hình\\ hộp\\ chữ\\ nhật",
+   "lop_bat_dau": 5,
+   "id": "TN155",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "hình\\ trụ",
+   "lop_bat_dau": 5,
+   "id": "TN156",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "hình\\ khai\\ triển",
+   "lop_bat_dau": 5,
+   "id": "TN157",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "ki\\-lô\\-mét\\ vuông",
+   "lop_bat_dau": 5,
+   "id": "TN158",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "héc\\-ta",
+   "lop_bat_dau": 5,
+   "id": "TN159",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "thể\\ tích",
+   "lop_bat_dau": 5,
+   "id": "TN160",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "xăng\\-ti\\-mét\\ khối",
+   "lop_bat_dau": 5,
+   "id": "TN161",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "đề\\-xi\\-mét\\ khối",
+   "lop_bat_dau": 5,
+   "id": "TN162",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "mét\\ khối",
+   "lop_bat_dau": 5,
+   "id": "TN163",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "diện\\ tích\\ xung\\ quanh",
+   "lop_bat_dau": 5,
+   "id": "TN164",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "diện\\ tích\\ toàn\\ phần",
+   "lop_bat_dau": 5,
+   "id": "TN165",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "vận\\ tốc",
+   "lop_bat_dau": 5,
+   "id": "TN166",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "chuyển\\ động\\ đều",
+   "lop_bat_dau": 5,
+   "id": "TN167",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "quãng\\ đường",
+   "lop_bat_dau": 5,
+   "id": "TN168",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  },
+  {
+   "mau": "bảng\\ số\\ liệu",
+   "lop_bat_dau": 3,
+   "id": "TN172",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "khả\\ năng\\ xảy\\ ra",
+   "lop_bat_dau": 3,
+   "id": "TN173",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 3."
+  },
+  {
+   "mau": "dãy\\ số\\ liệu\\ thống\\ kê",
+   "lop_bat_dau": 4,
+   "id": "TN174",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "biểu\\ đồ\\ cột",
+   "lop_bat_dau": 4,
+   "id": "TN175",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "số\\ lần\\ lặp\\ lại\\ của\\ một\\ sự\\ kiện",
+   "lop_bat_dau": 4,
+   "id": "TN176",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "giá\\ trị\\ trung\\ bình",
+   "lop_bat_dau": 4,
+   "id": "TN177",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 4."
+  },
+  {
+   "mau": "biểu\\ đồ\\ hình\\ quạt\\ tròn",
+   "lop_bat_dau": 5,
+   "id": "TN178",
+   "muc": "canh_bao",
+   "ly_do": "Thuật ngữ bắt đầu từ lớp 5."
+  }
+ ],
+ "thay_theo_lop": [
+  {
+   "mau": "hình lập phương",
+   "lop_duoi": 5,
+   "thay": "khối lập phương",
+   "ly_do": "Lớp 1–4 gọi \"khối\"; lớp 5 mới gọi \"hình lập phương\".",
+   "muc": "loi"
+  },
+  {
+   "mau": "hình hộp chữ nhật",
+   "lop_duoi": 5,
+   "thay": "khối hộp chữ nhật",
+   "ly_do": "Lớp 1–4 gọi \"khối\".",
+   "muc": "loi"
+  },
+  {
+   "mau": "hình trụ",
+   "lop_duoi": 5,
+   "thay": "khối trụ",
+   "ly_do": "Lớp 2–4 gọi \"khối trụ\".",
+   "muc": "loi"
+  },
+  {
+   "mau": "hình cầu",
+   "lop_duoi": 6,
+   "thay": "khối cầu",
+   "ly_do": "Tiểu học gọi \"khối cầu\".",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(phân số|tử số|mẫu số)",
+   "lop_duoi": 4,
+   "thay": "một phần hai, một phần ba... (một phần mấy)",
+   "ly_do": "Lớp 3 học 1/n nhưng chưa gọi là phân số.",
+   "muc": "loi"
+  },
+  {
+   "mau": "mẫu số chung",
+   "lop_duoi": 5,
+   "thay": "quy đồng mẫu số",
+   "ly_do": "Lớp 4 nói quy đồng mẫu số; \"mẫu số chung\" có ở lớp 5.",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(nhân|chia)(?! đôi)",
+   "lop_duoi": 2,
+   "thay": null,
+   "ly_do": "Phép nhân, chia bắt đầu ở lớp 2.",
+   "muc": "canh_bao"
+  }
+ ],
+ "chinh_ta": [
+  {
+   "mau": "thế kỷ",
+   "thay": "thế kỉ",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "tỷ (số|lệ)",
+   "thay": "tỉ \\1",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(xen-?ti-?mét|xentimét|xăngtimét|centimét|centimet|xen ti mét|xăng ti mét)",
+   "thay": "xăng-ti-mét",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(kilôgam|ki lô gam|kilogam|ki-lô gam)",
+   "thay": "ki-lô-gam",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(kilômét|ki lô mét|kilomet|kilômet)",
+   "thay": "ki-lô-mét",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(đềximét|đề xi mét|đêximét|đecimét)",
+   "thay": "đề-xi-mét",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(milimét|mi li mét|milimet)",
+   "thay": "mi-li-mét",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(mililít|mi li lít|mililit)",
+   "thay": "mi-li-lít",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(hécta|héc ta|hecta)",
+   "thay": "héc-ta",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(ê-ke|ê ke)",
+   "thay": "êke",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "(com-pa|com pa)",
+   "thay": "compa",
+   "muc": "canh_bao"
+  }
+ ],
+ "nen_thay": [
+  {
+   "mau": "tìm x",
+   "thay": "tìm số hạng / số bị trừ / thừa số... (tìm thành phần chưa biết)",
+   "ly_do": "SGK mới gọi theo tên thành phần, không dùng \"tìm x\".",
+   "muc": "canh_bao"
+  },
+  {
+   "mau": "hai phân số bằng nhau",
+   "thay": "phân số bằng nhau",
+   "ly_do": "Tên bài SGK: \"Phân số bằng nhau\" (CTST, CD). Dùng trong câu thì được; tên video nên khớp sách.",
+   "muc": "goi_y",
+   "chi_truong": [
+    "tieu_de"
+   ]
+  },
+  {
+   "mau": "(?<!số )(cộng|trừ|nhân|chia|giữ|lấy|đổi|thêm) (tử|mẫu)(?! số)",
+   "thay": "nói đủ \"tử số\", \"mẫu số\"",
+   "ly_do": "SGK luôn nói đủ \"tử số\", \"mẫu số\"; nói tắt \"tử\", \"mẫu\" chỉ nên dùng sau khi đã nói đủ trong cùng video.",
+   "muc": "goi_y"
+  },
+  {
+   "mau": "(tử|mẫu) với (tử|mẫu)",
+   "thay": "tử số với tử số, mẫu số với mẫu số",
+   "ly_do": "Nói đủ thuật ngữ như SGK.",
+   "muc": "goi_y"
+  },
+  {
+   "mau": "phân số tối giản",
+   "thay": null,
+   "ly_do": "Không có trong YCCĐ; KNTT lớp 4 có dùng, CTST dùng \"dạng tối giản\". Được dùng từ lớp 4.",
+   "muc": "goi_y"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+TH_03_SO_TRONNGHIN | Số và cấu tạo thập phân của một số | Nhận biết được số tròn nghìn, tròn mười nghìn. | L1:Nhầm 7000 với 700 ; L2:Đếm sai số chữ số 0
+TH_03_SO_CAUTAO_TP | Số và cấu tạo thập phân của một số | Nhận biết được cấu tạo thập phân của một số. | L1:Bỏ hàng có chữ số 0 khi viết thành tổng ; L2:Viết 45 300 = 4 + 5 + 3
+TH_03_SO_SO_LAMA | Số và cấu tạo thập phân của một số | Nhận biết được chữ số La Mã và viết được các số tự nhiên trong phạm vi 20 bằng cách sử dụng chữ số La Mã. | L1:Viết 4 thành IIII ; L2:Đọc IX thành 11
+TH_03_SO_SOSANH100K | So sánh các số | Nhận biết được cách so sánh hai số trong phạm vi 100 000. | L1:So sánh từ hàng đơn vị ; L2:Không đếm số chữ số trước khi so sánh
+TH_03_SO_MIN_MAX_100K | So sánh các số | Xác định được số lớn nhất hoặc số bé nhất trong một nhóm có không quá 4 số (trong phạm vi 100 000). | L1:Bỏ sót một số trong nhóm ; L2:Nhầm yêu cầu lớn nhất với bé nhất
+TH_03_SO_SAPXEP_100K | So sánh các số | Thực hiện được việc sắp xếp các số theo thứ tự (từ bé đến lớn hoặc ngược lại) trong một nhóm có không quá 4 số (trong phạm vi 100 000). | L1:Sắp ngược chiều yêu cầu ; L2:Bỏ sót hoặc lặp số
+TH_03_SO_LAMTRON_L3 | Làm tròn số | Làm quen với việc làm tròn số đến tròn chục, tròn trăm, tròn nghìn, tròn mười nghìn (ví dụ: làm tròn số 1234 đến hàng chục thì được số 1230). | L1:Làm tròn sai hàng ; L2:Chữ số 5 thì làm tròn xuống
+TH_03_SO_DEMVIET_10K | Số và cấu tạo thập phân của một số | Đọc, viết được các số trong phạm vi 10 000. | L1:Viết "hai nghìn không trăm linh năm" thành 20005 ; L2:Bỏ chữ số 0 ở giữa (3 050 viết 350)
+TH_03_SO_DEMVIET_100K | Số và cấu tạo thập phân của một số | Đọc, viết được các số trong phạm vi 100 000. | L1:Đọc sai lớp nghìn (45 000 đọc "bốn nghìn năm trăm") ; L2:Bỏ chữ số 0 ở giữa
+TH_03_SO_TINHCHAT_CONGTRU | Phép cộng, phép trừ | Nhận biết được tính chất giao hoán, tính chất kết hợp của phép cộng và mối quan hệ giữa phép cộng với phép trừ trong thực hành tính. | L1:Áp tính chất giao hoán cho cả phép trừ ; L2:Không dùng phép cộng để thử lại phép trừ
+TH_03_SO_NHAN1CS | Phép nhân, phép chia | Thực hiện được phép nhân với số có một chữ số (có nhớ không quá hai lượt và không liên tiếp). | L1:Quên cộng phần nhớ ; L2:Nhân chữ số hàng chục mà bỏ qua hàng đơn vị
+TH_03_SO_CHIA1CS | Phép nhân, phép chia | Thực hiện được phép chia cho số có một chữ số. | L1:Bỏ chữ số 0 trong thương (612 : 6 = 12) ; L2:Chia từ hàng đơn vị
+TH_03_SO_CHIA_HETDU | Phép nhân, phép chia | Nhận biết và thực hiện được phép chia hết và phép chia có dư. | L1:Số dư lớn hơn hoặc bằng số chia ; L2:Bỏ qua số dư
+TH_03_SO_TINHCHAT_NHANCHIA | Phép nhân, phép chia | Nhận biết được tính chất giao hoán, tính chất kết hợp của phép nhân và mối quan hệ giữa phép nhân với phép chia trong thực hành tính. | L1:Áp tính chất giao hoán cho cả phép chia ; L2:Không dùng phép nhân để thử lại phép chia
+TH_03_SO_NHAM_DGIAN | Tính nhẩm | Thực hiện được cộng, trừ, nhân, chia nhẩm trong những trường hợp đơn giản. | L1:Viết thiếu hoặc thừa chữ số 0 khi nhẩm số tròn ; L2:Nhầm phép tính khi nhẩm nhanh
+TH_03_SO_BTSO_KHAINIEM | Biểu thức số | Làm quen với biểu thức số. | L1:Cho rằng biểu thức phải có dấu bằng ; L2:Không phân biệt biểu thức với giá trị của nó
+TH_03_SO_BTSO_KOTH_NGOAC | Biểu thức số | Tính được giá trị của biểu thức số có đến hai dấu phép tính và không có dấu ngoặc. | L1:Tính từ trái sang phải bất kể nhân chia (2 + 3 × 4 = 20)
+TH_03_SO_BTSO_NGOAC | Biểu thức số | Tính được giá trị của biểu thức số có đến hai dấu phép tính và có dấu ngoặc theo nguyên tắc thực hiện trong dấu ngoặc trước. | L1:Bỏ qua dấu ngoặc, tính từ trái sang phải
+TH_03_SO_TIMX | Biểu thức số | Xác định được thành phần chưa biết của phép tính thông qua các giá trị đã biết. | L1:Tìm số bị trừ bằng phép trừ ; L2:Tìm số bị chia bằng phép chia
+TH_03_SO_BAITOAN_2BUOC | Giải quyết vấn đề | Giải quyết được một số vấn đề gắn với việc giải các bài toán có đến hai bước tính (trong phạm vi các số và phép tính đã học) liên quan đến ý nghĩa thực tế của p | L1:Dừng sau bước một, lấy kết quả trung gian làm đáp số ; L2:Chọn phép tính theo từ khoá
+TH_03_SO_BANGNHAN_3 | Phép nhân, phép chia | Vận dụng được bảng nhân 3 trong thực hành tính. | L1:Nhầm nhân với cộng ; L2:Nhớ sai tích liền kề
+TH_03_SO_BANGNHAN_4 | Phép nhân, phép chia | Vận dụng được bảng nhân 4 trong thực hành tính. | L1:Nhầm nhân với cộng ; L2:Nhớ sai tích liền kề
+TH_03_SO_BANGNHAN_9 | Phép nhân, phép chia | Vận dụng được bảng nhân 9 trong thực hành tính. | L1:Nhớ sai tích liền kề (9 × 7 = 64)
+TH_03_SO_BANGNHAN_6 | Phép nhân, phép chia | Vận dụng được bảng nhân 6 trong thực hành tính. | L1:Nhầm 6 × 7 với 6 × 8
+TH_03_SO_BANGNHAN_7 | Phép nhân, phép chia | Vận dụng được bảng nhân 7 trong thực hành tính. | L1:Nhầm 7 × 8 với 7 × 6
+TH_03_SO_BANGNHAN_8 | Phép nhân, phép chia | Vận dụng được bảng nhân 8 trong thực hành tính. | L1:Nhầm 8 × 7 với 8 × 6
+TH_03_SO_BANGCHIA_3 | Phép nhân, phép chia | Vận dụng được bảng chia 3 trong thực hành tính. | L1:Không dùng bảng nhân để suy ra phép chia
+TH_03_SO_BANGCHIA_4 | Phép nhân, phép chia | Vận dụng được bảng chia 4 trong thực hành tính. | L1:Không dùng bảng nhân để suy ra phép chia
+TH_03_SO_BANGCHIA_9 | Phép nhân, phép chia | Vận dụng được bảng chia 9 trong thực hành tính. | L1:Không dùng bảng nhân để suy ra phép chia
+TH_03_SO_BANGCHIA_6 | Phép nhân, phép chia | Vận dụng được bảng chia 6 trong thực hành tính. | L1:Không dùng bảng nhân để suy ra phép chia
+TH_03_SO_BANGCHIA_7 | Phép nhân, phép chia | Vận dụng được bảng chia 7 trong thực hành tính. | L1:Không dùng bảng nhân để suy ra phép chia
+TH_03_SO_BANGCHIA_8 | Phép nhân, phép chia | Vận dụng được bảng chia 8 trong thực hành tính. | L1:Không dùng bảng nhân để suy ra phép chia
+TH_03_SO_CONG_5CS | Phép cộng, phép trừ | Thực hiện được phép cộng các số có đến 5 chữ số (có nhớ không quá hai lượt và không liên tiếp). | L1:Đặt tính lệch hàng ; L2:Quên nhớ khi có hai lượt nhớ
+TH_03_SO_TRU_5CS | Phép cộng, phép trừ | Thực hiện được phép trừ các số có đến 5 chữ số (có nhớ không quá hai lượt và không liên tiếp). | L1:Đặt tính lệch hàng ; L2:Mượn nhưng quên trừ 1 ở hàng trên
+TH_03_SO_PS_1_PHAN_N | Làm quen với phân số | Nhận biết được 1/n (n không vượt quá 9, n là số tự nhiên khác 0) thông qua các hình ảnh trực quan. | L1:Chia hình thành các phần không bằng nhau vẫn gọi là 1/n ; L2:Cho 1/4 lớn hơn 1/3 vì 4 lớn hơn 3
+TH_03_SO_PS_LAYRA | Làm quen với phân số | Xác định được 1/n của một nhóm đồ vật (đối tượng) bằng việc chia thành các phần đều nhau. | L1:Lấy n đồ vật thay vì chia nhóm thành n phần đều ; L2:Lấy số phần làm kết quả
+TH_03_HH_DL_DIEM_TRUNGDIEM | Quan sát, nhận biết hình phẳng và hình khối | Nhận biết được điểm ở giữa, trung điểm của đoạn thẳng. | L1:Coi mọi điểm ở giữa là trung điểm ; L2:Không đo để kiểm tra hai nửa bằng nhau
+TH_03_HH_DL_GOC_VUONG | Quan sát, nhận biết hình phẳng và hình khối | Nhận biết được góc, góc vuông, góc không vuông. | L1:Cho góc to hơn khi hai cạnh dài hơn ; L2:Không nhận góc vuông khi xoay nghiêng
+TH_03_HH_DL_TAMGIAC_TUGIAC | Quan sát, nhận biết hình phẳng và hình khối | Nhận biết được tam giác, tứ giác. | L1:Đếm sai số cạnh ; L2:Không nhận hình khi xoay nghiêng
+TH_03_HH_DL_HCN_HV_TRON_YEUTO | Quan sát, nhận biết hình phẳng và hình khối | Nhận biết được một số yếu tố cơ bản như đỉnh, cạnh, góc của hình chữ nhật, hình vuông; tâm, bán kính, đường kính của hình tròn. | L1:Nhầm tâm với một điểm bất kỳ trong hình tròn ; L2:Nhầm bán kính với đường kính
+TH_03_HH_DL_KHOI_YEUTO | Quan sát, nhận biết hình phẳng và hình khối | Nhận biết được một số yếu tố cơ bản như đỉnh, cạnh, mặt của khối lập phương, khối hộp chữ nhật. | L1:Đếm sót mặt khuất ; L2:Nhầm cạnh với mặt
+TH_03_HH_DL_VE_GOCVUONG_TRON | Thực hành đo, vẽ, lắp ghép, tạo hình | Thực hiện được việc vẽ góc vuông, đường tròn, vẽ trang trí. | L1:Đặt êke lệch đỉnh góc ; L2:Mở compa sai bán kính
+TH_03_HH_DL_EKE_COMPA | Thực hành đo, vẽ, lắp ghép, tạo hình | Sử dụng được êke để kiểm tra góc vuông, sử dụng được compa để vẽ đường tròn. | L1:Đặt êke không trùng đỉnh và cạnh ; L2:Xê dịch kim compa khi vẽ
+TH_03_HH_DL_VE_HV_HCN_LUOI | Thực hành đo, vẽ, lắp ghép, tạo hình | Thực hiện được việc vẽ hình vuông, hình chữ nhật bằng lưới ô vuông. | L1:Đếm điểm lưới thay vì đếm ô ; L2:Vẽ hình vuông có cạnh không bằng nhau
+TH_03_HH_DL_BAITOAN_HH_L3 | Thực hành đo, vẽ, lắp ghép, tạo hình | Giải quyết được một số vấn đề liên quan đến gấp, cắt, ghép, xếp, vẽ và tạo hình trang trí. | L1:Ghép hình chồng mép hoặc để hở
+TH_03_HH_DL_DIENTICH_CM2 | Biểu tượng đại lượng và đơn vị đo | Nhận biết được 'diện tích' thông qua một số biểu tượng cụ thể. | L1:Nhầm diện tích với chu vi ; L2:Cho hình dài hơn là có diện tích lớn hơn
+TH_03_HH_DL_DT_CM2_DONVI | Biểu tượng đại lượng và đơn vị đo | Nhận biết được đơn vị đo diện tích: cm2 (xăng-ti-mét vuông). | L1:Viết cm thay cho cm² ; L2:Đếm cạnh ô thay vì đếm ô
+TH_03_HH_DL_DODAI_MM | Biểu tượng đại lượng và đơn vị đo | Nhận biết được đơn vị đo độ dài: mm (mi-li-mét); quan hệ giữa các đơn vị m, dm, cm và mm. | L1:Đổi 1 cm = 100 mm ; L2:Đọc thước bỏ sót vạch mm
+TH_03_HH_DL_KL_GAM | Biểu tượng đại lượng và đơn vị đo | Nhận biết được đơn vị đo khối lượng: g (gam); quan hệ giữa g và kg. | L1:Đổi 1 kg = 100 g
+TH_03_HH_DL_DT_ML | Biểu tượng đại lượng và đơn vị đo | Nhận biết được đơn vị đo dung tích: ml (mi-li-lít); quan hệ giữa l và ml. | L1:Đổi 1 l = 100 ml
+TH_03_HH_DL_NHIETDO | Biểu tượng đại lượng và đơn vị đo | Nhận biết được đơn vị đo nhiệt độ (°C). | L1:Đọc nhiệt kế sai vạch ; L2:Cho rằng số độ lớn hơn là mát hơn
+TH_03_HH_DL_TIEN_100K | Biểu tượng đại lượng và đơn vị đo | Nhận biết được mệnh giá của các tờ tiền Việt Nam (trong phạm vi 100 000 đồng); nhận biết được tờ tiền hai trăm nghìn đồng và năm trăm nghìn đồng (không yêu cầu  | L1:Nhầm mệnh giá theo màu tờ tiền ; L2:Cho nhiều tờ hơn là nhiều tiền hơn
+TH_03_HH_DL_THANG_NAM | Biểu tượng đại lượng và đơn vị đo | Nhận biết được tháng trong năm. | L1:Cho rằng tháng nào cũng có 30 ngày ; L2:Nhầm thứ tự các tháng
+TH_03_HH_DL_DUNGCU_L3 | Thực hành đo đại lượng | Sử dụng được một số dụng cụ thông dụng (một số loại cân thông dụng, thước thẳng có chia vạch đến mi-li-mét, nhiệt kế,...) để thực hành cân, đo, đong, đếm. | L1:Đọc sai vạch chia khi mỗi vạch không là 1 đơn vị
+TH_03_HH_DL_DOCGIO_PHUT | Thực hành đo đại lượng | Đọc được giờ chính xác đến 5 phút và từng phút trên đồng hồ. | L1:Đọc kim phút theo số trên mặt đồng hồ (số 4 là 4 phút) ; L2:Đọc sai giờ khi kim giờ chưa tới số
+TH_03_HH_DL_DOIDONVI_DODAI_L3 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với các số đo độ dài (mm, cm, dm, m, km). | L1:Đổi sai chiều, nhân thay vì chia ; L2:Tính với hai số đo khác đơn vị
+TH_03_HH_DL_DOIDONVI_DT_L3 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với các số đo diện tích (cm2). | L1:Quên đơn vị cm² trong kết quả
+TH_03_HH_DL_DOIDONVI_KL_L3 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với các số đo khối lượng (g, kg). | L1:Cộng kg với g mà không đổi
+TH_03_HH_DL_DOIDONVI_DUNGTICH_L3 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với các số đo dung tích (ml, l). | L1:Cộng l với ml mà không đổi
+TH_03_HH_DL_DOIDONVI_TG_L3 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với các số đo thời gian (phút, giờ, ngày, tuần lễ, tháng, năm). | L1:Đổi 1 giờ = 100 phút ; L2:Tính giờ phút như số thập phân
+TH_03_HH_DL_DOIDONVI_TIEN_L3 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với tiền Việt Nam đã học. | L1:Trả lại tiền thừa tính sai ; L2:Quên đơn vị đồng
+TH_03_HH_DL_CHUVI_DAGIAC | Tính toán với số đo đại lượng | Tính được chu vi của hình tam giác, hình tứ giác, hình chữ nhật, hình vuông khi biết độ dài các cạnh. | L1:Chỉ cộng hai cạnh của hình chữ nhật ; L2:Nhầm chu vi với diện tích
+TH_03_HH_DL_DIENTICH_HCN_HV | Tính toán với số đo đại lượng | Tính được diện tích hình chữ nhật, hình vuông. | L1:Cộng dài với rộng thay vì nhân ; L2:Ghi đơn vị cm thay vì cm²
+TH_03_HH_DL_UOCLUONG_L3 | Tính toán với số đo đại lượng | Thực hiện được việc ước lượng các kết quả đo lường trong một số trường hợp đơn giản (ví dụ: cân nặng của một con gà khoảng 2kg,...). | L1:Chọn sai đơn vị nên ước lượng xa thực tế
+TH_03_HH_DL_BAITOAN_DOLUONG_L3 | Tính toán với số đo đại lượng | Giải quyết được một số vấn đề thực tiễn liên quan đến đo lường. | L1:Không đổi về cùng đơn vị trước khi tính ; L2:Quên đơn vị trong đáp số
+TH_03_TK_XS_TKE_THUTHAP_L3 | Thu thập, phân loại, sắp xếp số liệu | Nhận biết được cách thu thập, phân loại, ghi chép số liệu thống kê (trong một số tình huống đơn giản) theo các tiêu chí cho trước. | L1:Ghi trùng hoặc bỏ sót khi kiểm đếm
+TH_03_TK_XS_BANGSL_DOC | Đọc, mô tả bảng số liệu | Đọc và mô tả được các số liệu ở dạng bảng. | L1:Đọc nhầm hàng với cột
+TH_03_TK_XS_BANGSL_NHANXET | Nhận xét về số liệu trong bảng | Nêu được một số nhận xét đơn giản từ bảng số liệu. | L1:Nhận xét không dựa vào số liệu
+TH_03_TK_XS_XS_TUNGTHINGHIEM | Nhận biết, mô tả khả năng xảy ra của sự kiện | Nhận biết và mô tả được các khả năng xảy ra (có tính ngẫu nhiên) của một sự kiện khi thực hiện (1 lần) thí nghiệm đơn giản (ví dụ: nhận ra được hai khả năng xảy | L1:Cho rằng kết quả vừa ra sẽ không ra lần sau ; L2:Bỏ sót khả năng có thể xảy ra
+TH_03_SO_GAPMOTSOLENMOTSOLAN | GẤP MỘT SỐ LÊN MỘT SỐ LẦN |  | L1:Nhầm "gấp lên" với "thêm" (gấp 3 lần là cộng 3)
+TH_03_SO_GIAMMOTSODIMOTSOLAN | Giảm một số đi một số lần |  | L1:Nhầm "giảm đi" với "bớt" (giảm 2 lần là trừ 2)

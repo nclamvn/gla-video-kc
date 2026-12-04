@@ -1,0 +1,96 @@
+{
+ "video_id": "TH_04_SO_PS_DOCVIET__KN",
+ "kc": "TH_04_SO_PS_DOCVIET",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "khai_niem_so",
+ "tieu_de": "Đọc và viết phân số",
+ "yccd": "Đọc, viết được các phân số.",
+ "muc_tieu": "Học sinh đọc đúng và viết đúng một phân số cho trước.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Vườn rau của bà nội có năm luống bằng nhau. Bà trồng cải ở ba luống. Phần trồng cải là bao nhiêu phần vườn, và viết, đọc thế nào?",
+   "hinh": "Vườn nhìn từ trên: 5 luống đều, 3 luống xanh cải. Bà nội cầm ô doa, Mai đứng cạnh.",
+   "chu": "Vườn 5 luống, 3 luống cải",
+   "vat": {
+    "phan": 5,
+    "to_mau": 3
+   },
+   "lang_s": 0
+  },
+  {
+   "id": 2,
+   "nhip": "vat_that",
+   "loi_doc": "Viết phân số: kẻ gạch ngang trước. Vườn chia năm phần, viết số năm dưới gạch. Bà trồng ba phần, viết số ba trên gạch.",
+   "hinh": "Tay Mai kẻ gạch ngang, viết 5 dưới, rồi 3 trên. Mỗi số hiện kèm luống tương ứng sáng lên.",
+   "chu": "Gạch ngang · 5 dưới · 3 trên",
+   "vat": {
+    "phan": 5,
+    "to_mau": 3
+   },
+   "lang_s": 0
+  },
+  {
+   "id": 3,
+   "nhip": "ten_ki_hieu",
+   "loi_doc": "Đọc phân số thì đọc từ trên xuống: tử số trước, rồi chữ phần, rồi mẫu số. Ba phần năm.",
+   "hinh": "Mũi tên chạy từ trên xuống qua 3/5; ba chữ \"ba – phần – năm\" hiện lần lượt theo lời đọc.",
+   "chu": "Đọc từ trên xuống: ba phần năm",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 4,
+   "nhip": "doi_bieu_dien",
+   "loi_doc": "Thử thêm hai phân số: bảy trên, mười dưới, đọc là bảy phần mười. Chín trên, hai dưới, đọc là chín phần hai.",
+   "hinh": "Hai thẻ phân số 7/10 và 9/2, mỗi thẻ có mũi tên đọc từ trên xuống và chữ đọc bên cạnh.",
+   "chu": "7/10: bảy phần mười · 9/2: chín phần hai",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Viết: gạch ngang, mẫu số dưới, tử số trên. Đọc: từ trên xuống.",
+   "hinh": "Thẻ tóm tắt hai cột \"Viết\" và \"Đọc\", mỗi cột một hình mũi tên.",
+   "chu": "Viết: mẫu dưới, tử trên · Đọc: trên xuống",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: phân số có tử số là bốn, mẫu số là bảy, đọc thế nào?",
+   "hinh": "Thẻ 4/7 lớn, Tũn nghiêng đầu suy nghĩ. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Tử số 4, mẫu số 7 đọc là gì?",
+   "vat": {},
+   "lang_s": 3
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Phân số có tử số là bốn, mẫu số là bảy đọc là gì?",
+  "lang_s": 3,
+  "dap_an": "bốn phần bảy",
+  "giai": "Bốn phần bảy. Đọc từ trên xuống: tử số bốn trước, rồi chữ phần, rồi mẫu số bảy.",
+  "phuong_an": [
+   {
+    "text": "bốn phần bảy",
+    "ma_loi": null
+   },
+   {
+    "text": "bảy phần bốn",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Viết: mẫu dưới, tử trên · Đọc: trên xuống"
+}

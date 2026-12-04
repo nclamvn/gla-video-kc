@@ -1,0 +1,301 @@
+{
+ "video_id": "TH_02_HH_DL_DOCGIO_KIM__KN",
+ "kc": "TH_02_HH_DL_DOCGIO_KIM",
+ "lop": 2,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "do_luong",
+ "tieu_de": "Đọc giờ: kim phút chỉ số 3, số 6",
+ "chip": "Xem đồng hồ",
+ "ten_tep": "do_luong",
+ "yccd": "Đọc được giờ trên đồng hồ khi kim phút chỉ số 3, số 6.",
+ "muc_tieu": "Sau video, học sinh đọc đúng giờ trên đồng hồ khi kim phút chỉ số 3 hoặc số 6.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Bà hẹn Tũn tám giờ mười lăm phút cùng ra chợ. Nhìn đồng hồ thế nào để biết đã đến giờ chưa?",
+   "hinh": "Đồng hồ 8 giờ; bà và Tũn.",
+   "chu": "8 giờ 15 phút?",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "dong_ho",
+     "h": 8,
+     "m": 0,
+     "o": [
+      330,
+      200,
+      700,
+      700
+     ]
+    },
+    {
+     "loai": "nv",
+     "ai": "ba",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv_trai",
+     "co": 1.0,
+     "luc": 0,
+     "quay": false
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "don_vi",
+   "loi_doc": "Kim ngắn chỉ giờ, kim dài chỉ phút. Kim dài đi hết một vòng là sáu mươi phút, tức là một giờ.",
+   "hinh": "Kim ngắn sáng rồi kim dài sáng; kim dài quay đủ một vòng từ 8 giờ tới 9 giờ.",
+   "chu": "Một vòng kim dài: 60 phút",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "dong_ho",
+     "h": 9,
+     "m": 0,
+     "tu": {
+      "h": 8,
+      "m": 0,
+      "dur": 3.0
+     },
+     "luc_tu": "@đi hết một vòng",
+     "o": [
+      330,
+      180,
+      700,
+      740
+     ],
+     "hl": "phut"
+    },
+    {
+     "loai": "chu",
+     "s": "Một vòng kim dài: 60 phút",
+     "kieu": "dung",
+     "o": [
+      1040,
+      380,
+      660,
+      150
+     ],
+     "luc": "@sáu mươi phút",
+     "co": 42
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "vat_quen",
+   "loi_doc": "Mỗi số trên mặt đồng hồ ứng với năm phút. Kim dài chỉ số ba là ba lần năm, mười lăm phút, chứ không phải ba phút.",
+   "hinh": "Vòng số phút 5, 10, … quanh mặt; kim dài chạy tới số 3, quạt cam một phần tư mặt.",
+   "chu": "Số 3 là 15 phút",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "dong_ho",
+     "h": 8,
+     "m": 15,
+     "tu": {
+      "h": 8,
+      "m": 0,
+      "dur": 1.5
+     },
+     "luc_tu": "@kim dài chỉ số ba",
+     "phut_ring": true,
+     "quat": true,
+     "label": "8 giờ 15 phút",
+     "luc_label": "@mười lăm phút",
+     "o": [
+      300,
+      170,
+      760,
+      780
+     ]
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "chi",
+     "bieu_cam": "ngac_nhien",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "doi": [
+      [
+       "@chứ không phải",
+       "like",
+       "cuoi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "do",
+   "loi_doc": "Kim dài chỉ số sáu là ba mươi phút, đúng nửa vòng. Kim ngắn nằm giữa số tám và số chín, ta vẫn đọc là tám giờ.",
+   "hinh": "Kim dài tới số 6, quạt nửa mặt; kim ngắn sáng, nằm giữa 8 và 9.",
+   "chu": "8 giờ 30 phút",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "dong_ho",
+     "h": 8,
+     "m": 30,
+     "tu": {
+      "h": 8,
+      "m": 15,
+      "dur": 1.5
+     },
+     "luc_tu": 0.2,
+     "phut_ring": true,
+     "quat": true,
+     "label": "8 giờ 30 phút",
+     "luc_label": "@nửa vòng",
+     "o": [
+      300,
+      170,
+      760,
+      780
+     ]
+    },
+    {
+     "loai": "dong_ho",
+     "h": 8,
+     "m": 30,
+     "hl": "gio",
+     "o": [
+      1110,
+      300,
+      420,
+      420
+     ],
+     "luc": "@kim ngắn"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Nhớ nhé: kim dài chỉ số ba là mười lăm phút, chỉ số sáu là ba mươi phút.",
+   "hinh": "Hai đồng hồ nhỏ 8:15 và 8:30, thẻ chốt.",
+   "chu": "Số 3: 15 phút. Số 6: 30 phút",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Số 3: 15 phút. Số 6: 30 phút",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": 0
+    },
+    {
+     "loai": "dong_ho",
+     "h": 8,
+     "m": 15,
+     "quat": true,
+     "label": "8 giờ 15 phút",
+     "o": [
+      200,
+      300,
+      560,
+      620
+     ],
+     "luc": 0.3
+    },
+    {
+     "loai": "dong_ho",
+     "h": 8,
+     "m": 30,
+     "quat": true,
+     "label": "8 giờ 30 phút",
+     "o": [
+      820,
+      300,
+      560,
+      620
+     ],
+     "luc": "@chỉ số sáu"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: kim ngắn chỉ quá số bốn một chút, kim dài chỉ số ba. Đồng hồ chỉ mấy giờ?",
+   "hinh": "Đồng hồ 4 giờ 15 phút; đồng hồ cát, đếm 3-2-1.",
+   "chu": "Đồng hồ chỉ mấy giờ?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "dong_ho",
+     "h": 4,
+     "m": 15,
+     "o": [
+      250,
+      200,
+      700,
+      700
+     ]
+    },
+    {
+     "loai": "chu",
+     "s": "Mấy giờ?",
+     "kieu": "bang",
+     "o": [
+      1000,
+      420,
+      380,
+      150
+     ],
+     "luc": 0
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Kim ngắn chỉ quá số bốn một chút, kim dài chỉ số ba. Đồng hồ chỉ mấy giờ?",
+  "lang_s": 3,
+  "dap_an": "4 giờ 15 phút",
+  "giai": "Bốn giờ mười lăm phút. Kim dài chỉ số ba là mười lăm phút; kim ngắn mới qua số bốn nên là bốn giờ.",
+  "phuong_an": [
+   {
+    "text": "4 giờ 15 phút",
+    "ma_loi": null
+   },
+   {
+    "text": "4 giờ 3 phút",
+    "ma_loi": "L1"
+   },
+   {
+    "text": "5 giờ 15 phút",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Số 3: 15 phút. Số 6: 30 phút",
+ "ghi_chu": "Kịch bản mẫu nhánh C2 để thử bộ hình vẽ của khuôn; chưa qua duyệt."
+}

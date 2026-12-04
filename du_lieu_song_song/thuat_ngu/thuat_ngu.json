@@ -1,0 +1,3820 @@
+{
+ "_doc": "SOT thuật ngữ Toán tiểu học theo CT 2018 và ba bộ SGK. lop_bat_dau: lớp đầu tiên được dùng thuật ngữ (theo YCCĐ hoặc tên bài). lop_trong_yccd: lớp đầu tiên thuật ngữ xuất hiện nguyên văn trong YCCĐ (máy dò, null = không xuất hiện nguyên văn). cach_goi: tên bài/cụm đã thấy trong mục lục; null = chưa đối chiếu được. ba_bo_khac_nhau: true khi tên bài các bộ khác nhau hoặc một bộ không có bài mang tên này; null khi đối chiếu dưới 2 bộ.",
+ "phien_ban": "1.0 (04/12/2026)",
+ "nguon": {
+  "S1": {
+   "mo_ta": "Chương trình GDPT môn Toán 2018 (Thông tư 32/2018/TT-BGDĐT): yêu cầu cần đạt lớp 1–5, bản đã nhập trong danh mục KC (sheet Nội dung KC)",
+   "url": "Danh_muc_KC_Toan_lop1-5_ke_hoach_video_v2.xlsx"
+  },
+  "S2": {
+   "mo_ta": "Mục lục SGK Toán 4 Kết nối tri thức",
+   "url": "https://loigiaihay.com/sgk-toan-4-ket-noi-tri-thuc-c1398.html"
+  },
+  "S3": {
+   "mo_ta": "Mục lục SGK Toán 4 Chân trời sáng tạo",
+   "url": "https://loigiaihay.com/sgk-toan-4-chan-troi-sang-tao-c1399.html"
+  },
+  "S4": {
+   "mo_ta": "Mục lục SGK Toán 4 Cánh Diều",
+   "url": "https://loigiaihay.com/sgk-toan-4-canh-dieu-c1400.html"
+  },
+  "S5": {
+   "mo_ta": "Mục lục SGK Toán 5 Kết nối tri thức",
+   "url": "https://loigiaihay.com/sgk-toan-5-ket-noi-tri-thuc-c1728.html"
+  },
+  "S6": {
+   "mo_ta": "Mục lục SGK Toán 5 Cánh Diều (tập 1, đến bài 21)",
+   "url": "https://loigiaihay.com/sgk-toan-5-canh-dieu-c1730.html"
+  },
+  "S7": {
+   "mo_ta": "Mục lục SGK Toán 3 cả ba bộ",
+   "url": "https://loigiaihay.com/toan-lop-3-c113.html"
+  },
+  "S8": {
+   "mo_ta": "Mục lục SGK Toán 2 Chân trời sáng tạo (chương 1–2)",
+   "url": "https://loigiaihay.com/toan-lop-2-c114.html"
+  },
+  "S9": {
+   "mo_ta": "Toán 4 KNTT Bài 56 Rút gọn phân số (có cụm phân số tối giản)",
+   "url": "https://vietjack.com/toan-4-kn/bai-56-rut-gon-phan-so.jsp"
+  },
+  "S10": {
+   "mo_ta": "Toán 4 CTST Bài 63 Rút gọn phân số (dùng cụm dạng tối giản)",
+   "url": "https://vietjack.com/toan-4-ct/bai-63-rut-gon-phan-so.jsp"
+  },
+  "S11": {
+   "mo_ta": "Toán 6 KNTT Bài 9 Dấu hiệu chia hết (nội dung thuộc lớp 6)",
+   "url": "https://vietjack.com/toan-6-ket-noi/trac-nghiem-toan-6-bai-9.jsp"
+  },
+  "S12": {
+   "mo_ta": "Toán 2 KNTT Bài 42 Số bị chia, số chia, thương",
+   "url": "https://loigiaihay.com/giai-bai-42-so-bi-chia-so-chia-thuong-tiet-2-vo-bai-tap-toan-2-ket-noi-tri-thuc-voi-cuoc-song-a96261.html"
+  }
+ },
+ "thuat_ngu": [
+  {
+   "id": "TN001",
+   "thuat_ngu": "chục",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN002",
+   "thuat_ngu": "đơn vị",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Cũng là đơn vị đo; phân biệt theo ngữ cảnh.",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN003",
+   "thuat_ngu": "số tròn chục",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN004",
+   "thuat_ngu": "phép cộng",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN005",
+   "thuat_ngu": "phép trừ",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN006",
+   "thuat_ngu": "không nhớ",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Phép cộng, trừ (không nhớ) ở lớp 1.",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN007",
+   "thuat_ngu": "có nhớ",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Lớp 2 có nhớ không quá một lượt; lớp 3 hai lượt; lớp 4 ba lượt.",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN008",
+   "thuat_ngu": "tính nhẩm",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Cộng nhẩm, trừ nhẩm (lớp 3)",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN009",
+   "thuat_ngu": "bài toán có lời văn",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN010",
+   "thuat_ngu": "số tròn trăm",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN011",
+   "thuat_ngu": "số liền trước",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Tia số - Số liền trước, số liền sau",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN012",
+   "thuat_ngu": "số liền sau",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Tia số - Số liền trước, số liền sau",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN013",
+   "thuat_ngu": "tia số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Tia số - Số liền trước, số liền sau",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Được dùng từ lớp 2; khác với \"tia\" (hình học lớp 6).",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN014",
+   "thuat_ngu": "số hạng",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Số hạng - Tổng",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Thành phần phép cộng (CT: nhận biết thành phần của phép cộng, phép trừ).",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN015",
+   "thuat_ngu": "tổng",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Số hạng - Tổng",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN016",
+   "thuat_ngu": "số bị trừ",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Số bị trừ - Số trừ - Hiệu",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN017",
+   "thuat_ngu": "số trừ",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Số bị trừ - Số trừ - Hiệu",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN018",
+   "thuat_ngu": "hiệu",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Số bị trừ - Số trừ - Hiệu",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN019",
+   "thuat_ngu": "phép nhân",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN020",
+   "thuat_ngu": "phép chia",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN021",
+   "thuat_ngu": "thừa số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Tìm thừa số (lớp 3)",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "trung bình",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN022",
+   "thuat_ngu": "tích",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "trung bình",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN023",
+   "thuat_ngu": "số bị chia",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "Số bị chia, số chia, thương",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S12"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN024",
+   "thuat_ngu": "số chia",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Số bị chia, số chia, thương",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S12"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN025",
+   "thuat_ngu": "thương",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Số bị chia, số chia, thương",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S12"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN026",
+   "thuat_ngu": "bảng nhân",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Lớp 2: bảng nhân 2, 5; lớp 3: các bảng còn lại.",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN027",
+   "thuat_ngu": "bảng chia",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN028",
+   "thuat_ngu": "số tròn nghìn",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN029",
+   "thuat_ngu": "cấu tạo thập phân",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN030",
+   "thuat_ngu": "chữ số La Mã",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Làm quen với chữ số La Mã",
+    "ctst": "Làm quen với chữ số La Mã",
+    "cd": "Làm quen với chữ số La Mã"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN031",
+   "thuat_ngu": "làm tròn số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Làm tròn số đến hàng chục, hàng trăm",
+    "ctst": "Làm tròn số",
+    "cd": "Làm tròn số đến hàng chục, hàng trăm"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Lớp 3 là làm quen; lớp 4 làm tròn đến hàng trăm nghìn.",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN032",
+   "thuat_ngu": "tính chất giao hoán",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Tính chất giao hoán và kết hợp của phép cộng (lớp 4)",
+    "ctst": "Tính chất giao hoán, tính chất kết hợp của phép cộng (lớp 4)",
+    "cd": "Các tính chất của phép cộng (lớp 4)"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN033",
+   "thuat_ngu": "tính chất kết hợp",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN034",
+   "thuat_ngu": "phép chia hết",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Phép chia hết, phép chia có dư",
+    "ctst": "Phép chia hết và phép chia có dư",
+    "cd": "Phép chia hết, phép chia có dư"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN035",
+   "thuat_ngu": "phép chia có dư",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Phép chia hết, phép chia có dư",
+    "ctst": "Phép chia hết và phép chia có dư",
+    "cd": "Phép chia hết, phép chia có dư"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN036",
+   "thuat_ngu": "số dư",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "trung bình",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN037",
+   "thuat_ngu": "gấp một số lên một số lần",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Gấp một số lên một số lần",
+    "ctst": "Gấp một số lên một số lần",
+    "cd": "Gấp một số lên một số lần"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN038",
+   "thuat_ngu": "giảm một số đi một số lần",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Giảm một số đi một số lần",
+    "ctst": "Giảm một số đi một số lần",
+    "cd": "Giảm một số đi một số lần"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN039",
+   "thuat_ngu": "biểu thức số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Biểu thức số. Tính giá trị của biểu thức số",
+    "ctst": "Làm quen với biểu thức",
+    "cd": "Làm quen với biểu thức số"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN040",
+   "thuat_ngu": "giá trị của biểu thức",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Tính giá trị của biểu thức",
+    "cd": "Tính giá trị của biểu thức số"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN041",
+   "thuat_ngu": "thành phần chưa biết",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Tìm thành phần trong phép cộng, phép trừ",
+    "ctst": "Tìm số hạng; Tìm số bị trừ, tìm số trừ; Tìm thừa số",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "Sách mới không dùng \"tìm x\"; gọi theo tên thành phần.",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN042",
+   "thuat_ngu": "một phần mấy",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "Một phần mấy",
+    "ctst": "Một phần hai, một phần ba, một phần tư, một phần năm",
+    "cd": "Một phần hai, một phần tư"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "Lớp 3 học 1/n nhưng chưa gọi là phân số.",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN043",
+   "thuat_ngu": "bài toán giải bằng hai bước tính",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "Bài toán giải bằng hai bước tính",
+    "ctst": "Bài toán giải bằng hai bước tính",
+    "cd": "Giải bài toán có đến hai bước tính"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN044",
+   "thuat_ngu": "so sánh số lớn gấp mấy lần số bé",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "So sánh số lớn gấp mấy lần số bé",
+    "ctst": "So sánh số lớn gấp mấy lần số bé",
+    "cd": "So sánh số lớn gấp mấy lần số bé"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN045",
+   "thuat_ngu": "lớp triệu",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Các số trong phạm vi lớp triệu",
+    "ctst": "Triệu - lớp triệu",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN046",
+   "thuat_ngu": "hàng và lớp",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "Hàng và lớp",
+    "ctst": "Các số có sáu chữ số - Hàng và lớp",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S2",
+    "S3"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN047",
+   "thuat_ngu": "số chẵn",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Số chẵn, số lẻ",
+    "ctst": "Số chẵn, số lẻ",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN048",
+   "thuat_ngu": "số lẻ",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Số chẵn, số lẻ",
+    "ctst": "Số chẵn, số lẻ",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN049",
+   "thuat_ngu": "dãy số tự nhiên",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Làm quen với dãy số tự nhiên",
+    "ctst": "Dãy số tự nhiên",
+    "cd": "Số tự nhiên. Dãy số tự nhiên"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN050",
+   "thuat_ngu": "số trung bình cộng",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Tìm số trung bình cộng",
+    "ctst": "Tìm số trung bình cộng",
+    "cd": "Tìm số trung bình cộng"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN051",
+   "thuat_ngu": "biểu thức chứa chữ",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "Biểu thức chứa chữ",
+    "ctst": "Biểu thức có chứa chữ",
+    "cd": "Biểu thức có chứa chữ"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "Ba bộ gọi hơi khác: KNTT bỏ chữ \"có\".",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN052",
+   "thuat_ngu": "tính chất phân phối của phép nhân đối với phép cộng",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Tính chất phân phối của phép nhân đối với phép cộng",
+    "ctst": null,
+    "cd": "Các tính chất của phép nhân"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN053",
+   "thuat_ngu": "tìm hai số khi biết tổng và hiệu của hai số đó",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Tìm hai số biết tổng và hiệu của hai số đó",
+    "ctst": "Tìm hai số khi biết tổng và hiệu của hai số đó",
+    "cd": "Tìm hai số khi biết tổng và hiệu của hai số đó"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "KNTT bỏ chữ \"khi\".",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN054",
+   "thuat_ngu": "rút về đơn vị",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Bài toán liên quan đến rút về đơn vị",
+    "ctst": "Bài toán liên quan đến rút về đơn vị (lớp 4, tập 1)",
+    "cd": "Bài toán liên quan đến rút về đơn vị"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN055",
+   "thuat_ngu": "ước lượng",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": "Thực hành và trải nghiệm ước lượng trong tính toán (lớp 4)",
+    "ctst": "Ước lượng thương trong phép chia (lớp 4)",
+    "cd": "Ước lượng tính (lớp 4)"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "Lớp 1 ước lượng độ dài; lớp 2 ước lượng số đồ vật; lớp 4 ước lượng trong tính toán.",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN056",
+   "thuat_ngu": "phân số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Khái niệm phân số",
+    "ctst": "Phân số",
+    "cd": "Khái niệm phân số"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Lớp 3 chỉ nói \"một phần hai, một phần ba...\", chưa dùng chữ phân số.",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN057",
+   "thuat_ngu": "tử số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN058",
+   "thuat_ngu": "mẫu số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN059",
+   "thuat_ngu": "phân số và phép chia số tự nhiên",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "Phân số và phép chia số tự nhiên",
+    "ctst": "Phân số và phép chia số tự nhiên",
+    "cd": "Phân số và phép chia số tự nhiên"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN060",
+   "thuat_ngu": "phân số bằng nhau",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Phân số bằng nhau",
+    "cd": "Phân số bằng nhau"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "KNTT gộp vào bài Tính chất cơ bản của phân số. Sách gọi \"phân số bằng nhau\", không thêm chữ \"hai\" trong tên bài.",
+   "nguon": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN061",
+   "thuat_ngu": "tính chất cơ bản của phân số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Tính chất cơ bản của phân số",
+    "ctst": null,
+    "cd": "Tính chất cơ bản của phân số"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "CTST không có bài mang tên này (dạy trong bài Phân số bằng nhau).",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN062",
+   "thuat_ngu": "rút gọn phân số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Rút gọn phân số",
+    "ctst": "Rút gọn phân số",
+    "cd": "Rút gọn phân số"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN063",
+   "thuat_ngu": "phân số tối giản",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "có trong bài Rút gọn phân số",
+    "ctst": "dùng cụm \"dạng tối giản\"",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "Không có trong YCCĐ CT 2018 nhưng KNTT lớp 4 có dùng.",
+   "nguon": [
+    "S9",
+    "S10"
+   ],
+   "do_tin": "trung bình",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN064",
+   "thuat_ngu": "quy đồng mẫu số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Quy đồng mẫu số các phân số",
+    "ctst": "Quy đồng mẫu số các phân số",
+    "cd": "Quy đồng mẫu số các phân số"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Lớp 4: chỉ trường hợp một mẫu số chia hết cho mẫu số còn lại.",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN065",
+   "thuat_ngu": "mẫu số chung",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "CT lớp 5: lấy mẫu số chung là tích của hai mẫu số. Lớp 4 nói \"quy đồng mẫu số\".",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "trung bình",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN066",
+   "thuat_ngu": "cùng mẫu số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Cộng hai phân số cùng mẫu số",
+    "cd": "Cộng các phân số cùng mẫu số"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN067",
+   "thuat_ngu": "khác mẫu số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Cộng hai phân số khác mẫu số",
+    "cd": "Cộng các phân số khác mẫu số"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN068",
+   "thuat_ngu": "phép cộng phân số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "Phép cộng phân số",
+    "ctst": "Cộng hai phân số cùng mẫu số; Cộng hai phân số khác mẫu số",
+    "cd": "Cộng các phân số cùng mẫu số; Cộng các phân số khác mẫu số"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "Ba bộ chia bài khác nhau: KNTT một bài, CTST và CD tách cùng mẫu/khác mẫu; CTST nói \"hai phân số\", CD nói \"các phân số\".",
+   "nguon": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN069",
+   "thuat_ngu": "phép trừ phân số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Phép trừ phân số",
+    "ctst": "Trừ hai phân số cùng mẫu số; Trừ hai phân số khác mẫu số",
+    "cd": "Trừ các phân số cùng mẫu số; Trừ hai phân số khác mẫu số"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "",
+   "nguon": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN070",
+   "thuat_ngu": "so sánh phân số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "So sánh phân số",
+    "ctst": "So sánh hai phân số",
+    "cd": "So sánh hai phân số cùng mẫu số; So sánh hai phân số khác mẫu số"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN071",
+   "thuat_ngu": "phép nhân phân số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Phép nhân phân số",
+    "ctst": "Phép nhân phân số",
+    "cd": "Phép nhân phân số"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN072",
+   "thuat_ngu": "phép chia phân số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Phép chia phân số",
+    "ctst": "Phép chia phân số",
+    "cd": "Phép chia phân số"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN073",
+   "thuat_ngu": "tìm phân số của một số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Tìm phân số của một số",
+    "ctst": "Tìm phân số của một số",
+    "cd": "Tìm phân số của một số"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN074",
+   "thuat_ngu": "phân số thập phân",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Phân số thập phân",
+    "ctst": null,
+    "cd": "Phân số thập phân"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5",
+    "S6"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN075",
+   "thuat_ngu": "hỗn số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Hỗn số",
+    "ctst": null,
+    "cd": "Hỗn số"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5",
+    "S6"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN076",
+   "thuat_ngu": "số thập phân",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Khái niệm số thập phân",
+    "ctst": null,
+    "cd": "Số thập phân"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5",
+    "S6"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN077",
+   "thuat_ngu": "phần nguyên",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN078",
+   "thuat_ngu": "phần thập phân",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN079",
+   "thuat_ngu": "số thập phân bằng nhau",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": "Số thập phân bằng nhau"
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S6"
+   ],
+   "do_tin": "trung bình",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN080",
+   "thuat_ngu": "làm tròn số thập phân",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "Làm tròn số thập phân",
+    "ctst": null,
+    "cd": "Làm tròn số thập phân"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5",
+    "S6"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN081",
+   "thuat_ngu": "tỉ số",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Tỉ số. Tỉ số phần trăm",
+    "ctst": null,
+    "cd": "Giới thiệu về tỉ số"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Viết \"tỉ\" (i ngắn) như SGK.",
+   "nguon": [
+    "S1",
+    "S5",
+    "S6"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN082",
+   "thuat_ngu": "tỉ số phần trăm",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Tỉ số. Tỉ số phần trăm",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN083",
+   "thuat_ngu": "tỉ lệ bản đồ",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Tỉ lệ bản đồ và ứng dụng",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN084",
+   "thuat_ngu": "tìm hai số khi biết tổng và tỉ số của hai số đó",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "Tìm hai số khi biết tổng và tỉ số của hai số đó",
+    "ctst": null,
+    "cd": "Tìm hai số khi biết tổng và tỉ số của hai số đó"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5",
+    "S6"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN085",
+   "thuat_ngu": "máy tính cầm tay",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Máy tính cầm tay",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN086",
+   "thuat_ngu": "quan hệ phụ thuộc",
+   "mach": "Số và phép tính",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": "Bài toán liên quan đến quan hệ phụ thuộc"
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "CT dùng \"quan hệ phụ thuộc trực tiếp\" (lớp 4–5); tránh gọi \"tỉ lệ thuận, tỉ lệ nghịch\".",
+   "nguon": [
+    "S1",
+    "S6"
+   ],
+   "do_tin": "trung bình",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN087",
+   "thuat_ngu": "trên - dưới, phải - trái, trước - sau",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN088",
+   "thuat_ngu": "hình vuông",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN089",
+   "thuat_ngu": "hình tròn",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN090",
+   "thuat_ngu": "hình tam giác",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": "Hình tam giác, hình tứ giác (lớp 3)",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN091",
+   "thuat_ngu": "hình chữ nhật",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN092",
+   "thuat_ngu": "khối lập phương",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": "Khối lập phương, khối hộp chữ nhật (lớp 3)",
+    "ctst": "Khối hộp chữ nhật, khối lập phương (lớp 3)",
+    "cd": "Khối hộp chữ nhật, khối lập phương (lớp 3)"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Lớp 1–4 gọi \"khối\"; lớp 5 mới gọi \"hình lập phương\".",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN093",
+   "thuat_ngu": "khối hộp chữ nhật",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": "Khối lập phương, khối hộp chữ nhật (lớp 3)",
+    "ctst": "Khối hộp chữ nhật, khối lập phương (lớp 3)",
+    "cd": "Khối hộp chữ nhật, khối lập phương (lớp 3)"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Lớp 1–4 gọi \"khối\"; lớp 5 gọi \"hình hộp chữ nhật\".",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN094",
+   "thuat_ngu": "dài hơn, ngắn hơn",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN095",
+   "thuat_ngu": "xăng-ti-mét",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Viết có gạch nối như CT; kí hiệu cm.",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN096",
+   "thuat_ngu": "tuần lễ",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN097",
+   "thuat_ngu": "giờ đúng",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 1,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN098",
+   "thuat_ngu": "điểm",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Điểm - Đoạn thẳng",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN099",
+   "thuat_ngu": "đoạn thẳng",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Điểm - Đoạn thẳng",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN100",
+   "thuat_ngu": "đường thẳng",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Đường thẳng - Đường cong",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN101",
+   "thuat_ngu": "đường cong",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Đường thẳng - Đường cong",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN102",
+   "thuat_ngu": "đường gấp khúc",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Đường gấp khúc",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN103",
+   "thuat_ngu": "ba điểm thẳng hàng",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Ba điểm thẳng hàng",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN104",
+   "thuat_ngu": "hình tứ giác",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": "Hình tam giác, hình tứ giác (lớp 3)",
+    "ctst": null,
+    "cd": "Hình tam giác, hình tứ giác (lớp 3)"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN105",
+   "thuat_ngu": "khối trụ",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Lớp 5 gọi \"hình trụ\".",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN106",
+   "thuat_ngu": "khối cầu",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN107",
+   "thuat_ngu": "nặng hơn, nhẹ hơn",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN108",
+   "thuat_ngu": "ki-lô-gam",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "kg",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN109",
+   "thuat_ngu": "lít",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Lít",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "l",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN110",
+   "thuat_ngu": "đề-xi-mét",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Đề-xi-mét",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "dm",
+   "nguon": [
+    "S1",
+    "S8"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN111",
+   "thuat_ngu": "mét",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "m",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN112",
+   "thuat_ngu": "ki-lô-mét",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "km",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN113",
+   "thuat_ngu": "tiền Việt Nam",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": "Tiền Việt Nam (lớp 3)",
+    "ctst": null,
+    "cd": "Tiền Việt Nam (lớp 3)"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN114",
+   "thuat_ngu": "dung tích",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN115",
+   "thuat_ngu": "khối lượng",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN116",
+   "thuat_ngu": "điểm ở giữa",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Điểm ở giữa, trung điểm của đoạn thẳng",
+    "ctst": "Điểm ở giữa, trung điểm của đoạn thẳng",
+    "cd": "Điểm ở giữa, trung điểm của đoạn thẳng"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN117",
+   "thuat_ngu": "trung điểm",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Điểm ở giữa, trung điểm của đoạn thẳng",
+    "ctst": "Điểm ở giữa, trung điểm của đoạn thẳng",
+    "cd": "Điểm ở giữa, trung điểm của đoạn thẳng"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN118",
+   "thuat_ngu": "góc vuông",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Góc, góc vuông, góc không vuông",
+    "ctst": "Góc vuông, góc không vuông",
+    "cd": "Góc vuông, góc không vuông"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN119",
+   "thuat_ngu": "góc không vuông",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Góc, góc vuông, góc không vuông",
+    "ctst": "Góc vuông, góc không vuông",
+    "cd": "Góc vuông, góc không vuông"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN120",
+   "thuat_ngu": "tâm",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Hình tròn. Tâm, bán kính, đường kính của hình tròn",
+    "ctst": null,
+    "cd": "Hình tròn, tâm, đường kính, bán kính"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN121",
+   "thuat_ngu": "bán kính",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Hình tròn. Tâm, bán kính, đường kính của hình tròn",
+    "ctst": null,
+    "cd": "Hình tròn, tâm, đường kính, bán kính"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN122",
+   "thuat_ngu": "đường kính",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Hình tròn. Tâm, bán kính, đường kính của hình tròn",
+    "ctst": null,
+    "cd": "Hình tròn, tâm, đường kính, bán kính"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN123",
+   "thuat_ngu": "đường tròn",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Đường tròn. Chu vi và diện tích hình tròn (lớp 5)",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Lớp 3 vẽ đường tròn bằng compa; lớp 5 nhận biết đường tròn.",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN124",
+   "thuat_ngu": "đỉnh",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN125",
+   "thuat_ngu": "cạnh",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN126",
+   "thuat_ngu": "mặt",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Mặt của khối lập phương, khối hộp chữ nhật.",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN127",
+   "thuat_ngu": "êke",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "CT viết \"êke\".",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN128",
+   "thuat_ngu": "compa",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "CT viết \"compa\".",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN129",
+   "thuat_ngu": "diện tích",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Diện tích của một hình. Xăng-ti-mét vuông",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN130",
+   "thuat_ngu": "chu vi",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Chu vi hình tam giác, hình tứ giác, hình chữ nhật, hình vuông",
+    "ctst": "Chu vi hình tam giác, chu vi hình tứ giác",
+    "cd": "Chu vi hình tam giác, chu vi hình tứ giác"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN131",
+   "thuat_ngu": "xăng-ti-mét vuông",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Diện tích của một hình. Xăng-ti-mét vuông",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "cm²",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN132",
+   "thuat_ngu": "mi-li-mét",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Mi-li-mét",
+    "ctst": "Mi-li-mét",
+    "cd": "Mi-li-mét"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "mm",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN133",
+   "thuat_ngu": "gam",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Gam",
+    "ctst": "Gam",
+    "cd": "Gam"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "g",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN134",
+   "thuat_ngu": "mi-li-lít",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Mi-li-lít",
+    "ctst": "Mi-li-lít",
+    "cd": "Mi-li-lít"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "ml",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN135",
+   "thuat_ngu": "nhiệt độ",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Nhiệt độ. Đơn vị đo nhiệt độ",
+    "ctst": "Nhiệt độ. Đo nhiệt độ",
+    "cd": "Nhiệt độ"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "°C (độ C)",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN136",
+   "thuat_ngu": "góc nhọn",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Góc nhọn, góc tù, góc bẹt",
+    "ctst": "Đo góc - góc nhọn, góc tù, góc bẹt",
+    "cd": "Góc nhọn, góc tù, góc bẹt"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN137",
+   "thuat_ngu": "góc tù",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Góc nhọn, góc tù, góc bẹt",
+    "ctst": "Đo góc - góc nhọn, góc tù, góc bẹt",
+    "cd": "Góc nhọn, góc tù, góc bẹt"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN138",
+   "thuat_ngu": "góc bẹt",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Góc nhọn, góc tù, góc bẹt",
+    "ctst": "Đo góc - góc nhọn, góc tù, góc bẹt",
+    "cd": "Góc nhọn, góc tù, góc bẹt"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN139",
+   "thuat_ngu": "độ (đơn vị đo góc)",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 1,
+   "cach_goi": {
+    "kntt": "Đo góc, đơn vị đo góc",
+    "ctst": null,
+    "cd": "Đơn vị đo góc. Độ"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "Ba bộ đặt tên bài khác nhau.",
+   "nguon": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN140",
+   "thuat_ngu": "thước đo góc",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN141",
+   "thuat_ngu": "hai đường thẳng vuông góc",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Hai đường thẳng vuông góc",
+    "ctst": "Hai đường thẳng vuông góc",
+    "cd": "Hai đường thẳng vuông góc. Vẽ hai đường thẳng vuông góc"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN142",
+   "thuat_ngu": "hai đường thẳng song song",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Hai đường thẳng song song",
+    "ctst": "Hai đường thẳng song song",
+    "cd": "Hai đường thẳng song song. Vẽ hai đường thẳng song song"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN143",
+   "thuat_ngu": "hình bình hành",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Hình bình hành, hình thoi",
+    "ctst": "Hình bình hành",
+    "cd": "Hình bình hành"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN144",
+   "thuat_ngu": "hình thoi",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Hình bình hành, hình thoi",
+    "ctst": "Hình thoi",
+    "cd": "Hình thoi"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN145",
+   "thuat_ngu": "yến, tạ, tấn",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Yến, tạ, tấn",
+    "ctst": "Yến, tạ, tấn",
+    "cd": "Yến, tạ, tấn"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN146",
+   "thuat_ngu": "đề-xi-mét vuông",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Đề-xi-mét vuông, mét vuông, mi-li-mét vuông",
+    "ctst": "Đề-xi-mét vuông",
+    "cd": "Đề-xi-mét vuông"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "dm²",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN147",
+   "thuat_ngu": "mét vuông",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Đề-xi-mét vuông, mét vuông, mi-li-mét vuông",
+    "ctst": "Mét vuông",
+    "cd": "Mét vuông"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "m²",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN148",
+   "thuat_ngu": "mi-li-mét vuông",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Đề-xi-mét vuông, mét vuông, mi-li-mét vuông",
+    "ctst": "Mi-li-mét vuông",
+    "cd": "Mi-li-mét vuông"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "mm²",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN149",
+   "thuat_ngu": "giây",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Giây, thế kỉ",
+    "ctst": "Giây",
+    "cd": "Giây"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN150",
+   "thuat_ngu": "thế kỉ",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Giây, thế kỉ",
+    "ctst": "Thế kỉ",
+    "cd": "Thế kỉ"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Viết \"kỉ\" (i ngắn) như SGK.",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN151",
+   "thuat_ngu": "hình thang",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Hình thang. Diện tích hình thang",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN152",
+   "thuat_ngu": "tam giác nhọn, tam giác vuông, tam giác tù, tam giác đều",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN153",
+   "thuat_ngu": "đường cao",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Đường cao của hình tam giác.",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN154",
+   "thuat_ngu": "hình lập phương",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Trước lớp 5 gọi \"khối lập phương\".",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN155",
+   "thuat_ngu": "hình hộp chữ nhật",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Trước lớp 5 gọi \"khối hộp chữ nhật\".",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN156",
+   "thuat_ngu": "hình trụ",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "Trước lớp 5 gọi \"khối trụ\".",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN157",
+   "thuat_ngu": "hình khai triển",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN158",
+   "thuat_ngu": "ki-lô-mét vuông",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Ki-lô-mét vuông. Héc-ta",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "km²",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN159",
+   "thuat_ngu": "héc-ta",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Ki-lô-mét vuông. Héc-ta",
+    "ctst": null,
+    "cd": "Héc-ta"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "ha",
+   "nguon": [
+    "S1",
+    "S5",
+    "S6"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN160",
+   "thuat_ngu": "thể tích",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Thể tích của một hình",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN161",
+   "thuat_ngu": "xăng-ti-mét khối",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Xăng-ti-mét khối. Đề-xi-mét khối",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "cm³",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN162",
+   "thuat_ngu": "đề-xi-mét khối",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Xăng-ti-mét khối. Đề-xi-mét khối",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "dm³",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN163",
+   "thuat_ngu": "mét khối",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Mét khối",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "m³",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN164",
+   "thuat_ngu": "diện tích xung quanh",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Diện tích xung quanh và diện tích toàn phần của hình hộp chữ nhật",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN165",
+   "thuat_ngu": "diện tích toàn phần",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Diện tích xung quanh và diện tích toàn phần của hình hộp chữ nhật",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN166",
+   "thuat_ngu": "vận tốc",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Vận tốc của một chuyển động đều",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "km/giờ, m/giây",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN167",
+   "thuat_ngu": "chuyển động đều",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Vận tốc của một chuyển động đều",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN168",
+   "thuat_ngu": "quãng đường",
+   "mach": "Hình học và đo lường",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Quãng đường, thời gian của một chuyển động đều",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN169",
+   "thuat_ngu": "kiểm đếm",
+   "mach": "Thống kê và xác suất",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": "Kiểm đếm số lần xuất hiện của một sự kiện (lớp 4)"
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN170",
+   "thuat_ngu": "biểu đồ tranh",
+   "mach": "Thống kê và xác suất",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN171",
+   "thuat_ngu": "có thể, chắc chắn, không thể",
+   "mach": "Thống kê và xác suất",
+   "lop_bat_dau": 2,
+   "lop_trong_yccd": 2,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": "Ôn tập thống kê có thể, chắc chắn, không thể (lớp 3)",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN172",
+   "thuat_ngu": "bảng số liệu",
+   "mach": "Thống kê và xác suất",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Thu thập, phân loại, ghi chép số liệu. Bảng số liệu",
+    "ctst": "Bảng thống kê số liệu",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN173",
+   "thuat_ngu": "khả năng xảy ra",
+   "mach": "Thống kê và xác suất",
+   "lop_bat_dau": 3,
+   "lop_trong_yccd": 3,
+   "cach_goi": {
+    "kntt": "Khả năng xảy ra của một sự kiện",
+    "ctst": "Các khả năng xảy ra của một sự kiện",
+    "cd": null
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S7"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN174",
+   "thuat_ngu": "dãy số liệu thống kê",
+   "mach": "Thống kê và xác suất",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Dãy số liệu thống kê",
+    "ctst": "Dãy số liệu",
+    "cd": "Dãy số liệu thống kê"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN175",
+   "thuat_ngu": "biểu đồ cột",
+   "mach": "Thống kê và xác suất",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": "Biểu đồ cột",
+    "ctst": "Biểu đồ cột",
+    "cd": "Biểu đồ cột"
+   },
+   "ba_bo_khac_nhau": false,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN176",
+   "thuat_ngu": "số lần lặp lại của một sự kiện",
+   "mach": "Thống kê và xác suất",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": null,
+   "cach_goi": {
+    "kntt": "Số lần xuất hiện của một sự kiện",
+    "ctst": "Số lần lặp lại của một sự kiện",
+    "cd": "Kiểm đếm số lần xuất hiện của một sự kiện"
+   },
+   "ba_bo_khac_nhau": true,
+   "khac_ve_thuat_ngu": true,
+   "ghi_chu": "CT nói \"số lần lặp lại của một khả năng xảy ra\"; KNTT và CD nói \"số lần xuất hiện\".",
+   "nguon": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN177",
+   "thuat_ngu": "giá trị trung bình",
+   "mach": "Thống kê và xác suất",
+   "lop_bat_dau": 4,
+   "lop_trong_yccd": 4,
+   "cach_goi": {
+    "kntt": null,
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  },
+  {
+   "id": "TN178",
+   "thuat_ngu": "biểu đồ hình quạt tròn",
+   "mach": "Thống kê và xác suất",
+   "lop_bat_dau": 5,
+   "lop_trong_yccd": 5,
+   "cach_goi": {
+    "kntt": "Biểu đồ hình quạt tròn",
+    "ctst": null,
+    "cd": null
+   },
+   "ba_bo_khac_nhau": null,
+   "khac_ve_thuat_ngu": false,
+   "ghi_chu": "",
+   "nguon": [
+    "S1",
+    "S5"
+   ],
+   "do_tin": "cao",
+   "trang_thai": "Nháp AI, chờ giáo viên xác nhận"
+  }
+ ]
+}

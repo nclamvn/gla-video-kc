@@ -1,0 +1,274 @@
+{
+ "video_id": "TH_04_SO_PS_KHAINIEM__L1",
+ "kc": "TH_04_SO_PS_KHAINIEM",
+ "lop": 4,
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Nhầm tử số với mẫu số",
+ "khuon": "video_loi",
+ "tieu_de": "Lỗi hay gặp: Nhầm tử số với mẫu số",
+ "yccd": "Nhận biết được khái niệm ban đầu về phân số, tử số, mẫu số.",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Nhầm tử số với mẫu số\".",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "thay_loi",
+   "loi_doc": "Thanh kẹo chia năm phần bằng nhau, Tũn ăn hai phần. Tũn viết ngay: năm phần hai.",
+   "hinh": "Tũn tự tin viết 5/2 lên bảng con, cạnh thanh kẹo 5 phần, 2 phần bị cắn.",
+   "chu": "Tũn viết: 5/2",
+   "vat": {
+    "phan": 5,
+    "to_mau": 2
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thanh",
+     "n": 5,
+     "to": 2,
+     "o": [
+      190,
+      190,
+      1000,
+      300
+     ],
+     "luc": 0.2,
+     "luc_to": "@tũn ăn hai phần"
+    },
+    {
+     "loai": "bt",
+     "s": "5/2 ?",
+     "o": [
+      400,
+      520,
+      600,
+      330
+     ],
+     "luc": "@tũn viết ngay",
+     "co": 130,
+     "the": true,
+     "sai": true
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "chi",
+     "bieu_cam": "cuoi",
+     "o": [
+      1320,
+      300,
+      400,
+      665
+     ],
+     "co": 1.6,
+     "luc": 0,
+     "quay": true,
+     "seed": 1,
+     "doi": [
+      [
+       "@tũn viết",
+       "like",
+       "venh"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "kiem_hinh",
+   "loi_doc": "Thử vẽ đúng điều Tũn viết: năm phần hai là chia thành hai phần bằng nhau rồi lấy năm phần. Thanh kẹo chỉ có hai phần, lấy đâu ra năm phần?",
+   "hinh": "Một thanh kẹo chia 2 phần; năm bàn tay nhỏ cùng với tới, ba bàn tay hụt. Dấu hỏi.",
+   "chu": "Chia 2 phần mà lấy 5 phần?",
+   "vat": {
+    "phan": 2
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thanh",
+     "n": 2,
+     "to": 2,
+     "o": [
+      190,
+      220,
+      1000,
+      360
+     ],
+     "luc": "@chia thành hai phần",
+     "nhan": "5/2",
+     "mau_nhan": "tim",
+     "luc_to": "@rồi lấy năm phần"
+    },
+    {
+     "loai": "hoi",
+     "o": [
+      1160,
+      250,
+      200,
+      200
+     ],
+     "luc": "@lấy đâu ra",
+     "co": 0.7
+    },
+    {
+     "loai": "chu",
+     "s": "Chia 2 phần mà lấy 5 phần?",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@lấy đâu ra"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1490,
+      300,
+      400,
+      665
+     ],
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "cach_dung",
+   "loi_doc": "Số dưới gạch là mẫu số: chia mấy phần, ở đây là năm. Số trên là tử số: lấy mấy phần, ở đây là hai. Tũn ăn hai phần năm thanh kẹo.",
+   "hinh": "Trở lại thanh 5 phần. Số 5 bay xuống dưới gạch, số 2 bay lên trên: 2/5. Tũn gật gù.",
+   "chu": "2/5 · dưới: chia 5 · trên: lấy 2",
+   "vat": {
+    "phan": 5,
+    "to_mau": 2
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thanh",
+     "n": 5,
+     "to": 2,
+     "o": [
+      160,
+      220,
+      820,
+      300
+     ],
+     "luc": 0.1
+    },
+    {
+     "loai": "ps",
+     "n": 2,
+     "d": 5,
+     "o": [
+      990,
+      160,
+      560,
+      600
+     ],
+     "luc": "@số dưới gạch",
+     "co": 200,
+     "luc_mau": "@số dưới gạch",
+     "luc_tu": "@số trên",
+     "nhan_mau": "chia 5",
+     "luc_nhan_mau": "@ở đây là năm",
+     "nhan_tu": "lấy 2",
+     "luc_nhan_tu": "@ở đây là hai"
+    },
+    {
+     "loai": "dung_roi",
+     "o": [
+      500,
+      600,
+      160,
+      160
+     ],
+     "luc": "@tũn ăn hai phần năm"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "cau_hoi",
+   "loi_doc": "Nhớ nhé: chia ở dưới, lấy ở trên. Đố con: chiếc bánh chia sáu phần bằng nhau, Mai lấy một phần. Viết phân số thế nào?",
+   "hinh": "Bánh 6 phần đều, Mai cầm 1 phần. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Chia ở dưới, lấy ở trên",
+   "vat": {
+    "phan": 6,
+    "to_mau": 1
+   },
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Chia ở dưới, lấy ở trên",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": "dau"
+    },
+    {
+     "loai": "cau_hoi",
+     "s": null,
+     "chu": null,
+     "o": "hoi",
+     "luc": "@đố con"
+    },
+    {
+     "loai": "banh",
+     "n": 6,
+     "to": 1,
+     "o": [
+      560,
+      400,
+      600,
+      330
+     ],
+     "luc": "@chiếc bánh chia sáu",
+     "luc_to": "@mai lấy một phần"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 2
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Chiếc bánh chia sáu phần bằng nhau, Mai lấy một phần. Viết phân số chỉ phần Mai lấy.",
+  "lang_s": 3,
+  "dap_an": "1/6",
+  "giai": "Một phần sáu. Chia sáu phần, viết sáu ở dưới; lấy một phần, viết một ở trên.",
+  "phuong_an": [
+   {
+    "text": "1/6",
+    "ma_loi": null
+   },
+   {
+    "text": "6/1",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Chia ở dưới, lấy ở trên"
+}

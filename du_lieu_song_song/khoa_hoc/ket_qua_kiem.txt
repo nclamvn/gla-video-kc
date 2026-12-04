@@ -1,0 +1,35 @@
+Số KC: 152
+Quan niệm sai: 133 (có nguồn: 54, trong đó nguồn đã đọc: 47; nháp AI chưa có nguồn: 79)
+Video ước tính: 152 khái niệm + 133 lỗi = 285
+
+Theo lớp: KC | quan niệm sai | video
+  Lớp 1 (Tự nhiên và Xã hội): 29 | 21 | 50
+  Lớp 2 (Tự nhiên và Xã hội): 22 | 14 | 36
+  Lớp 3 (Tự nhiên và Xã hội): 29 | 22 | 51
+  Lớp 4 (Khoa học): 43 | 47 | 90
+  Lớp 5 (Khoa học): 29 | 29 | 58
+
+Theo chủ đề (lớp: số KC):
+  Gia đình: L1=6, L2=4, L3=4  (cộng 14)
+  Trường học: L1=4, L2=2, L3=3  (cộng 9)
+  Cộng đồng địa phương: L1=5, L2=4, L3=2  (cộng 11)
+  Thực vật và động vật: L1=4, L2=3, L3=6, L4=6, L5=6  (cộng 25)
+  Con người và sức khỏe: L1=7, L2=6, L3=6, L4=5, L5=5  (cộng 29)
+  Trái Đất và bầu trời: L1=3, L2=3, L3=8  (cộng 14)
+  Chất: L4=14, L5=6  (cộng 20)
+  Năng lượng: L4=12, L5=7  (cộng 19)
+  Nấm, vi khuẩn: L4=4, L5=3  (cộng 7)
+  Sinh vật và môi trường: L4=2, L5=2  (cộng 4)
+
+Theo khuôn:
+  HT · Hiện tượng – giải thích: 22
+  QT · Quy trình, vòng đời, chu trình: 11
+  PL · Phân loại – so sánh: 24
+  CT · Cấu tạo – chức năng: 19
+  TN · Thí nghiệm an toàn tại nhà: 15
+  AT · An toàn và thói quen: 43
+  XH · Đời sống – xã hội: 18
+
+KC có cờ: TX_01_CN_VUNGRIENGTU (nhạy cảm: cần duyệt kĩ lời và hình); TX_03_TR_KHAOSAT_ANTOAN (chủ yếu là hoạt động nhóm: video chỉ hướng dẫn cách làm); TX_03_CN_CHATCOHAI (nhạy cảm: cần duyệt kĩ lời và hình); KH_05_CN_HINHTHANH (nhạy cảm: cần duyệt kĩ lời và hình); KH_05_CN_DAYTHI (nhạy cảm: cần duyệt kĩ lời và hình); KH_05_CN_XAMHAI (nhạy cảm: cần duyệt kĩ lời và hình)
+
+Lỗi kiểm: 0

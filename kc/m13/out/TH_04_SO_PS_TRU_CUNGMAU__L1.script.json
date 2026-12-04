@@ -1,0 +1,75 @@
+{
+ "video_id": "TH_04_SO_PS_TRU_CUNGMAU__L1",
+ "kc": "TH_04_SO_PS_TRU_CUNGMAU",
+ "lop": 4,
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Trừ cả mẫu số với nhau",
+ "khuon": "video_loi",
+ "tieu_de": "Lỗi hay gặp: Trừ cả mẫu số với nhau",
+ "yccd": "Thực hiện được phép trừ hai phân số có cùng mẫu số.",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Trừ cả mẫu số với nhau\".",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "thay_loi",
+   "loi_doc": "Tũn tính bốn phần bảy trừ một phần bảy: trừ tử được ba, trừ mẫu được sáu. Tũn viết ba phần sáu.",
+   "hinh": "Tũn viết 4/7 − 1/7 = 3/6, mũi tên trừ ở cả tử và mẫu.",
+   "chu": "4/7 − 1/7 = 3/6 ?",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 2,
+   "nhip": "kiem_hinh",
+   "loi_doc": "Trên chai chia bảy vạch: nước tới bốn vạch, rót ra một vạch, còn ba vạch. Chai vẫn chia bảy vạch, đâu thành sáu vạch.",
+   "hinh": "Chai 7 vạch, mực nước hạ từ 4 xuống 3. Nhãn \"7 vạch\" vẫn giữ nguyên.",
+   "chu": "Chai vẫn chia 7 vạch",
+   "vat": {
+    "vach": 7,
+    "con": 3
+   },
+   "lang_s": 0
+  },
+  {
+   "id": 3,
+   "nhip": "cach_dung",
+   "loi_doc": "Trừ tử số, giữ nguyên mẫu số: bốn phần bảy trừ một phần bảy bằng ba phần bảy.",
+   "hinh": "Thẻ 4/7 − 1/7 = 3/7, mẫu 7 có khóa nhỏ.",
+   "chu": "4/7 − 1/7 = 3/7",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 4,
+   "nhip": "cau_hoi",
+   "loi_doc": "Nhớ nhé: trừ tử, giữ mẫu. Đố con: năm phần chín trừ hai phần chín bằng bao nhiêu?",
+   "hinh": "Thẻ 5/9 − 2/9 = ?. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Trừ tử, giữ mẫu",
+   "vat": {},
+   "lang_s": 3
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Năm phần chín trừ hai phần chín bằng bao nhiêu?",
+  "lang_s": 3,
+  "dap_an": "3/9",
+  "giai": "Ba phần chín. Trừ tử số: năm trừ hai bằng ba. Mẫu số chín giữ nguyên vì vẫn chia chín phần.",
+  "phuong_an": [
+   {
+    "text": "3/9",
+    "ma_loi": null
+   },
+   {
+    "text": "3/0",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Trừ tử, giữ mẫu"
+}

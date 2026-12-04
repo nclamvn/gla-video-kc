@@ -1,0 +1,74 @@
+== TH_04_SO_PS_CONG_CUNGMAU__KN.script.json (lớp 4): sạch
+== TH_04_SO_PS_CONG_CUNGMAU__L1.script.json (lớp 4): 11 goi_y
+  [goi_y] tieu_de: "Cộng tử" … 'Lỗi hay gặp: Cộng tử với tử, mẫu với mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 1: "cộng tử" … 'n năm cộng một phần năm: cộng tử được ba, cộng mẫu được m' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 1: "cộng mẫu" … 'ần năm: cộng tử được ba, cộng mẫu được mười. Tũn viết ba p' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 4: "cộng tử" … 'Nhớ nhé: cộng tử, giữ mẫu. Đố con: ba phầ' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 4: "giữ mẫu" … 'Nhớ nhé: cộng tử, giữ mẫu. Đố con: ba phần tám cộn' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chu cảnh 4: "Cộng tử" … 'Cộng tử, giữ mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chu cảnh 4: "giữ mẫu" … 'Cộng tử, giữ mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chot: "Cộng tử" … 'Cộng tử, giữ mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chot: "giữ mẫu" … 'Cộng tử, giữ mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] tieu_de: "tử với tử" … 'Lỗi hay gặp: Cộng tử với tử, mẫu với mẫu' → tử số với tử số, mẫu số với mẫu số (Nói đủ thuật ngữ như SGK.)
+  [goi_y] tieu_de: "mẫu với mẫu" … 'hay gặp: Cộng tử với tử, mẫu với mẫu' → tử số với tử số, mẫu số với mẫu số (Nói đủ thuật ngữ như SGK.)
+== TH_04_SO_PS_CONG_KHACMAU__KN.script.json (lớp 4): 1 canh_bao, 4 goi_y
+  [canh_bao] loi_doc cảnh 5: "mẫu số chung" … 'ước, rồi cộng tử số, giữ mẫu số chung.' → quy đồng mẫu số (Lớp 4 nói quy đồng mẫu số; "mẫu số chung" có ở lớp 5.)
+  [goi_y] chu cảnh 5: "cộng tử" … 'Quy đồng trước, cộng tử sau' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] hinh cảnh 5: "cộng tử" … ' hai bước: "quy đồng" → "cộng tử, giữ mẫu".' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] hinh cảnh 5: "giữ mẫu" … ': "quy đồng" → "cộng tử, giữ mẫu".' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chot: "cộng tử" … 'Quy đồng trước, cộng tử sau' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+== TH_04_SO_PS_CONG_KHACMAU__L1.script.json (lớp 4): 10 goi_y
+  [goi_y] tieu_de: "Cộng tử" … 'Lỗi hay gặp: Cộng tử với tử, mẫu với mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 1: "cộng tử" … 'ần hai cộng một phần tư: cộng tử được hai, cộng mẫu được ' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 1: "cộng mẫu" … 'ần tư: cộng tử được hai, cộng mẫu được sáu. Tũn viết hai p' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 3: "cộng tử" … 'ai bằng hai phần tư. Rồi cộng tử, giữ mẫu: hai phần tư cộ' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 3: "giữ mẫu" … 'ai phần tư. Rồi cộng tử, giữ mẫu: hai phần tư cộng một ph' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 4: "cộng tử" … 'Nhớ nhé: quy đồng trước, cộng tử sau. Đố con: một phần ba' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chu cảnh 4: "cộng tử" … 'Quy đồng trước, cộng tử sau' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chot: "cộng tử" … 'Quy đồng trước, cộng tử sau' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] tieu_de: "tử với tử" … 'Lỗi hay gặp: Cộng tử với tử, mẫu với mẫu' → tử số với tử số, mẫu số với mẫu số (Nói đủ thuật ngữ như SGK.)
+  [goi_y] tieu_de: "mẫu với mẫu" … 'hay gặp: Cộng tử với tử, mẫu với mẫu' → tử số với tử số, mẫu số với mẫu số (Nói đủ thuật ngữ như SGK.)
+== TH_04_SO_PS_DOCVIET__KN.script.json (lớp 4): sạch
+== TH_04_SO_PS_DOCVIET__L1.script.json (lớp 4): sạch
+== TH_04_SO_PS_KHAINIEM__KN.script.json (lớp 4): sạch
+== TH_04_SO_PS_KHAINIEM__L1.script.json (lớp 4): sạch
+== TH_04_SO_PS_QUYDONG_L4__KN.script.json (lớp 4): 4 goi_y
+  [goi_y] loi_doc cảnh 4: "đổi mẫu" … 'ổi, chỉ cắt nhỏ hơn. Nếu đổi mẫu thành sáu mà giữ tử là m' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 4: "giữ tử" … 'Nếu đổi mẫu thành sáu mà giữ tử là một, phần tô màu bị n' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 5: "Lấy mẫu" … 'Lấy mẫu lớn chia mẫu bé, rồi nhâ' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 5: "chia mẫu" … 'Lấy mẫu lớn chia mẫu bé, rồi nhân cả tử và mẫ' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+== TH_04_SO_PS_QUYDONG_L4__L1.script.json (lớp 4): 1 goi_y
+  [goi_y] hinh cảnh 1: "giữ tử" … 'gạch số 2 ở mẫu, viết 4, giữ tử là 1: 1/2 → 1/4.' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+== TH_04_SO_PS_RUTGON_L4__KN.script.json (lớp 4): 6 goi_y
+  [goi_y] chu cảnh 5: "chia tử" … 'Cùng chia tử và mẫu, đến khi tối giản' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chot: "chia tử" … 'Cùng chia tử và mẫu, đến khi tối giản' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 4: "phân số tối giản" … 'một, nên một phần hai là phân số tối giản. Muốn nhanh hơn, có thể ' (Không có trong YCCĐ; KNTT lớp 4 có dùng, CTST dùng "dạng tối giản". Được dùng từ lớp 4.)
+  [goi_y] loi_doc cảnh 5: "phân số tối giản" … 'ùng một số, đến khi được phân số tối giản.' (Không có trong YCCĐ; KNTT lớp 4 có dùng, CTST dùng "dạng tối giản". Được dùng từ lớp 4.)
+  [goi_y] loi_doc cảnh 6: "phân số tối giản" … 'u phần mười hai, ta được phân số tối giản nào?' (Không có trong YCCĐ; KNTT lớp 4 có dùng, CTST dùng "dạng tối giản". Được dùng từ lớp 4.)
+  [goi_y] cau_hoi.hoi: "phân số tối giản" … 'n sáu phần mười hai được phân số tối giản nào?' (Không có trong YCCĐ; KNTT lớp 4 có dùng, CTST dùng "dạng tối giản". Được dùng từ lớp 4.)
+== TH_04_SO_PS_RUTGON_L4__L1.script.json (lớp 4): 3 goi_y
+  [goi_y] tieu_de: "Chia tử" … 'Lỗi hay gặp: Chia tử và mẫu cho hai số khác n' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 4: "phân số tối giản" … 'n tám phần mười hai được phân số tối giản nào?' (Không có trong YCCĐ; KNTT lớp 4 có dùng, CTST dùng "dạng tối giản". Được dùng từ lớp 4.)
+  [goi_y] cau_hoi.hoi: "phân số tối giản" … 'n tám phần mười hai được phân số tối giản nào?' (Không có trong YCCĐ; KNTT lớp 4 có dùng, CTST dùng "dạng tối giản". Được dùng từ lớp 4.)
+== TH_04_SO_PS_SOSANH_CUNGMAU__KN.script.json (lớp 4): sạch
+== TH_04_SO_PS_SOSANH_CUNGMAU__L1.script.json (lớp 4): sạch
+== TH_04_SO_PS_SOSANH_KHACMAU__KN.script.json (lớp 4): sạch
+== TH_04_SO_PS_SOSANH_KHACMAU__L1.script.json (lớp 4): sạch
+== TH_04_SO_PS_TINHCHAT__KN.script.json (lớp 4): 2 goi_y
+  [goi_y] tieu_de: "Hai phân số bằng nhau" … 'Hai phân số bằng nhau' → phân số bằng nhau (Tên bài SGK: "Phân số bằng nhau" (CTST, CD). Dùng trong câu thì được; tên video nên khớp sách.)
+  [goi_y] chu cảnh 4: "nhân tử" … 'Chỉ nhân tử: phần kẹo thay đổi' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+== TH_04_SO_PS_TINHCHAT__L1.script.json (lớp 4): 2 goi_y
+  [goi_y] tieu_de: "Nhân tử" … 'Lỗi hay gặp: Nhân tử mà không nhân mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] tieu_de: "nhân mẫu" … 'ay gặp: Nhân tử mà không nhân mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+== TH_04_SO_PS_TRU_CUNGMAU__KN.script.json (lớp 4): sạch
+== TH_04_SO_PS_TRU_CUNGMAU__L1.script.json (lớp 4): 8 goi_y
+  [goi_y] loi_doc cảnh 1: "trừ tử" … 'ần bảy trừ một phần bảy: trừ tử được ba, trừ mẫu được sá' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 1: "trừ mẫu" … 'hần bảy: trừ tử được ba, trừ mẫu được sáu. Tũn viết ba ph' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 4: "trừ tử" … 'Nhớ nhé: trừ tử, giữ mẫu. Đố con: năm ph' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] loi_doc cảnh 4: "giữ mẫu" … 'Nhớ nhé: trừ tử, giữ mẫu. Đố con: năm phần chín t' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chu cảnh 4: "Trừ tử" … 'Trừ tử, giữ mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chu cảnh 4: "giữ mẫu" … 'Trừ tử, giữ mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chot: "Trừ tử" … 'Trừ tử, giữ mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+  [goi_y] chot: "giữ mẫu" … 'Trừ tử, giữ mẫu' → nói đủ "tử số", "mẫu số" (SGK luôn nói đủ "tử số", "mẫu số"; nói tắt "tử", "mẫu" chỉ nên dùng sau khi đã nói đủ trong cùng video.)
+
+Tổng: 20 tệp; 0 loi, 1 canh_bao, 51 goi_y

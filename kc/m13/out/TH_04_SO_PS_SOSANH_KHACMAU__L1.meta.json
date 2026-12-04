@@ -1,0 +1,53 @@
+{
+ "video_id": "TH_04_SO_PS_SOSANH_KHACMAU__L1",
+ "kc": "TH_04_SO_PS_SOSANH_KHACMAU",
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Cho phân số có mẫu lớn hơn là lớn hơn",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Cho phân số có mẫu lớn hơn là lớn hơn\".",
+ "thoi_luong_s": 0,
+ "mo_khi": "học sinh chọn phương án gắn L1 (\"Cho phân số có mẫu lớn hơn là lớn hơn\")",
+ "cau_kiem_tra_lai": [
+  {
+   "hoi": "Một phần hai và ba phần tám, phân số nào lớn hơn?",
+   "dap_an": "1/2",
+   "phuong_an": [
+    {
+     "text": "1/2",
+     "ma_loi": null
+    },
+    {
+     "text": "3/8",
+     "ma_loi": "L1"
+    }
+   ]
+  },
+  {
+   "hoi": "Hai phần ba và bốn phần chín, phân số nào lớn hơn?",
+   "dap_an": "2/3",
+   "phuong_an": [
+    {
+     "text": "2/3",
+     "ma_loi": null
+    },
+    {
+     "text": "4/9",
+     "ma_loi": "L2"
+    }
+   ]
+  }
+ ],
+ "neu_van_sai": {
+  "mo_video": "TH_04_SO_PS_SOSANH_KHACMAU__KN",
+  "sau_2_video": "báo giáo viên/phụ huynh"
+ },
+ "kc_tien_quyet": [
+  "TH_04_SO_PS_QUYDONG_L4",
+  "TH_04_SO_PS_SOSANH_CUNGMAU"
+ ],
+ "moc": [],
+ "duyet": {
+  "tu_uyen": null,
+  "giao_vien": null
+ }
+}

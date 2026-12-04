@@ -1,0 +1,61 @@
+{
+ "video_id": "TH_04_SO_PS_CONG_KHACMAU__KN",
+ "kc": "TH_04_SO_PS_CONG_KHACMAU",
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "muc_tieu": "Học sinh cộng được hai phân số khi một mẫu số chia hết cho mẫu số kia: quy đồng rồi cộng tử số.",
+ "thoi_luong_s": 0,
+ "mo_khi": "học sinh chưa nắm khái niệm (trả lời sai câu hỏi mở đầu hoặc tự yêu cầu xem lại)",
+ "cau_kiem_tra_lai": [
+  {
+   "hoi": "Một phần ba cộng một phần sáu bằng bao nhiêu?",
+   "dap_an": "3/6",
+   "phuong_an": [
+    {
+     "text": "3/6",
+     "ma_loi": null
+    },
+    {
+     "text": "2/9",
+     "ma_loi": "L1"
+    },
+    {
+     "text": "2/6",
+     "ma_loi": "L2"
+    }
+   ]
+  },
+  {
+   "hoi": "Hai phần năm cộng ba phần mười bằng bao nhiêu?",
+   "dap_an": "7/10",
+   "phuong_an": [
+    {
+     "text": "7/10",
+     "ma_loi": null
+    },
+    {
+     "text": "5/15",
+     "ma_loi": "L1"
+    },
+    {
+     "text": "5/10",
+     "ma_loi": "L2"
+    }
+   ]
+  }
+ ],
+ "neu_van_sai": {
+  "mo_video": "TH_04_SO_PS_QUYDONG_L4__KN",
+  "sau_2_video": "báo giáo viên/phụ huynh"
+ },
+ "kc_tien_quyet": [
+  "TH_04_SO_PS_QUYDONG_L4",
+  "TH_04_SO_PS_CONG_CUNGMAU"
+ ],
+ "moc": [],
+ "duyet": {
+  "tu_uyen": null,
+  "giao_vien": null
+ }
+}

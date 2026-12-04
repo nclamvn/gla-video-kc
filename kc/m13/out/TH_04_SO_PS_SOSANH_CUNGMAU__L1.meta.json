@@ -1,0 +1,52 @@
+{
+ "video_id": "TH_04_SO_PS_SOSANH_CUNGMAU__L1",
+ "kc": "TH_04_SO_PS_SOSANH_CUNGMAU",
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Nhìn mẫu số thay vì tử số",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Nhìn mẫu số thay vì tử số\".",
+ "thoi_luong_s": 0,
+ "mo_khi": "học sinh chọn phương án gắn L1 (\"Nhìn mẫu số thay vì tử số\")",
+ "cau_kiem_tra_lai": [
+  {
+   "hoi": "Ba phần bảy và năm phần bảy, phân số nào lớn hơn?",
+   "dap_an": "5/7",
+   "phuong_an": [
+    {
+     "text": "5/7",
+     "ma_loi": null
+    },
+    {
+     "text": "Bằng nhau",
+     "ma_loi": "L1"
+    }
+   ]
+  },
+  {
+   "hoi": "Xếp từ bé đến lớn: năm phần tám, hai phần tám, bảy phần tám.",
+   "dap_an": "2/8; 5/8; 7/8",
+   "phuong_an": [
+    {
+     "text": "2/8; 5/8; 7/8",
+     "ma_loi": null
+    },
+    {
+     "text": "Bằng nhau",
+     "ma_loi": "L1"
+    }
+   ]
+  }
+ ],
+ "neu_van_sai": {
+  "mo_video": "TH_04_SO_PS_SOSANH_CUNGMAU__KN",
+  "sau_2_video": "báo giáo viên/phụ huynh"
+ },
+ "kc_tien_quyet": [
+  "TH_04_SO_PS_KHAINIEM"
+ ],
+ "moc": [],
+ "duyet": {
+  "tu_uyen": null,
+  "giao_vien": null
+ }
+}

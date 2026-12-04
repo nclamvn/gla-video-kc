@@ -1,0 +1,6 @@
+TH_02_TK_XS_XS_THUATNGU (lớp 2) [canh_bao] Tên KC: "khả năng xảy ra" … 'Làm quen khả năng xảy ra của sự kiện'
+TH_03_SO_PS_1_PHAN_N (lớp 3) [loi] Tên KC: "phân số" … 'Làm quen với phân số' → một phần hai, một phần ba... (một phần mấy)
+TH_03_SO_PS_LAYRA (lớp 3) [loi] Tên KC: "phân số" … 'Làm quen với phân số' → một phần hai, một phần ba... (một phần mấy)
+TH_03_HH_DL_DOIDONVI_TG_L3 (lớp 3) [canh_bao] Lỗi hay gặp: "số thập phân" … 'phút ; Tính giờ phút như số thập phân'
+
+Đã quét 304 dòng KC (tên KC và lỗi hay gặp); 4 chỗ mức lỗi/cảnh báo.

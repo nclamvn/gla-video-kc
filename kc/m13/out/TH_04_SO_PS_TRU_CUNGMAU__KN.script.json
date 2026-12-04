@@ -1,0 +1,97 @@
+{
+ "video_id": "TH_04_SO_PS_TRU_CUNGMAU__KN",
+ "kc": "TH_04_SO_PS_TRU_CUNGMAU",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "quy_trinh_tinh",
+ "tieu_de": "Trừ hai phân số cùng mẫu số",
+ "yccd": "Thực hiện được phép trừ hai phân số có cùng mẫu số.",
+ "muc_tieu": "Học sinh trừ được hai phân số cùng mẫu số bằng cách trừ tử số, giữ nguyên mẫu số.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Chai nước chia sáu vạch bằng nhau, đang có nước tới năm vạch: năm phần sáu chai. Tũn rót ra hai vạch. Trong chai còn bao nhiêu?",
+   "hinh": "Chai có 6 vạch, nước tới vạch 5. Tũn rót ra cốc, mực nước hạ 2 vạch.",
+   "chu": "Có 5/6 chai · rót ra 2/6",
+   "vat": {
+    "vach": 6,
+    "co": 5,
+    "rot": 2
+   },
+   "lang_s": 0
+  },
+  {
+   "id": 2,
+   "nhip": "mo_hinh",
+   "loi_doc": "Từ năm vạch bớt hai vạch, còn ba vạch. Các vạch chia trên chai vẫn là sáu.",
+   "hinh": "Mực nước dừng ở vạch 3, đếm lùi 5 → 4 → 3. Sáu vạch chia vẫn in trên chai.",
+   "chu": "5 vạch − 2 vạch = 3 vạch",
+   "vat": {
+    "vach": 6,
+    "con": 3
+   },
+   "lang_s": 0
+  },
+  {
+   "id": 3,
+   "nhip": "tung_buoc",
+   "loi_doc": "Viết phép tính: năm phần sáu trừ hai phần sáu bằng ba phần sáu. Trừ tử số, giữ nguyên mẫu số.",
+   "hinh": "Phép tính 5/6 − 2/6 = 3/6 hiện từng phần; tử số 5 bớt 2 còn 3; mẫu 6 đứng yên.",
+   "chu": "5/6 − 2/6 = 3/6",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 4,
+   "nhip": "thu_lai",
+   "loi_doc": "Nếu trừ cả mẫu số, sáu trừ sáu bằng không, ta được ba phần không. Không có cái chai nào chia thành không phần cả.",
+   "hinh": "Thẻ 3/0 với chai không có vạch nào, dấu hỏi lớn. Rồi trở lại chai 6 vạch.",
+   "chu": "Trừ cả mẫu: 3/0 vô lý",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Trừ hai phân số cùng mẫu số: trừ tử số, giữ nguyên mẫu số.",
+   "hinh": "Thẻ tóm tắt: \"−\" ở tử, khóa nhỏ ở mẫu.",
+   "chu": "Trừ tử số, giữ nguyên mẫu số",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: bảy phần chín trừ bốn phần chín bằng bao nhiêu?",
+   "hinh": "Thẻ 7/9 − 4/9 = ?. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "7/9 − 4/9 = ?",
+   "vat": {},
+   "lang_s": 3
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Bảy phần chín trừ bốn phần chín bằng bao nhiêu?",
+  "lang_s": 3,
+  "dap_an": "3/9",
+  "giai": "Ba phần chín. Trừ tử số: bảy trừ bốn bằng ba. Mẫu số chín giữ nguyên vì vẫn chia chín phần.",
+  "phuong_an": [
+   {
+    "text": "3/9",
+    "ma_loi": null
+   },
+   {
+    "text": "3/0",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Trừ tử số, giữ nguyên mẫu số"
+}

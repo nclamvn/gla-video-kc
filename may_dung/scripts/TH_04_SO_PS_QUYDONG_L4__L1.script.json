@@ -1,0 +1,256 @@
+{
+ "video_id": "TH_04_SO_PS_QUYDONG_L4__L1",
+ "kc": "TH_04_SO_PS_QUYDONG_L4",
+ "lop": 4,
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số",
+ "khuon": "video_loi",
+ "tieu_de": "Lỗi hay gặp: Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số",
+ "yccd": "Thực hiện được việc quy đồng mẫu số hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại.",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số\".",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "thay_loi",
+   "loi_doc": "Quy đồng một phần hai và ba phần tư, Tũn đổi một phần hai thành một phần tư.",
+   "hinh": "Tũn gạch số 2 ở mẫu, viết 4, giữ tử là 1: 1/2 → 1/4.",
+   "chu": "1/2 thành 1/4 ?",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "1/2 và 3/4",
+     "o": [
+      250,
+      230,
+      980,
+      520
+     ],
+     "luc": 0.2,
+     "co": 125,
+     "the": true,
+     "den": "@tũn đổi"
+    },
+    {
+     "loai": "bt",
+     "s": "1/2 -> 1/4 ?",
+     "o": [
+      250,
+      230,
+      980,
+      520
+     ],
+     "luc": "@tũn đổi",
+     "co": 125,
+     "the": true,
+     "sai": true
+    },
+    {
+     "loai": "hoi",
+     "o": [
+      1060,
+      240,
+      200,
+      200
+     ],
+     "luc": "@thành một phần tư+0.4",
+     "co": 0.55
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "chi",
+     "bieu_cam": "cuoi",
+     "o": [
+      1320,
+      300,
+      400,
+      665
+     ],
+     "co": 1.6,
+     "luc": 0,
+     "quay": true,
+     "seed": 1,
+     "doi": [
+      [
+       "@tũn đổi",
+       "like",
+       "venh"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "kiem_hinh",
+   "loi_doc": "Trên hình, một phần hai là nửa cái bánh, còn một phần tư chỉ là một góc nhỏ. Phần bánh bị nhỏ đi một nửa.",
+   "hinh": "Hai bánh: nửa bánh sáng (1/2) cạnh một góc sáng (1/4). Đường dóng lệch nhau.",
+   "chu": "Nửa bánh không bằng một góc",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "banh",
+     "n": 2,
+     "to": 1,
+     "o": "trai_t",
+     "luc": "@một phần hai là",
+     "nhan": "1/2"
+    },
+    {
+     "loai": "banh",
+     "n": 4,
+     "to": 1,
+     "o": "phai_t",
+     "luc": "@một phần tư chỉ",
+     "nhan": "1/4",
+     "mau_nhan": "tim"
+    },
+    {
+     "loai": "chu",
+     "s": "Nửa bánh không bằng một góc",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@nhỏ đi một nửa"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "ngac_nhien",
+     "o": [
+      1490,
+      300,
+      400,
+      665
+     ],
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1,
+     "doi": [
+      [
+       "@nhỏ đi một nửa",
+       null,
+       "bankhoan"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "cach_dung",
+   "loi_doc": "Mẫu số nhân hai thì tử số cũng nhân hai: một phần hai bằng hai phần tư. Phần bánh giữ nguyên, chỉ cắt nhỏ hơn.",
+   "hinh": "Bánh 1/2 cắt đôi mỗi phần thành 4 phần, 2 phần sáng. Thẻ 1/2 = 2/4 với \"×2\" trên và dưới.",
+   "chu": "1/2 = 2/4",
+   "vat": {
+    "phan": 4,
+    "to_mau": 2
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "banh",
+     "n": 2,
+     "to": 1,
+     "o": "trai_t",
+     "luc": 0.1,
+     "cat": 2,
+     "luc_cat": "@chỉ cắt"
+    },
+    {
+     "loai": "bt",
+     "s": "1/2 = 2/4",
+     "o": "phai_t",
+     "luc": "@mẫu số nhân hai",
+     "co": 130,
+     "nhan": "x2",
+     "luc_nhan": "@tử số cũng nhân",
+     "luc_kq": "@bằng hai phần tư",
+     "dung": true
+    },
+    {
+     "loai": "dung_roi",
+     "o": [
+      1580,
+      250,
+      160,
+      160
+     ],
+     "luc": "@phần bánh giữ nguyên"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "cau_hoi",
+   "loi_doc": "Nhớ nhé: mẫu nhân mấy, tử nhân bấy nhiêu. Đố con: quy đồng hai phần ba với mẫu số chín, ta được phân số nào?",
+   "hinh": "Thẻ 2/3 → ?/9. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Mẫu nhân mấy, tử nhân bấy nhiêu",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Mẫu nhân mấy, tử nhân bấy nhiêu",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": "dau"
+    },
+    {
+     "loai": "cau_hoi",
+     "s": "2/3 -> ?/9",
+     "chu": null,
+     "o": "hoi",
+     "luc": "@đố con"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 2
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Quy đồng hai phần ba với mẫu số chín được phân số nào?",
+  "lang_s": 3,
+  "dap_an": "6/9",
+  "giai": "Sáu phần chín. Chín chia ba được ba; nhân cả tử và mẫu của hai phần ba với ba.",
+  "phuong_an": [
+   {
+    "text": "6/9",
+    "ma_loi": null
+   },
+   {
+    "text": "2/9",
+    "ma_loi": "L1"
+   },
+   {
+    "text": "4/9",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Mẫu nhân mấy, tử nhân bấy nhiêu"
+}

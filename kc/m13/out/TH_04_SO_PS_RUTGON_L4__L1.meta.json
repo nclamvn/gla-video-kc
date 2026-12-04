@@ -1,0 +1,60 @@
+{
+ "video_id": "TH_04_SO_PS_RUTGON_L4__L1",
+ "kc": "TH_04_SO_PS_RUTGON_L4",
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Chia tử và mẫu cho hai số khác nhau",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Chia tử và mẫu cho hai số khác nhau\".",
+ "thoi_luong_s": 0,
+ "mo_khi": "học sinh chọn phương án gắn L1 (\"Chia tử và mẫu cho hai số khác nhau\")",
+ "cau_kiem_tra_lai": [
+  {
+   "hoi": "Rút gọn sáu phần mười hai được phân số tối giản nào?",
+   "dap_an": "1/2",
+   "phuong_an": [
+    {
+     "text": "1/2",
+     "ma_loi": null
+    },
+    {
+     "text": "3/4",
+     "ma_loi": "L1"
+    },
+    {
+     "text": "3/6",
+     "ma_loi": "L2"
+    }
+   ]
+  },
+  {
+   "hoi": "Rút gọn mười phần mười lăm được phân số tối giản nào?",
+   "dap_an": "2/3",
+   "phuong_an": [
+    {
+     "text": "2/3",
+     "ma_loi": null
+    },
+    {
+     "text": "5/5",
+     "ma_loi": "L1"
+    },
+    {
+     "text": "10/15",
+     "ma_loi": "L2"
+    }
+   ]
+  }
+ ],
+ "neu_van_sai": {
+  "mo_video": "TH_04_SO_PS_RUTGON_L4__KN",
+  "sau_2_video": "báo giáo viên/phụ huynh"
+ },
+ "kc_tien_quyet": [
+  "TH_04_SO_PS_TINHCHAT"
+ ],
+ "moc": [],
+ "duyet": {
+  "tu_uyen": null,
+  "giao_vien": null
+ }
+}

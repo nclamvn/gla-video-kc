@@ -1,0 +1,269 @@
+{
+ "video_id": "TH_04_SO_PS_SOSANH_KHACMAU__KN",
+ "kc": "TH_04_SO_PS_SOSANH_KHACMAU",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "khai_niem_so",
+ "tieu_de": "So sánh phân số khác mẫu số",
+ "yccd": "So sánh và sắp xếp được thứ tự các phân số trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại.",
+ "muc_tieu": "Học sinh so sánh được hai phân số khác mẫu số (một mẫu chia hết cho mẫu kia) bằng cách quy đồng rồi so tử số.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Hai chai nước như nhau. Mai uống hai phần ba chai, Tũn uống năm phần sáu chai. Ai uống nhiều hơn?",
+   "hinh": "Hai chai trong suốt cạnh nhau, chai của Mai có 3 vạch chia, chai của Tũn có 6 vạch chia. Hai bạn cầm cốc.",
+   "chu": "Mai: 2/3 · Tũn: 5/6",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chai",
+     "vach": 3,
+     "muc": 3,
+     "o": "trai_t",
+     "luc": 0.2,
+     "co": 0.9,
+     "muc2": 1,
+     "luc_muc2": "@mai uống",
+     "nhan": "Mai"
+    },
+    {
+     "loai": "chai",
+     "vach": 6,
+     "muc": 6,
+     "o": "phai_t",
+     "luc": 0.2,
+     "co": 0.9,
+     "muc2": 1,
+     "luc_muc2": "@tũn uống",
+     "nhan": "Tũn"
+    },
+    {
+     "loai": "bt",
+     "s": "Mai: 2/3 · Tũn: 5/6",
+     "o": "duoi_cao",
+     "luc": "@mai uống",
+     "co": 72,
+     "hien": "lan_luot",
+     "luc_het": "@tũn uống"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "vat_that",
+   "loi_doc": "Mẫu số khác nhau thì các phần to nhỏ khác nhau: phần ba to, phần sáu nhỏ. Chưa so tử số ngay được.",
+   "hinh": "Phóng to vạch chia: một khoảng \"phần ba\" cao gấp đôi một khoảng \"phần sáu\".",
+   "chu": "Khác mẫu: các phần không to bằng nhau",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chai",
+     "vach": 3,
+     "muc": 1,
+     "o": "trai_t",
+     "luc": 0.1,
+     "co": 0.9,
+     "nhan": "1/3"
+    },
+    {
+     "loai": "chai",
+     "vach": 6,
+     "muc": 1,
+     "o": "phai_t",
+     "luc": 0.1,
+     "co": 0.9,
+     "nhan": "1/6"
+    },
+    {
+     "loai": "chu",
+     "s": "Khác mẫu: các phần không bằng nhau",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@chưa so tử số"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "ten_ki_hieu",
+   "loi_doc": "Sáu chia hết cho ba, được hai. Quy đồng: nhân cả tử và mẫu của hai phần ba với hai, được bốn phần sáu.",
+   "hinh": "Chai của Mai thêm vạch giữa mỗi khoảng, thành 6 vạch; thẻ 2/3 = 4/6 với \"×2\" trên và dưới.",
+   "chu": "2/3 = 4/6",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chai",
+     "vach": 3,
+     "muc": 2,
+     "o": "trai_t",
+     "luc": 0.1,
+     "co": 0.9,
+     "nhan": "2/3",
+     "cat": 2,
+     "luc_cat": "@được bốn phần sáu"
+    },
+    {
+     "loai": "bt",
+     "s": "2/3 = 4/6",
+     "o": "phai_t",
+     "luc": "@quy đồng",
+     "co": 130,
+     "nhan": "x2",
+     "luc_nhan": "@với hai",
+     "luc_kq": "@được bốn phần sáu",
+     "dung": true
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "doi_bieu_dien",
+   "loi_doc": "Giờ cùng mẫu số sáu: so tử số, năm lớn hơn bốn. Vậy năm phần sáu lớn hơn hai phần ba. Tũn uống nhiều hơn.",
+   "hinh": "Hai chai cùng 6 vạch, chai của Tũn mực nước thấp hơn (đã uống nhiều hơn). Thẻ 5/6 > 4/6.",
+   "chu": "5/6 > 4/6, nên 5/6 > 2/3",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chai",
+     "vach": 6,
+     "muc": 4,
+     "o": "trai_t",
+     "luc": 0.1,
+     "co": 0.9,
+     "nhan": "4/6"
+    },
+    {
+     "loai": "chai",
+     "vach": 6,
+     "muc": 5,
+     "o": "phai_t",
+     "luc": 0.1,
+     "co": 0.9,
+     "nhan": "5/6"
+    },
+    {
+     "loai": "bt",
+     "s": "5/6 > 4/6",
+     "o": "duoi_cao",
+     "luc": "@năm lớn hơn bốn",
+     "co": 78,
+     "thay": [
+      [
+       "@vậy năm phần sáu",
+       "5/6 > 2/3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Hai phân số khác mẫu số: quy đồng trước, rồi mới so tử số.",
+   "hinh": "Thẻ tóm tắt hai bước: \"quy đồng\" → \"so tử\".",
+   "chu": "Quy đồng trước, so tử sau",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "buoc",
+     "cac_buoc": [
+      "quy đồng",
+      "so tử"
+     ],
+     "o": "giua_rong",
+     "luc": "@quy đồng trước",
+     "nhip": 1.3
+    },
+    {
+     "loai": "chu",
+     "s": "Quy đồng trước, so tử sau",
+     "kieu": "chot",
+     "o": "duoi_cao",
+     "luc": "@rồi mới so"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "like",
+     "bieu_cam": "cuoi",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: một phần hai và ba phần tám, phân số nào lớn hơn?",
+   "hinh": "Hai thẻ 1/2 và 3/8 trên cái cân. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "1/2 hay 3/8 lớn hơn?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Quy đồng trước, so tử sau",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": "dau"
+    },
+    {
+     "loai": "cau_hoi",
+     "s": "1/2 3/8",
+     "chu": "Lớn hơn?",
+     "o": "hoi",
+     "luc": "@đố con"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 2
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Một phần hai và ba phần tám, phân số nào lớn hơn?",
+  "lang_s": 3,
+  "dap_an": "1/2",
+  "giai": "Một phần hai. Quy đồng: một phần hai bằng bốn phần tám, mà bốn phần tám lớn hơn ba phần tám.",
+  "phuong_an": [
+   {
+    "text": "1/2",
+    "ma_loi": null
+   },
+   {
+    "text": "3/8",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Quy đồng trước, so tử sau"
+}

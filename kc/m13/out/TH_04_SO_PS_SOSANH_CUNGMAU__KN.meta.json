@@ -1,0 +1,52 @@
+{
+ "video_id": "TH_04_SO_PS_SOSANH_CUNGMAU__KN",
+ "kc": "TH_04_SO_PS_SOSANH_CUNGMAU",
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "muc_tieu": "Học sinh so sánh và sắp xếp được các phân số có cùng mẫu số bằng cách so tử số.",
+ "thoi_luong_s": 0,
+ "mo_khi": "học sinh chưa nắm khái niệm (trả lời sai câu hỏi mở đầu hoặc tự yêu cầu xem lại)",
+ "cau_kiem_tra_lai": [
+  {
+   "hoi": "Bốn phần chín và sáu phần chín, phân số nào bé hơn?",
+   "dap_an": "4/9",
+   "phuong_an": [
+    {
+     "text": "4/9",
+     "ma_loi": null
+    },
+    {
+     "text": "Bằng nhau",
+     "ma_loi": "L1"
+    }
+   ]
+  },
+  {
+   "hoi": "Xếp từ bé đến lớn: năm phần tám, hai phần tám, bảy phần tám.",
+   "dap_an": "2/8; 5/8; 7/8",
+   "phuong_an": [
+    {
+     "text": "2/8; 5/8; 7/8",
+     "ma_loi": null
+    },
+    {
+     "text": "Bằng nhau",
+     "ma_loi": "L1"
+    }
+   ]
+  }
+ ],
+ "neu_van_sai": {
+  "mo_video": "TH_04_SO_PS_KHAINIEM__KN",
+  "sau_2_video": "báo giáo viên/phụ huynh"
+ },
+ "kc_tien_quyet": [
+  "TH_04_SO_PS_KHAINIEM"
+ ],
+ "moc": [],
+ "duyet": {
+  "tu_uyen": null,
+  "giao_vien": null
+ }
+}

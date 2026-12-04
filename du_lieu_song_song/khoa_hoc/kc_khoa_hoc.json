@@ -1,0 +1,3936 @@
+{
+ "_doc": "SOT danh mục KC Khoa học tiểu học (Tự nhiên và Xã hội lớp 1–3, Khoa học lớp 4–5). Nháp AI, chờ Tú Uyên duyệt. Dựng từ kc_src.txt bằng build.py.",
+ "ngay": "2026-12-04",
+ "khuon": {
+  "HT": {
+   "ten": "Hiện tượng – giải thích",
+   "mo_ta": "Mở bằng một hiện tượng quen thuộc và câu hỏi vì sao, kiểm bằng hình hoặc thí nghiệm nhỏ, chốt lời giải thích."
+  },
+  "QT": {
+   "ten": "Quy trình, vòng đời, chu trình",
+   "mo_ta": "Sơ đồ các bước nối bằng mũi tên, hiện dần từng bước; dùng cho vòng tuần hoàn nước, vòng đời, đường đi của thức ăn, máu."
+  },
+  "PL": {
+   "ten": "Phân loại – so sánh",
+   "mo_ta": "Đặt hai hay nhiều nhóm cạnh nhau, đưa từng vật vào đúng nhóm, chốt tiêu chí phân loại."
+  },
+  "CT": {
+   "ten": "Cấu tạo – chức năng",
+   "mo_ta": "Hình vẽ có nhãn, phóng to từng bộ phận và nói nó làm gì; dùng cho cơ thể, cây, mạch điện, quả Địa Cầu."
+  },
+  "TN": {
+   "ten": "Thí nghiệm an toàn tại nhà",
+   "mo_ta": "Dụng cụ có sẵn trong nhà, các bước có số, dự đoán trước rồi xem kết quả; ghi rõ cần người lớn khi có lửa, điện, dao."
+  },
+  "AT": {
+   "ten": "An toàn và thói quen",
+   "mo_ta": "Tình huống có nguy cơ, nhân vật chọn cách làm, so cách nên và không nên, chốt quy tắc dễ nhớ."
+  },
+  "XH": {
+   "ten": "Đời sống – xã hội",
+   "mo_ta": "Kể chuyện qua gia đình Mai, Tũn và bà nội; giới thiệu, nêu ý nghĩa, gợi cách ứng xử; câu hỏi cuối liên hệ bản thân."
+  }
+ },
+ "nguon": {
+  "P_TX": {
+   "ten": "Chương trình môn Tự nhiên và Xã hội (ban hành kèm Thông tư 32/2018/TT-BGDĐT), bản đăng lại",
+   "url": "https://thuviengiaoan.com/chuong-trinh-giao-duc-pho-thong-mon-tu-nhien-va-xa-hoi-18220/",
+   "loai": "chương trình",
+   "muc_do": "đã đọc"
+  },
+  "P_KH": {
+   "ten": "Chương trình môn Khoa học (ban hành kèm Thông tư 32/2018/TT-BGDĐT), bản đăng lại",
+   "url": "https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-tong-the-mon-khoa-hoc-161498",
+   "loai": "chương trình",
+   "muc_do": "đã đọc"
+  },
+  "B_KH4": {
+   "ten": "Mục lục Khoa học 4, bộ Kết nối tri thức",
+   "url": "https://vietjack.com/khoa-hoc-4-kn/index.jsp",
+   "loai": "mục lục sách",
+   "muc_do": "đã đọc"
+  },
+  "B_KH5": {
+   "ten": "Mục lục Khoa học 5, bộ Kết nối tri thức",
+   "url": "https://vietjack.com/khoa-hoc-5-kn/index.jsp",
+   "loai": "mục lục sách",
+   "muc_do": "đã đọc"
+  },
+  "M_MOSART": {
+   "ten": "MOSART: danh sách quan niệm sai phổ biến (Harvard-Smithsonian Center for Astrophysics, tài trợ NSF)",
+   "url": "https://waps.cfa.harvard.edu/mosart/misconceptions.php",
+   "loai": "quan niệm sai",
+   "muc_do": "đã đọc"
+  },
+  "M_BP_PLANT": {
+   "ten": "Common Misconceptions about Plants, Beyond Penguins and Polar Bears (Ohio State University), dẫn Barman và cộng sự 2006",
+   "url": "https://beyondpenguins.ehe.osu.edu/?p=2290",
+   "loai": "quan niệm sai",
+   "muc_do": "đã đọc"
+  },
+  "M_BP_DAY": {
+   "ten": "Common Misconceptions about Day and Night, Seasons, Beyond Penguins and Polar Bears (Ohio State University), dẫn Baxter 1989",
+   "url": "https://beyondpenguins.ehe.osu.edu/?p=524",
+   "loai": "quan niệm sai",
+   "muc_do": "đã đọc"
+  },
+  "M_EARTH": {
+   "ten": "Nobes, Martin, Panagiotaki: Is the world round or flat? Children's understanding of the earth (UEA); dòng nghiên cứu Vosniadou và Brewer 1992",
+   "url": "https://research-portal.uea.ac.uk/en/publications/is-the-world-round-or-flat-childrens-understanding-of-the-earth/",
+   "loai": "quan niệm sai",
+   "muc_do": "gợi ý, chưa đọc toàn văn"
+  },
+  "M_DUNLOP": {
+   "ten": "Dunlop 2000, How children observe the universe, PASA 17(2)",
+   "url": "https://www.atnf.csiro.au/pasa/17_2/dunlop/index.html",
+   "loai": "quan niệm sai",
+   "muc_do": "gợi ý, chưa đọc toàn văn"
+  },
+  "M_DRIVER": {
+   "ten": "Driver, Squires, Rushworth, Wood-Robinson: Making Sense of Secondary Science: Research into children's ideas (Routledge)",
+   "url": "https://www.routledge.com/Making-Sense-of-Secondary-Science-Research-into-childrens-ideas/Driver-Squires-Rushworth-Wood-Robinson/p/book/9781138814479",
+   "loai": "quan niệm sai",
+   "muc_do": "gợi ý, chưa đối chiếu trang"
+  },
+  "M_GLAUERT": {
+   "ten": "Glauert 2009, How young children understand electric circuits (UCL Discovery)",
+   "url": "https://discovery.ucl.ac.uk/1502790/1/Glauert2009How_children_understand1025.pdf",
+   "loai": "quan niệm sai",
+   "muc_do": "gợi ý, chưa đọc toàn văn"
+  },
+  "M_EXPLORIFY": {
+   "ten": "Explorify (Wellcome): Electricity, tackle the tricky bits",
+   "url": "https://explorify.wellcome.ac.uk/teacher-support/science-teaching-support/electricity-tricky-bits",
+   "loai": "quan niệm sai",
+   "muc_do": "gợi ý, chưa đọc toàn văn"
+  }
+ },
+ "kc": [
+  {
+   "ma": "TX_01_GD_THANHVIEN",
+   "ten": "Thành viên trong gia đình và vị trí của em",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Gia đình",
+   "yccd": "Giới thiệu được các thành viên trong gia đình và xác định được vị trí của bản thân trong gia đình.",
+   "tien_quyet": [],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_GD_VIECNHA",
+   "ten": "Việc nhà và thời gian vui chơi cùng gia đình",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Gia đình",
+   "yccd": "Nêu được ví dụ về việc nhà, thời gian nghỉ ngơi vui chơi cùng gia đình; tự giác làm việc nhà phù hợp; ứng xử phù hợp với người thân.",
+   "tien_quyet": [
+    "TX_01_GD_THANHVIEN"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Việc nhà là việc của người lớn, trẻ em không cần làm",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_GD_NHAO",
+   "ten": "Địa chỉ và ngôi nhà của em",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Gia đình",
+   "yccd": "Nêu được địa chỉ nhà; giới thiệu được vị trí, đặc điểm ngôi nhà, các phòng và khu vực xung quanh.",
+   "tien_quyet": [],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_GD_DODUNG",
+   "ten": "Đồ dùng trong nhà: tên, công dụng, chất liệu",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Gia đình",
+   "yccd": "Đặt câu hỏi về tên gọi, công dụng, cách bảo quản đồ dùng; phân biệt đồ dùng bằng nhựa, thủy tinh, sứ; gọi tên đồ dùng dùng điện.",
+   "tien_quyet": [
+    "TX_01_GD_NHAO"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Đồ thủy tinh và đồ nhựa trong suốt là cùng một loại",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_GD_ANTOAN_DODUNG",
+   "ten": "Dùng đồ dùng trong nhà an toàn",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Gia đình",
+   "yccd": "Chỉ ra được đồ dùng có thể gây nguy hiểm; nêu cách sử dụng an toàn; đề xuất cách xử lí khi bị thương.",
+   "tien_quyet": [
+    "TX_01_GD_DODUNG"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Ổ điện, phích nước chỉ nguy hiểm khi người lớn nhắc",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Đứt tay nhẹ thì không cần báo người lớn",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_GD_GONGANG",
+   "ten": "Giữ nhà gọn gàng, ngăn nắp",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Gia đình",
+   "yccd": "Nêu được sự cần thiết phải giữ nhà gọn gàng, ngăn nắp và làm được một số việc phù hợp.",
+   "tien_quyet": [
+    "TX_01_GD_NHAO"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_TR_LOPTRUONG",
+   "ten": "Lớp học và trường học của em",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Trường học",
+   "yccd": "Nói được tên, địa chỉ trường, vị trí lớp; xác định được các khu vực, phòng chức năng; dùng và bảo quản cẩn thận đồ dùng, thiết bị.",
+   "tien_quyet": [],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_TR_THANHVIEN",
+   "ten": "Thành viên trong trường và nhiệm vụ của họ",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Trường học",
+   "yccd": "Xác định được các thành viên trong lớp, trường và nhiệm vụ của họ; ứng xử phù hợp với bạn bè, thầy cô.",
+   "tien_quyet": [
+    "TX_01_TR_LOPTRUONG"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_TR_HOATDONG",
+   "ten": "Hoạt động chính của học sinh ở trường",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Trường học",
+   "yccd": "Kể được tên các hoạt động chính ở lớp, ở trường và nêu cảm nhận khi tham gia.",
+   "tien_quyet": [
+    "TX_01_TR_LOPTRUONG"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_TR_VUICHOI_ANTOAN",
+   "ten": "Vui chơi an toàn và giữ lớp học sạch đẹp",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Trường học",
+   "yccd": "Chọn được trò chơi an toàn trong giờ nghỉ; làm được việc phù hợp để giữ lớp học sạch đẹp.",
+   "tien_quyet": [
+    "TX_01_TR_HOATDONG"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Trò chơi xô đẩy càng mạnh càng vui, không nguy hiểm",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CD_QUANGCANH",
+   "ten": "Quang cảnh làng xóm, đường phố",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Cộng đồng địa phương",
+   "yccd": "Giới thiệu được đơn giản quang cảnh tự nhiên và hoạt động của người dân nơi em sống; bày tỏ tình cảm gắn bó.",
+   "tien_quyet": [],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CD_NGHENGHIEP",
+   "ten": "Công việc, nghề nghiệp trong cộng đồng",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Cộng đồng địa phương",
+   "yccd": "Nêu được tên công việc, nghề nghiệp và đóng góp của chúng; tôn trọng mọi công việc có ích cho cộng đồng.",
+   "tien_quyet": [
+    "TX_01_CD_QUANGCANH"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Chỉ nghề kiếm được nhiều tiền mới đáng quý",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CD_LEHOI",
+   "ten": "Lễ hội ở địa phương",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Cộng đồng địa phương",
+   "yccd": "Giới thiệu được tên, ý nghĩa, thời gian một lễ hội và công việc của mọi người cho lễ hội.",
+   "tien_quyet": [
+    "TX_01_CD_QUANGCANH"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CD_BIENBAO",
+   "ten": "Biển báo và đèn tín hiệu giao thông",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Cộng đồng địa phương",
+   "yccd": "Chỉ ra được một số biển báo, đèn hiệu giao thông và nêu được ý nghĩa của chúng.",
+   "tien_quyet": [],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Đèn vàng nghĩa là đi nhanh cho kịp",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CD_DIBO_ANTOAN",
+   "ten": "Đi bộ qua đường an toàn",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Cộng đồng địa phương",
+   "yccd": "Nêu được tình huống nguy hiểm trên đường; thực hành đi bộ qua đường có và không có đèn tín hiệu; đội mũ bảo hiểm khi ngồi xe máy.",
+   "tien_quyet": [
+    "TX_01_CD_BIENBAO"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Đèn xanh cho người đi bộ thì không cần nhìn xe",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Đi quãng ngắn gần nhà thì không cần đội mũ bảo hiểm",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_TV_CAYXUNGQUANH",
+   "ten": "Cây xung quanh em: tên, đặc điểm, bộ phận bên ngoài",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Kể tên, mô tả hình dạng, màu sắc, độ lớn của cây thường gặp; ghi chú tên các bộ phận bên ngoài trên sơ đồ.",
+   "tien_quyet": [],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Cây to như cây gỗ không phải là thực vật",
+     "nguon": [
+      "M_BP_PLANT"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Cây không phải là vật sống vì không đi lại được",
+     "nguon": [
+      "M_BP_PLANT"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_TV_CONVATXUNGQUANH",
+   "ten": "Con vật xung quanh em: tên, đặc điểm, bộ phận bên ngoài",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Kể tên, mô tả đặc điểm nổi bật của con vật thường gặp; ghi chú tên các bộ phận bên ngoài trên sơ đồ.",
+   "tien_quyet": [],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Chỉ con vật có bốn chân, có lông mới là động vật",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_TV_PHANLOAI_LOIICH",
+   "ten": "Phân loại cây theo công dụng, con vật theo lợi ích, tác hại",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Phân biệt được cây theo nhu cầu sử dụng (bóng mát, ăn quả, hoa...) và con vật theo ích lợi hoặc tác hại.",
+   "tien_quyet": [
+    "TX_01_TV_CAYXUNGQUANH",
+    "TX_01_TV_CONVATXUNGQUANH"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_TV_CHAMSOC",
+   "ten": "Chăm sóc cây, vật nuôi và an toàn khi tiếp xúc",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Chăm sóc, bảo vệ cây ở trường hoặc ở nhà; đối xử tốt với vật nuôi; giữ an toàn khi tiếp xúc với cây, con vật.",
+   "tien_quyet": [
+    "TX_01_TV_PHANLOAI_LOIICH"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Vật nuôi hiền thì trêu chọc không sao",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CN_BOPHAN",
+   "ten": "Các bộ phận bên ngoài của cơ thể",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Nêu được tên, chức năng các bộ phận bên ngoài; ghi tên bộ phận trên hình có sẵn.",
+   "tien_quyet": [],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CN_GIACQUAN",
+   "ten": "Năm giác quan và chức năng",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Xác định được vị trí, tên và chức năng của các giác quan.",
+   "tien_quyet": [
+    "TX_01_CN_BOPHAN"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Mắt phát ra ánh sáng để nhìn thấy đồ vật",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CN_BAOVE_GIACQUAN",
+   "ten": "Bảo vệ các giác quan",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Giải thích đơn giản vì sao cần bảo vệ giác quan và thực hiện việc bảo vệ hằng ngày.",
+   "tien_quyet": [
+    "TX_01_CN_GIACQUAN"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Đọc sách sát mắt hoặc nơi thiếu sáng không hại mắt",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Ngoáy tai bằng vật nhọn giúp tai sạch",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CN_VESINH",
+   "ten": "Giữ vệ sinh cơ thể",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Kể được việc cần làm để giữ vệ sinh cơ thể và tự đánh giá việc thực hiện.",
+   "tien_quyet": [
+    "TX_01_CN_BOPHAN"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Tay nhìn sạch thì không cần rửa trước khi ăn",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CN_ANUONG",
+   "ten": "Bữa ăn và đồ ăn uống có lợi",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Nêu được số bữa ăn trong ngày, tên thức ăn, đồ uống có lợi; tự nhận xét thói quen ăn uống.",
+   "tien_quyet": [],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nước ngọt có ga thay được nước lọc",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CN_VANDONG",
+   "ten": "Vận động và nghỉ ngơi có lợi cho sức khỏe",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Nói được tên hoạt động vận động, nghỉ ngơi có lợi và xác định hoạt động cần dành nhiều thời gian.",
+   "tien_quyet": [],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_CN_VUNGRIENGTU",
+   "ten": "Vùng riêng tư và nói không với động chạm",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Xác định được vùng riêng tư; thực hành nói không, tránh xa người có hành vi động chạm, đe dọa và nói với người lớn tin cậy.",
+   "tien_quyet": [
+    "TX_01_CN_BOPHAN"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Người quen thì được chạm vào vùng riêng tư",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [
+    "nhạy cảm: cần duyệt kĩ lời và hình"
+   ],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_TD_BAUTROI",
+   "ten": "Bầu trời ban ngày và ban đêm",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Quan sát và mô tả được đơn giản bầu trời ban ngày và ban đêm.",
+   "tien_quyet": [],
+   "khuon": "HT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Ban đêm Mặt Trời đi khuất sau núi",
+     "nguon": [
+      "M_BP_DAY"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Mặt Trăng chỉ xuất hiện vào ban đêm",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_TD_THOITIET",
+   "ten": "Hiện tượng thời tiết",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Mô tả được một số hiện tượng thời tiết: nắng, mưa, nóng, lạnh, gió.",
+   "tien_quyet": [
+    "TX_01_TD_BAUTROI"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_01_TD_TRANGPHUC",
+   "ten": "Theo dõi dự báo và mặc phù hợp thời tiết",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 1,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Nêu được lí do cần theo dõi dự báo thời tiết; chọn trang phục phù hợp để giữ sức khỏe.",
+   "tien_quyet": [
+    "TX_01_TD_THOITIET"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_GD_THEHE",
+   "ten": "Các thế hệ trong gia đình",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Gia đình",
+   "yccd": "Nêu được thành viên gia đình hai, ba, bốn thế hệ; phân biệt gia đình hạt nhân và gia đình mở rộng; vẽ sơ đồ gia đình.",
+   "tien_quyet": [
+    "TX_01_GD_THANHVIEN"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Gia đình mở rộng là gia đình đông con",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_GD_NGHENGHIEP",
+   "ten": "Nghề nghiệp của người lớn trong gia đình",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Gia đình",
+   "yccd": "Nêu được tên nghề, ý nghĩa của nghề; giải thích đơn giản vì sao người lớn cần làm việc.",
+   "tien_quyet": [
+    "TX_01_CD_NGHENGHIEP"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_GD_NGODOC",
+   "ten": "Phòng tránh ngộ độc khi ở nhà",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Gia đình",
+   "yccd": "Kể tên thứ có thể gây ngộ độc; nêu lí do bị ngộ độc qua ăn uống; đề xuất cách phòng tránh và cách xử lí.",
+   "tien_quyet": [
+    "TX_01_GD_ANTOAN_DODUNG"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Đồ ăn để qua đêm ngoài trời không có mùi lạ thì vẫn ăn được",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Thuốc có vỏ ngọt như kẹo thì uống thêm không sao",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_GD_VESINHNHA",
+   "ten": "Giữ vệ sinh nhà ở",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Gia đình",
+   "yccd": "Giải thích được vì sao phải giữ sạch nhà ở, kể cả nhà bếp, nhà vệ sinh; làm được việc phù hợp.",
+   "tien_quyet": [
+    "TX_01_GD_GONGANG"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_TR_SUKIEN",
+   "ten": "Sự kiện lớn ở trường",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Trường học",
+   "yccd": "Nêu được tên, hoạt động chính, ý nghĩa của một số sự kiện ở trường và sự tham gia của học sinh.",
+   "tien_quyet": [
+    "TX_01_TR_HOATDONG"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_TR_VESINH_ANTOAN",
+   "ten": "Giữ vệ sinh và an toàn khi hoạt động ở trường",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Trường học",
+   "yccd": "Giữ vệ sinh trường học; xác định tình huống nguy hiểm có thể xảy ra và cách phòng tránh.",
+   "tien_quyet": [
+    "TX_01_TR_VUICHOI_ANTOAN"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_CD_MUABAN",
+   "ten": "Mua bán hàng hóa",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Cộng đồng địa phương",
+   "yccd": "Kể tên hàng hóa cần thiết; nêu cách mua bán ở chợ, cửa hàng, siêu thị; cân nhắc lựa chọn theo số tiền có.",
+   "tien_quyet": [
+    "TX_01_CD_NGHENGHIEP"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Hàng đắt nhất luôn là hàng tốt nhất",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_CD_DUONG_PHUONGTIEN",
+   "ten": "Đường và phương tiện giao thông",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Cộng đồng địa phương",
+   "yccd": "Kể tên các loại đường giao thông, phương tiện giao thông và tiện ích của chúng.",
+   "tien_quyet": [
+    "TX_01_CD_DIBO_ANTOAN"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_CD_BIENBAO_LOAI",
+   "ten": "Ba loại biển báo: chỉ dẫn, cấm, nguy hiểm",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Cộng đồng địa phương",
+   "yccd": "Phân biệt được biển báo chỉ dẫn, biển báo cấm, biển báo nguy hiểm qua hình ảnh; thực hiện đúng chỉ dẫn.",
+   "tien_quyet": [
+    "TX_01_CD_BIENBAO"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Biển nào viền đỏ cũng là biển cấm",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_CD_XEBUYT",
+   "ten": "Quy định khi đi phương tiện công cộng",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Cộng đồng địa phương",
+   "yccd": "Thực hiện được quy định khi đi xe buýt và một số phương tiện khác.",
+   "tien_quyet": [
+    "TX_02_CD_DUONG_PHUONGTIEN"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_TV_NOISONG",
+   "ten": "Nơi sống của thực vật và động vật",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Nêu được nơi sống của thực vật, động vật; phân loại chúng theo nơi sống.",
+   "tien_quyet": [
+    "TX_01_TV_CAYXUNGQUANH",
+    "TX_01_TV_CONVATXUNGQUANH"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Cây nào cũng phải sống trên cạn, trong đất",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_TV_MOITRUONG_THAYDOI",
+   "ten": "Con người và thiên nhiên làm thay đổi nơi sống",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Kể được việc con người làm thay đổi môi trường sống; giải thích đơn giản vì sao cần bảo vệ môi trường sống.",
+   "tien_quyet": [
+    "TX_02_TV_NOISONG"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Thiên tai phá hủy nơi sống của sinh vật nhiều hơn con người",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_TV_BAOVE_NOISONG",
+   "ten": "Bảo vệ nơi sống của thực vật, động vật",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Nêu được việc học sinh và gia đình làm để bảo vệ môi trường sống.",
+   "tien_quyet": [
+    "TX_02_TV_MOITRUONG_THAYDOI"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_CN_VANDONG",
+   "ten": "Cơ quan vận động: xương, cơ, khớp",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Xác định vị trí, chức năng cơ quan vận động; vai trò nâng đỡ của bộ xương; chức năng của cơ, xương, khớp.",
+   "tien_quyet": [
+    "TX_01_CN_BOPHAN"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Xương là vật không sống, không lớn lên",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_CN_HOHAP",
+   "ten": "Cơ quan hô hấp",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Xác định vị trí, chức năng cơ quan hô hấp trên sơ đồ.",
+   "tien_quyet": [
+    "TX_01_CN_BOPHAN"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Khi hít vào, không khí đi xuống bụng",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_CN_BAITIET",
+   "ten": "Cơ quan bài tiết nước tiểu",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Xác định vị trí, chức năng cơ quan bài tiết nước tiểu trên sơ đồ.",
+   "tien_quyet": [
+    "TX_01_CN_BOPHAN"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nước uống vào đi thẳng xuống bàng quang",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_CN_TUTHE",
+   "ten": "Đi, đứng, ngồi, mang cặp đúng tư thế",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Thực hiện đi, đứng, ngồi, mang cặp đúng tư thế để phòng cong vẹo cột sống.",
+   "tien_quyet": [
+    "TX_02_CN_VANDONG"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_CN_BAOVE_HOHAP",
+   "ten": "Thở đúng cách và tránh khói thuốc",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Hít vào, thở ra đúng cách; tránh xa khói thuốc lá.",
+   "tien_quyet": [
+    "TX_02_CN_HOHAP"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Chỉ người hút thuốc mới bị hại, đứng cạnh thì không sao",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_CN_BAOVE_BAITIET",
+   "ten": "Uống đủ nước, không nhịn tiểu",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Uống đủ nước, không nhịn đi tiểu để phòng bệnh sỏi thận.",
+   "tien_quyet": [
+    "TX_02_CN_BAITIET"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_TD_CACMUA",
+   "ten": "Các mùa trong năm",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Nêu được tên, đặc điểm các mùa; mùa mưa và mùa khô; chọn trang phục phù hợp theo mùa.",
+   "tien_quyet": [
+    "TX_01_TD_THOITIET"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Mọi nơi trên Trái Đất có cùng một mùa vào cùng lúc",
+     "nguon": [
+      "M_BP_DAY"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Ở đâu cũng có đủ bốn mùa xuân, hạ, thu, đông giống nhau",
+     "nguon": [
+      "M_BP_DAY"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_TD_THIENTAI",
+   "ten": "Một số thiên tai thường gặp",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Nhận biết, mô tả bão, lũ, lụt, giông sét, hạn hán và rủi ro do thiên tai.",
+   "tien_quyet": [
+    "TX_01_TD_THOITIET"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_02_TD_UNGPHO",
+   "ten": "Ứng phó và phòng tránh thiên tai",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 2,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Nêu được cách ứng phó, giảm nhẹ rủi ro thiên tai; luyện tập phòng tránh theo chỉ dẫn.",
+   "tien_quyet": [
+    "TX_02_TD_THIENTAI"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Trú dưới gốc cây to khi có giông sét là an toàn",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_GD_HOHANG",
+   "ten": "Họ nội, họ ngoại và cách xưng hô",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Gia đình",
+   "yccd": "Nêu được quan hệ họ nội, họ ngoại, xưng hô đúng; vẽ sơ đồ gia đình và họ hàng.",
+   "tien_quyet": [
+    "TX_02_GD_THEHE"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nhầm cô, chú (họ nội) với dì, cậu (họ ngoại)",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_GD_SUKIEN",
+   "ten": "Sự kiện quan trọng của gia đình",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Gia đình",
+   "yccd": "Nêu sự kiện quan trọng của gia đình; vẽ dòng thời gian; nhận xét gia đình thay đổi theo thời gian.",
+   "tien_quyet": [
+    "TX_02_GD_THEHE"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_GD_HOAHOAN",
+   "ten": "Phòng tránh hỏa hoạn khi ở nhà",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Gia đình",
+   "yccd": "Nêu nguyên nhân gây cháy và thiệt hại; ứng xử phù hợp khi có cháy; phát hiện thứ dễ gây cháy.",
+   "tien_quyet": [
+    "TX_02_GD_NGODOC"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Khi có cháy, đi thang máy xuống cho nhanh",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Khi có cháy, trốn vào gầm giường hoặc tủ",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_GD_VESINH_XQ",
+   "ten": "Giữ vệ sinh xung quanh nhà",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Gia đình",
+   "yccd": "Kể tên và làm việc phù hợp để giữ vệ sinh quanh nhà; giải thích vì sao cần làm.",
+   "tien_quyet": [
+    "TX_02_GD_VESINHNHA"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TR_KETNOI",
+   "ten": "Hoạt động kết nối xã hội của trường",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Trường học",
+   "yccd": "Nêu tên, ý nghĩa, cách tổ chức một số hoạt động kết nối xã hội và sự tham gia của học sinh.",
+   "tien_quyet": [
+    "TX_02_TR_SUKIEN"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TR_TRUYENTHONG",
+   "ten": "Truyền thống nhà trường",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Trường học",
+   "yccd": "Đặt câu hỏi và giới thiệu đơn giản truyền thống nhà trường; nói ước mong cho trường.",
+   "tien_quyet": [
+    "TX_02_TR_SUKIEN"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TR_KHAOSAT_ANTOAN",
+   "ten": "Khảo sát an toàn ở trường",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Trường học",
+   "yccd": "Lập kế hoạch, khảo sát độ an toàn khu vực trường theo nhóm, báo cáo và kiến nghị; giữ vệ sinh quanh trường.",
+   "tien_quyet": [
+    "TX_02_TR_VESINH_ANTOAN"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [
+    "chủ yếu là hoạt động nhóm: video chỉ hướng dẫn cách làm"
+   ],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_CD_SANXUAT",
+   "ten": "Hoạt động sản xuất ở địa phương",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Cộng đồng địa phương",
+   "yccd": "Kể tên, sản phẩm, ích lợi của sản xuất nông nghiệp, công nghiệp, thủ công; giới thiệu một sản phẩm địa phương; tiêu dùng tiết kiệm.",
+   "tien_quyet": [
+    "TX_02_CD_MUABAN"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_CD_DITICH",
+   "ten": "Di tích và cảnh quan thiên nhiên",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Cộng đồng địa phương",
+   "yccd": "Giới thiệu một di tích hoặc cảnh quan ở địa phương; ứng xử đúng, giữ vệ sinh khi tham quan.",
+   "tien_quyet": [
+    "TX_01_CD_QUANGCANH"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TV_BOPHAN_CAY",
+   "ten": "Các bộ phận của cây và chức năng",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Nêu tên, chức năng của rễ, thân, lá, hoa, quả; chỉ trên sơ đồ.",
+   "tien_quyet": [
+    "TX_01_TV_CAYXUNGQUANH"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Rễ hút mọi thứ cây cần, kể cả thức ăn từ đất",
+     "nguon": [
+      "M_BP_PLANT"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Lá là bộ phận hút nước cho cây",
+     "nguon": [
+      "M_BP_PLANT"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TV_PHANLOAI_CAY",
+   "ten": "So sánh và phân loại cây",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "So sánh rễ, thân, lá, hoa, quả của các cây; phân loại theo rễ cọc, rễ chùm.",
+   "tien_quyet": [
+    "TX_03_TV_BOPHAN_CAY"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nấm là thực vật vì có cuống giống thân cây",
+     "nguon": [
+      "M_BP_PLANT"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TV_BOPHAN_CONVAT",
+   "ten": "Các bộ phận của con vật và chức năng",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Nêu tên, chức năng các bộ phận của con vật; so sánh cấu tạo các loài.",
+   "tien_quyet": [
+    "TX_01_TV_CONVATXUNGQUANH"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TV_PHANLOAI_DONGVAT",
+   "ten": "Động vật có xương sống và không xương sống",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Phân loại động vật thành có xương sống và không xương sống.",
+   "tien_quyet": [
+    "TX_03_TV_BOPHAN_CONVAT"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Con vật không có chân như rắn thì không có xương sống",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TV_DACDIEMCHUNG",
+   "ten": "Đặc điểm chung của thực vật và động vật",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Phát hiện được đặc điểm chung của thực vật và của động vật.",
+   "tien_quyet": [
+    "TX_03_TV_PHANLOAI_CAY",
+    "TX_03_TV_PHANLOAI_DONGVAT"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Thực vật không phải là sinh vật sống",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Sinh vật nào không phải thực vật thì là động vật",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TV_SUDUNG",
+   "ten": "Con người sử dụng thực vật, động vật",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Nêu ví dụ về việc sử dụng bộ phận thực vật và động vật trong đời sống, sản xuất.",
+   "tien_quyet": [
+    "TX_03_TV_BOPHAN_CAY"
+   ],
+   "khuon": "XH",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_CN_TIEUHOA",
+   "ten": "Cơ quan tiêu hóa và đường đi của thức ăn",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Xác định vị trí, chức năng cơ quan tiêu hóa; chỉ đường đi của thức ăn trên sơ đồ.",
+   "tien_quyet": [
+    "TX_01_CN_BOPHAN"
+   ],
+   "khuon": "QT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Thức ăn đi thẳng từ miệng xuống bụng, không bị biến đổi",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_CN_TUANHOAN",
+   "ten": "Cơ quan tuần hoàn và đường đi của máu",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Xác định vị trí, chức năng của tim, mạch máu; chỉ đường đi của máu trên sơ đồ.",
+   "tien_quyet": [
+    "TX_02_CN_HOHAP"
+   ],
+   "khuon": "QT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Máu chảy một chiều ra khắp người rồi hết, không quay về tim",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_CN_THANKINH",
+   "ten": "Cơ quan thần kinh",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Xác định vị trí, chức năng não, tủy sống, dây thần kinh; nêu ví dụ vai trò điều khiển của hệ thần kinh.",
+   "tien_quyet": [
+    "TX_01_CN_GIACQUAN"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_CN_BAOVE_COQUAN",
+   "ten": "Bảo vệ cơ quan tiêu hóa, tuần hoàn, thần kinh",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Trình bày việc nên làm, nên tránh để bảo vệ các cơ quan; kể tên thức ăn có lợi; nêu trạng thái tâm lí có lợi, có hại.",
+   "tien_quyet": [
+    "TX_03_CN_TIEUHOA",
+    "TX_03_CN_TUANHOAN",
+    "TX_03_CN_THANKINH"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_CN_CHATCOHAI",
+   "ten": "Tránh xa thuốc lá, rượu, ma túy",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Xác định chất có hại và cách phòng tránh.",
+   "tien_quyet": [
+    "TX_02_CN_BAOVE_HOHAP"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Thử một lần thì không sao",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [
+    "nhạy cảm: cần duyệt kĩ lời và hình"
+   ],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_CN_THOIGIANBIEU",
+   "ten": "Thời gian biểu hợp lí",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Xây dựng và thực hiện thời gian biểu cho học tập, vui chơi, ăn uống, nghỉ ngơi, ngủ đủ giấc.",
+   "tien_quyet": [
+    "TX_01_CN_VANDONG"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TD_PHUONGHUONG",
+   "ten": "Bốn phương chính",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Kể tên bốn phương; xác định ba phương còn lại dựa vào hướng Mặt Trời mọc hoặc lặn.",
+   "tien_quyet": [
+    "TX_01_TD_BAUTROI"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Mặt Trời ngày nào cũng mọc đúng một chỗ và đi qua đỉnh đầu lúc trưa",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Phía tay phải lúc nào cũng là phía đông",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TD_HINHDANG",
+   "ten": "Hình dạng Trái Đất và quả Địa Cầu",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Nhận biết hình dạng Trái Đất qua quả Địa Cầu; chỉ cực Bắc, cực Nam, xích đạo, hai bán cầu.",
+   "tien_quyet": [
+    "TX_03_TD_PHUONGHUONG"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Trái Đất phẳng, quả Địa Cầu chỉ là mô hình cho đẹp",
+     "nguon": [
+      "M_EARTH"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Người ở nửa dưới quả Địa Cầu sẽ bị rơi ra ngoài",
+     "nguon": [
+      "M_EARTH"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TD_DOIKHIHAU",
+   "ten": "Các đới khí hậu",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Chỉ các đới khí hậu trên quả Địa Cầu; nêu hoạt động của con người ở từng đới.",
+   "tien_quyet": [
+    "TX_03_TD_HINHDANG"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Gần xích đạo thì ngày lúc nào cũng dài hơn",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TD_CHAULUC",
+   "ten": "Châu lục, đại dương và Việt Nam trên quả Địa Cầu",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Kể tên, chỉ vị trí các châu lục, đại dương và Việt Nam trên quả Địa Cầu.",
+   "tien_quyet": [
+    "TX_03_TD_HINHDANG"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TD_DIAHINH",
+   "ten": "Các dạng địa hình",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Trình bày đồng bằng, đồi, núi, cao nguyên, sông, hồ, biển, đại dương; liên hệ nơi mình sống.",
+   "tien_quyet": [
+    "TX_03_TD_HINHDANG"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TD_HEMATTROI",
+   "ten": "Trái Đất trong hệ Mặt Trời",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Chỉ vị trí Trái Đất trong hệ Mặt Trời; trình bày Trái Đất chuyển động quanh Mặt Trời, là hành tinh của Mặt Trời.",
+   "tien_quyet": [
+    "TX_03_TD_HINHDANG"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Mặt Trời quay quanh Trái Đất mỗi ngày",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Mùa hè nóng vì Trái Đất đến gần Mặt Trời hơn",
+     "nguon": [
+      "M_BP_DAY",
+      "M_DUNLOP"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TD_TUQUAY",
+   "ten": "Trái Đất tự quay và quay quanh Mặt Trời",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Chỉ được chiều chuyển động của Trái Đất quanh trục và quanh Mặt Trời.",
+   "tien_quyet": [
+    "TX_03_TD_HEMATTROI"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Ngày và đêm là do Trái Đất quay quanh Mặt Trời mỗi ngày một vòng",
+     "nguon": [
+      "M_BP_DAY"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Đêm đến vì mây hoặc Mặt Trăng che Mặt Trời",
+     "nguon": [
+      "M_BP_DAY"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "TX_03_TD_MATTRANG",
+   "ten": "Mặt Trăng, vệ tinh của Trái Đất",
+   "mon": "Tự nhiên và Xã hội",
+   "lop": 3,
+   "chu_de": "Trái Đất và bầu trời",
+   "yccd": "Nêu Mặt Trăng chuyển động quanh Trái Đất, là vệ tinh; chỉ chiều chuyển động.",
+   "tien_quyet": [
+    "TX_03_TD_HEMATTROI"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": null,
+   "nguon": [
+    "P_TX"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Mặt Trăng tự phát ra ánh sáng",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_NUOC_TINHCHAT",
+   "ten": "Tính chất của nước",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Làm thí nghiệm, nêu tính chất của nước: không màu, mùi, vị, không có hình dạng cố định, chảy từ cao xuống thấp, thấm qua một số vật.",
+   "tien_quyet": [],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 1. Tính chất của nước và nước với cuộc sống",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nước có hình dạng cố định như cái cốc đựng nó",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_NUOC_HOATAN",
+   "ten": "Nước hòa tan một số chất",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Nhận ra nước hòa tan một số chất qua thí nghiệm; vận dụng trong tình huống đơn giản.",
+   "tien_quyet": [
+    "KH_04_CHAT_NUOC_TINHCHAT"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 1. Tính chất của nước và nước với cuộc sống",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Đường tan trong nước là đường biến mất hẳn",
+     "nguon": [
+      "M_DRIVER"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_NUOC_CHUYENTHE",
+   "ten": "Sự chuyển thể của nước",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Dùng sơ đồ và thuật ngữ bay hơi, ngưng tụ, đông đặc, nóng chảy để mô tả sự chuyển thể.",
+   "tien_quyet": [
+    "KH_04_CHAT_NUOC_TINHCHAT"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Bài 2. Sự chuyển thể của nước và vòng tuần hoàn của nước trong tự nhiên",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nước bay hơi là biến mất hoàn toàn",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Giọt nước ngoài cốc nước đá là nước thấm từ trong cốc ra",
+     "nguon": [
+      "M_DRIVER"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Chuyển thể làm nước biến thành chất khác",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_VONGTUANHOAN",
+   "ten": "Vòng tuần hoàn của nước trong tự nhiên",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Vẽ và ghi chú sơ đồ vòng tuần hoàn của nước.",
+   "tien_quyet": [
+    "KH_04_CHAT_NUOC_CHUYENTHE"
+   ],
+   "khuon": "QT",
+   "bai_sach_kntt": "Bài 2. Sự chuyển thể của nước và vòng tuần hoàn của nước trong tự nhiên",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nước mưa là nước mới sinh ra, không phải nước cũ quay vòng",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Mây là khói",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_NUOC_VAITRO",
+   "ten": "Vai trò và ứng dụng tính chất của nước",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Nêu ứng dụng tính chất, vai trò của nước trong đời sống, sản xuất.",
+   "tien_quyet": [
+    "KH_04_CHAT_NUOC_TINHCHAT"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Bài 1. Tính chất của nước và nước với cuộc sống",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_NUOC_ONHIEM",
+   "ten": "Ô nhiễm nước và dùng nước tiết kiệm",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Nêu nguyên nhân ô nhiễm nguồn nước; sự cần thiết bảo vệ và dùng nước tiết kiệm.",
+   "tien_quyet": [
+    "KH_04_CHAT_NUOC_VAITRO"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Bài 3. Sự ô nhiễm và bảo vệ nguồn nước. Một số cách làm sạch nước",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nước trong, không mùi là nước sạch, uống ngay được",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_LAMSACHNUOC",
+   "ten": "Làm sạch nước",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Trình bày một số cách làm sạch nước, liên hệ gia đình và địa phương.",
+   "tien_quyet": [
+    "KH_04_CHAT_NUOC_ONHIEM"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 3. Sự ô nhiễm và bảo vệ nguồn nước. Một số cách làm sạch nước",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Lọc qua cát sỏi xong là uống được ngay",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_KK_TINHCHAT",
+   "ten": "Không khí có ở đâu và tính chất",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Nhận biết sự có mặt của không khí, một số tính chất; nhận ra hơi nước và bụi trong không khí.",
+   "tien_quyet": [],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 4. Không khí có ở đâu? Tính chất và thành phần của không khí",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Chỗ trống là chỗ không có gì, kể cả không khí",
+     "nguon": [
+      "M_DRIVER"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Không khí không có khối lượng",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_KK_THANHPHAN",
+   "ten": "Thành phần của không khí",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Kể tên thành phần chính: ni-tơ, ô-xi, khí các-bô-níc.",
+   "tien_quyet": [
+    "KH_04_CHAT_KK_TINHCHAT"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": "Bài 4. Không khí có ở đâu? Tính chất và thành phần của không khí",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Không khí chủ yếu là ô-xi",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_KK_SUCHAY",
+   "ten": "Không khí và sự cháy",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Giải thích vai trò của không khí đối với sự cháy.",
+   "tien_quyet": [
+    "KH_04_CHAT_KK_THANHPHAN"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 5. Vai trò của không khí và bảo vệ bầu không khí trong lành",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Úp cốc lên nến làm nến tắt vì cốc làm nến nóng quá",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_KK_VAITRO",
+   "ten": "Vai trò của không khí với sự sống",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Trình bày vai trò và ứng dụng tính chất của không khí đối với sự sống.",
+   "tien_quyet": [
+    "KH_04_CHAT_KK_THANHPHAN"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Bài 5. Vai trò của không khí và bảo vệ bầu không khí trong lành",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_KK_ONHIEM",
+   "ten": "Ô nhiễm không khí và bảo vệ",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Giải thích nguyên nhân ô nhiễm không khí; làm việc phù hợp để bảo vệ không khí.",
+   "tien_quyet": [
+    "KH_04_CHAT_KK_VAITRO"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Bài 5. Vai trò của không khí và bảo vệ bầu không khí trong lành",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Ô-xi trong không khí đến từ nước, không phải từ cây xanh",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_GIO",
+   "ten": "Gió và nguyên nhân tạo ra gió",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "Nhận biết không khí chuyển động tạo thành gió và nguyên nhân.",
+   "tien_quyet": [
+    "KH_04_CHAT_KK_TINHCHAT"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Bài 6. Gió, bão và phòng chống bão",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Cây đung đưa làm ra gió",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CHAT_BAO",
+   "ten": "Gió mạnh, bão và phòng chống bão",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Chất",
+   "yccd": "So sánh mức độ mạnh yếu của gió; nêu việc cần làm để phòng tránh bão.",
+   "tien_quyet": [
+    "KH_04_CHAT_GIO"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Bài 6. Gió, bão và phòng chống bão",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_NGUONSANG",
+   "ten": "Vật phát sáng và vật được chiếu sáng",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Nêu ví dụ về vật phát sáng và vật được chiếu sáng.",
+   "tien_quyet": [],
+   "khuon": "PL",
+   "bai_sach_kntt": "Bài 8. Ánh sáng và sự truyền ánh sáng",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Mặt Trăng là vật tự phát sáng",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Mắt phát ra ánh sáng để nhìn thấy vật",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_TRUYENTHANG",
+   "ten": "Ánh sáng truyền thẳng; vật cho ánh sáng truyền qua và vật cản sáng",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Thí nghiệm về sự truyền thẳng của ánh sáng, vật cho ánh sáng truyền qua, vật cản sáng; giải thích hiện tượng.",
+   "tien_quyet": [
+    "KH_04_NL_NGUONSANG"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 8. Ánh sáng và sự truyền ánh sáng",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Giấy bóng mờ cản hết ánh sáng như tấm bìa",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_BONG",
+   "ten": "Bóng của vật",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Thí nghiệm tìm nguyên nhân có bóng và sự thay đổi của bóng khi vật hoặc nguồn sáng đổi chỗ.",
+   "tien_quyet": [
+    "KH_04_NL_TRUYENTHANG"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 8. Ánh sáng và sự truyền ánh sáng",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Bóng là một phần của vật, giống hình trong gương",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Đưa đèn lại gần vật thì bóng nhỏ đi",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_ANHSANG_VAITRO",
+   "ten": "Vai trò của ánh sáng",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Nêu vai trò của ánh sáng đối với sự sống.",
+   "tien_quyet": [
+    "KH_04_NL_NGUONSANG"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Bài 9. Vai trò của ánh sáng",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_BAOVEMAT",
+   "ten": "Ánh sáng và bảo vệ mắt",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Tránh ánh sáng quá mạnh, không đọc viết nơi quá tối; ngồi học đúng tư thế, đúng khoảng cách.",
+   "tien_quyet": [
+    "KH_04_NL_ANHSANG_VAITRO",
+    "TX_01_CN_BAOVE_GIACQUAN"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Bài 9. Vai trò của ánh sáng",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nhìn thẳng Mặt Trời một lát không hại mắt",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_AMTHANH_NGUON",
+   "ten": "Âm thanh và nguồn âm",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Lấy ví dụ hoặc làm thí nghiệm để thấy vật phát ra âm thanh đều rung động.",
+   "tien_quyet": [],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 10. Âm thanh và sự truyền âm thanh",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Vật phát ra âm thanh mà không cần rung",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_AMTHANH_TRUYEN",
+   "ten": "Sự lan truyền âm thanh",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Nêu dẫn chứng âm thanh truyền qua chất khí, lỏng, rắn; so sánh độ to khi gần, xa nguồn âm.",
+   "tien_quyet": [
+    "KH_04_NL_AMTHANH_NGUON"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 10. Âm thanh và sự truyền âm thanh",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Âm thanh chỉ truyền được qua không khí",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Âm thanh chỉ đến được khi không có gì chắn đường",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_AMTHANH_ICHLOI",
+   "ten": "Âm thanh trong cuộc sống",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Trình bày ích lợi của âm thanh; tìm hiểu bộ phận chính và cách phát âm của một số nhạc cụ.",
+   "tien_quyet": [
+    "KH_04_NL_AMTHANH_TRUYEN"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Bài 11. Âm thanh trong cuộc sống",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_TIENGON",
+   "ten": "Chống ô nhiễm tiếng ồn",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Trình bày tác hại của tiếng ồn và biện pháp chống ồn; giữ trật tự nơi công cộng.",
+   "tien_quyet": [
+    "KH_04_NL_AMTHANH_ICHLOI"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Bài 11. Âm thanh trong cuộc sống",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_NHIETDO",
+   "ten": "Nhiệt độ và cách đo",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Vật nóng hơn có nhiệt độ cao hơn; dùng nhiệt kế đo nhiệt độ cơ thể và không khí.",
+   "tien_quyet": [],
+   "khuon": "CT",
+   "bai_sach_kntt": "Bài 12. Nhiệt độ và sự truyền nhiệt",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nhiệt và nhiệt độ là một",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_TRUYENNHIET",
+   "ten": "Sự truyền nhiệt",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Vận dụng: nhiệt truyền từ vật nóng sang vật lạnh, để giải thích và làm vật nóng lên, lạnh đi.",
+   "tien_quyet": [
+    "KH_04_NL_NHIETDO"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Bài 12. Nhiệt độ và sự truyền nhiệt",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Cục đá truyền độ lạnh sang tay",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Nóng và lạnh là hai thứ khác nhau chảy vào vật",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NL_DANNHIET",
+   "ten": "Vật dẫn nhiệt tốt và dẫn nhiệt kém",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Năng lượng",
+   "yccd": "Đề xuất thí nghiệm về tính dẫn nhiệt; vận dụng để giải thích hiện tượng và giải quyết vấn đề đơn giản.",
+   "tien_quyet": [
+    "KH_04_NL_TRUYENNHIET"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 13. Vật dẫn nhiệt tốt, vật dẫn nhiệt kém",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Áo len tự sinh ra hơi ấm",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Thìa kim loại để trong phòng lạnh hơn thìa gỗ để cùng chỗ",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_TVDV_TV_NHUCAU",
+   "ten": "Thực vật cần gì để sống",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Nhận biết yếu tố cần cho sự sống và phát triển của thực vật: ánh sáng, không khí, nước, nhiệt độ, chất khoáng.",
+   "tien_quyet": [
+    "TX_03_TV_BOPHAN_CAY"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 15. Thực vật cần gì để sống",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Ánh sáng có ích nhưng cây không nhất thiết cần",
+     "nguon": [
+      "M_BP_PLANT"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_TVDV_TV_TUTONGHOP",
+   "ten": "Thực vật tự tạo chất dinh dưỡng",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Trình bày việc thực vật tự tổng hợp được chất dinh dưỡng cần cho sự sống.",
+   "tien_quyet": [
+    "KH_04_TVDV_TV_NHUCAU"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Bài 15. Thực vật cần gì để sống",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Cây lấy thức ăn từ đất",
+     "nguon": [
+      "M_MOSART",
+      "M_BP_PLANT"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Phân bón là thức ăn của cây",
+     "nguon": [
+      "M_BP_PLANT"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_TVDV_TV_TRAODOI",
+   "ten": "Thực vật trao đổi khí, nước, chất khoáng với môi trường",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Vẽ hoặc điền sơ đồ trao đổi khí, nước, chất khoáng của thực vật với môi trường.",
+   "tien_quyet": [
+    "KH_04_TVDV_TV_TUTONGHOP"
+   ],
+   "khuon": "QT",
+   "bai_sach_kntt": "Bài 15. Thực vật cần gì để sống",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Cây chỉ lấy vào khí các-bô-níc, không bao giờ thải ra",
+     "nguon": [
+      "M_BP_PLANT"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_TVDV_DV_NHUCAU",
+   "ten": "Động vật cần gì để sống",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Đưa dẫn chứng động vật cần ánh sáng, không khí, nước, nhiệt độ, thức ăn.",
+   "tien_quyet": [
+    "TX_03_TV_BOPHAN_CONVAT"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Bài 16. Động vật cần gì để sống?",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_TVDV_DV_DINHDUONG",
+   "ten": "Động vật lấy chất dinh dưỡng từ sinh vật khác",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Trình bày việc động vật không tự tổng hợp được chất dinh dưỡng; điền sơ đồ trao đổi khí, nước, thức ăn với môi trường.",
+   "tien_quyet": [
+    "KH_04_TVDV_DV_NHUCAU",
+    "KH_04_TVDV_TV_TUTONGHOP"
+   ],
+   "khuon": "QT",
+   "bai_sach_kntt": "Bài 16. Động vật cần gì để sống?",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Động vật ăn thịt không phụ thuộc gì vào thực vật",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_TVDV_CHAMSOC",
+   "ten": "Chăm sóc cây trồng, vật nuôi",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Đề xuất và thực hiện việc chăm sóc cây trồng, vật nuôi và giải thích lí do.",
+   "tien_quyet": [
+    "KH_04_TVDV_TV_NHUCAU",
+    "KH_04_TVDV_DV_NHUCAU"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Bài 17. Chăm sóc cây trồng, vật nuôi",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Tưới càng nhiều nước cây càng tốt",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NAM_DACDIEM",
+   "ten": "Đặc điểm chung của nấm",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Nấm, vi khuẩn",
+   "yccd": "Nhận ra nấm có hình dạng, màu sắc, nơi sống khác nhau; ghi chú bộ phận của nấm.",
+   "tien_quyet": [
+    "TX_03_TV_DACDIEMCHUNG"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": "Bài 19. Đặc điểm chung của nấm",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nấm là một loại cây",
+     "nguon": [
+      "M_BP_PLANT"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NAM_NAMAN",
+   "ten": "Nấm ăn và không ăn nấm lạ",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Nấm, vi khuẩn",
+   "yccd": "Nêu tên, đặc điểm một số nấm ăn; có ý thức không ăn nấm lạ.",
+   "tien_quyet": [
+    "KH_04_NAM_DACDIEM"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Bài 20. Nấm ăn và nấm trong chế biến thực phẩm",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nấm có màu sặc sỡ mới độc, nấm màu trắng thì ăn được",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NAM_NAMMEN",
+   "ten": "Nấm men trong chế biến thực phẩm",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Nấm, vi khuẩn",
+   "yccd": "Khám phá ích lợi của nấm men, ví dụ làm bánh mì.",
+   "tien_quyet": [
+    "KH_04_NAM_DACDIEM"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Bài 20. Nấm ăn và nấm trong chế biến thực phẩm",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Bột bánh nở là do nóng, không liên quan đến nấm men",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_NAM_NAMMOC_BAOQUAN",
+   "ten": "Nấm mốc làm hỏng thực phẩm và cách bảo quản",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Nấm, vi khuẩn",
+   "yccd": "Nhận biết tác hại của nấm mốc; nêu cách bảo quản thực phẩm: làm lạnh, sấy khô, ướp muối.",
+   "tien_quyet": [
+    "KH_04_NAM_DACDIEM"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Bài 21. Nấm gây hỏng thực phẩm và nấm độc",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Cắt bỏ chỗ mốc là phần còn lại ăn được",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CN_CHATDINHDUONG",
+   "ten": "Các nhóm chất dinh dưỡng và vai trò",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Kể tên nhóm chất dinh dưỡng và vai trò; ví dụ thức ăn cung cấp chất và năng lượng khác nhau.",
+   "tien_quyet": [
+    "TX_01_CN_ANUONG"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": "Bài 23. Vai trò của chất dinh dưỡng với cơ thể",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Chất béo lúc nào cũng có hại, không nên ăn",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CN_ANCANBANG",
+   "ten": "Chế độ ăn uống cân bằng",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Trình bày sự cần thiết ăn phối hợp nhiều loại thức ăn; nhận xét bữa ăn theo tháp dinh dưỡng.",
+   "tien_quyet": [
+    "KH_04_CN_CHATDINHDUONG"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": "Bài 24. Chế độ ăn uống cân bằng",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Ăn thật nhiều một món bổ là đủ chất",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CN_BENH_DINHDUONG",
+   "ten": "Bệnh do thiếu hoặc thừa chất dinh dưỡng",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Nêu tên, dấu hiệu, nguyên nhân một số bệnh do thiếu, thừa dinh dưỡng; thực hiện phòng tránh.",
+   "tien_quyet": [
+    "KH_04_CN_ANCANBANG"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Bài 25. Một số bệnh liên quan đến dinh dưỡng",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Trẻ càng béo càng khỏe",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CN_ATTP",
+   "ten": "Thực phẩm an toàn",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Nêu thế nào là thực phẩm an toàn, lí do cần dùng; nhận biết dấu hiệu thực phẩm an toàn.",
+   "tien_quyet": [
+    "KH_04_CN_CHATDINHDUONG",
+    "TX_02_GD_NGODOC"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Bài 26. Thực phẩm an toàn",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_CN_DUOINUOC",
+   "ten": "Phòng tránh đuối nước",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Nêu việc nên và không nên làm; phân tích tình huống có nguy cơ; cam kết an toàn khi bơi.",
+   "tien_quyet": [],
+   "khuon": "AT",
+   "bai_sach_kntt": "Bài 27. Phòng tránh đuối nước",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Biết bơi thì tắm sông, suối một mình vẫn an toàn",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Thấy bạn đuối nước thì nhảy xuống cứu ngay",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_SVMT_CHUOITHUCAN",
+   "ten": "Chuỗi thức ăn trong tự nhiên",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Sinh vật và môi trường",
+   "yccd": "Trình bày mối liên hệ giữa sinh vật qua chuỗi thức ăn; nêu ví dụ; dùng sơ đồ đơn giản.",
+   "tien_quyet": [
+    "KH_04_TVDV_DV_DINHDUONG"
+   ],
+   "khuon": "QT",
+   "bai_sach_kntt": "Bài 29. Chuỗi thức ăn trong tự nhiên",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Con vật đứng sau trong chuỗi ăn mọi thứ đứng trước nó",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Mũi tên chỉ từ con ăn sang con bị ăn",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_04_SVMT_VAITRO_THUCVAT",
+   "ten": "Vai trò của thực vật trong chuỗi thức ăn",
+   "mon": "Khoa học",
+   "lop": 4,
+   "chu_de": "Sinh vật và môi trường",
+   "yccd": "Trình bày vai trò của thực vật cung cấp thức ăn cho người và động vật; giữ cân bằng chuỗi thức ăn.",
+   "tien_quyet": [
+    "KH_04_SVMT_CHUOITHUCAN"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Bài 30. Vai trò của thực vật trong chuỗi thức ăn",
+   "nguon": [
+    "P_KH",
+    "B_KH4"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Con người không thuộc chuỗi thức ăn nào",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_CHAT_DAT",
+   "ten": "Thành phần và vai trò của đất",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Chất",
+   "yccd": "Nêu một số thành phần của đất; trình bày vai trò của đất đối với cây trồng.",
+   "tien_quyet": [
+    "KH_04_TVDV_TV_NHUCAU"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": "Thành phần và vai trò của đất đối với cây trồng",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Đất là thức ăn của cây",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_CHAT_DAT_BAOVE",
+   "ten": "Ô nhiễm, xói mòn đất và bảo vệ đất",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Chất",
+   "yccd": "Nêu nguyên nhân, tác hại ô nhiễm và xói mòn đất; biện pháp chống; thực hiện việc bảo vệ đất.",
+   "tien_quyet": [
+    "KH_05_CHAT_DAT"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Ô nhiễm, xói mòn đất và bảo vệ môi trường đất",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_CHAT_HONHOP",
+   "ten": "Hỗn hợp và dung dịch",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Chất",
+   "yccd": "Phân biệt hỗn hợp và dung dịch qua ví dụ.",
+   "tien_quyet": [
+    "KH_04_CHAT_NUOC_HOATAN"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": "Hỗn hợp và dung dịch",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Cát khuấy trong nước cũng là dung dịch",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_CHAT_TACHMUOI",
+   "ten": "Tách muối hoặc đường ra khỏi dung dịch",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Chất",
+   "yccd": "Thực hành tách muối hoặc đường khỏi dung dịch.",
+   "tien_quyet": [
+    "KH_05_CHAT_HONHOP",
+    "KH_04_CHAT_NUOC_CHUYENTHE"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Hỗn hợp và dung dịch",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Lọc qua giấy là tách được muối ra khỏi nước muối",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_CHAT_BATRANGTHAI",
+   "ten": "Chất ở trạng thái rắn, lỏng, khí",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Chất",
+   "yccd": "Nêu đặc điểm chất ở ba trạng thái; ví dụ về biến đổi trạng thái.",
+   "tien_quyet": [
+    "KH_04_CHAT_NUOC_CHUYENTHE"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": "Đặc điểm của chất ở trạng thái rắn, lỏng, khí. Sự biến đổi trạng thái của chất",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Chất khí không phải là chất vì không nhìn thấy",
+     "nguon": [
+      "M_DRIVER"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_CHAT_BIENDOIHOAHOC",
+   "ten": "Sự biến đổi hóa học",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Chất",
+   "yccd": "Trình bày ví dụ gần gũi về biến đổi hóa học: đinh gỉ, giấy cháy, than cháy.",
+   "tien_quyet": [
+    "KH_05_CHAT_BATRANGTHAI"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Sự biến đổi hoá học của chất",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nước đá tan là biến đổi hóa học",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Đinh gỉ chỉ là bụi bẩn bám bên ngoài",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_NL_VAITRO",
+   "ten": "Vai trò của năng lượng",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Năng lượng",
+   "yccd": "Trình bày một số nguồn năng lượng thông dụng và việc sử dụng hằng ngày.",
+   "tien_quyet": [],
+   "khuon": "PL",
+   "bai_sach_kntt": "Vai trò của năng lượng",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Chỉ điện và xăng mới là năng lượng",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_NL_MACHDIEN",
+   "ten": "Mạch điện đơn giản",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Năng lượng",
+   "yccd": "Mô tả cấu tạo, hoạt động mạch điện thắp sáng gồm nguồn điện, công tắc, bóng đèn.",
+   "tien_quyet": [
+    "KH_05_NL_VAITRO"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": "Mạch điện đơn giản. Vật dẫn điện và vật cách điện",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Chỉ cần một dây nối pin với bóng đèn là đèn sáng",
+     "nguon": [
+      "M_GLAUERT",
+      "M_EXPLORIFY"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Bóng đèn dùng hết điện nên dòng điện quay về pin ít hơn",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_NL_DANDIEN",
+   "ten": "Vật dẫn điện và vật cách điện",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Năng lượng",
+   "yccd": "Giải thích lí do dùng vật dẫn điện, cách điện; đề xuất thí nghiệm xác định vật dẫn điện.",
+   "tien_quyet": [
+    "KH_05_NL_MACHDIEN"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Mạch điện đơn giản. Vật dẫn điện và vật cách điện",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Nước không bao giờ dẫn điện",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_NL_ANTOANDIEN",
+   "ten": "An toàn và tiết kiệm điện",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Năng lượng",
+   "yccd": "Nêu quy tắc an toàn điện; thực hiện tiết kiệm điện ở nhà, ở trường.",
+   "tien_quyet": [
+    "KH_05_NL_DANDIEN"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Sử dụng năng lượng điện",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Tay ướt chạm công tắc không sao",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Rút phích cắm bằng cách kéo dây cho nhanh",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_NL_CHATDOT",
+   "ten": "Năng lượng chất đốt",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Năng lượng",
+   "yccd": "Nêu một số nguồn chất đốt và vai trò trong đời sống, sản xuất.",
+   "tien_quyet": [
+    "KH_05_NL_VAITRO",
+    "KH_04_CHAT_KK_SUCHAY"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": "Năng lượng chất đốt",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_NL_CHATDOT_ANTOAN",
+   "ten": "Dùng chất đốt an toàn, tiết kiệm",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Năng lượng",
+   "yccd": "Trình bày biện pháp phòng chống cháy, nổ, ô nhiễm khi dùng chất đốt; tiết kiệm chất đốt.",
+   "tien_quyet": [
+    "KH_05_NL_CHATDOT",
+    "TX_03_GD_HOAHOAN"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Năng lượng chất đốt",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Ngửi thấy mùi gas thì bật đèn lên kiểm tra",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_NL_MATTROI_GIO_NUOC",
+   "ten": "Năng lượng mặt trời, gió, nước chảy",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Năng lượng",
+   "yccd": "Kể tên phương tiện, máy móc, hoạt động dùng năng lượng mặt trời, gió, nước chảy.",
+   "tien_quyet": [
+    "KH_05_NL_VAITRO"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": "Sử dụng năng lượng mặt trời, năng lượng gió, năng lượng nước chảy",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Pin mặt trời cần nhiệt mới tạo ra điện",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_TVDV_HOA",
+   "ten": "Hoa: cơ quan sinh sản của thực vật có hoa",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Xác định cơ quan sinh sản; phân biệt hoa đơn tính, lưỡng tính; ghi chú bộ phận của hoa và hạt.",
+   "tien_quyet": [
+    "TX_03_TV_BOPHAN_CAY"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": "Sinh sản của thực vật có hoa",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Thực vật không sinh sản như động vật, không cần hoa để có hạt",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_TVDV_THUPHAN",
+   "ten": "Thụ phấn, thụ tinh, tạo hạt và quả",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Dựa trên sơ đồ, nêu vai trò của nhị, nhụy trong thụ phấn, thụ tinh, tạo hạt và quả.",
+   "tien_quyet": [
+    "KH_05_TVDV_HOA"
+   ],
+   "khuon": "QT",
+   "bai_sach_kntt": "Sinh sản của thực vật có hoa",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Thụ phấn chỉ nhờ ong",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_TVDV_SINHDUONG",
+   "ten": "Cây con mọc từ thân, rễ, lá",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Nêu ví dụ cây con mọc từ thân, rễ, lá; thực hành trồng cây bằng hạt và bằng thân, lá, rễ.",
+   "tien_quyet": [
+    "TX_03_TV_BOPHAN_CAY"
+   ],
+   "khuon": "TN",
+   "bai_sach_kntt": "Sinh sản của thực vật có hoa",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Cây chỉ mọc được từ hạt",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_TVDV_CAYCON",
+   "ten": "Sự phát triển của cây con",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Ghi chú giai đoạn phát triển của cây con mọc từ hạt và từ bộ phận cây mẹ.",
+   "tien_quyet": [
+    "KH_05_TVDV_THUPHAN",
+    "KH_05_TVDV_SINHDUONG"
+   ],
+   "khuon": "QT",
+   "bai_sach_kntt": "Sự phát triển của cây con",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_TVDV_DV_SINHSAN",
+   "ten": "Động vật đẻ trứng và đẻ con",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Nêu tên động vật đẻ trứng, đẻ con và hình thức sinh sản.",
+   "tien_quyet": [
+    "TX_03_TV_PHANLOAI_DONGVAT"
+   ],
+   "khuon": "PL",
+   "bai_sach_kntt": "Sinh sản của động vật",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Con vật sống dưới nước như cá heo thì đẻ trứng",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_TVDV_VONGDOI",
+   "ten": "Vòng đời của động vật",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Thực vật và động vật",
+   "yccd": "Ghi chú vòng đời của động vật đẻ trứng và đẻ con; trình bày sự lớn lên của con non.",
+   "tien_quyet": [
+    "KH_05_TVDV_DV_SINHSAN"
+   ],
+   "khuon": "QT",
+   "bai_sach_kntt": "Vòng đời và sự phát triển của động vật",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Sâu và bướm là hai con vật khác nhau",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_VK_DACDIEM",
+   "ten": "Vi khuẩn xung quanh chúng ta",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Nấm, vi khuẩn",
+   "yccd": "Nhận ra vi khuẩn rất nhỏ, không thấy bằng mắt thường, sống khắp nơi.",
+   "tien_quyet": [
+    "KH_04_NAM_DACDIEM"
+   ],
+   "khuon": "CT",
+   "bai_sach_kntt": "Vi khuẩn xung quanh chúng ta",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Vi khuẩn chỉ có ở chỗ bẩn",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Vi khuẩn là một loại con vật nhỏ",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_VK_COLOI",
+   "ten": "Vi khuẩn có ích trong chế biến thực phẩm",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Nấm, vi khuẩn",
+   "yccd": "Trình bày ví dụ dùng vi khuẩn có ích: sữa chua, dưa muối.",
+   "tien_quyet": [
+    "KH_05_VK_DACDIEM"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Vi khuẩn có ích trong chế biến thực phẩm",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Mọi vi khuẩn đều có hại",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_VK_COHAI",
+   "ten": "Vi khuẩn gây bệnh và cách phòng tránh",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Nấm, vi khuẩn",
+   "yccd": "Kể tên bệnh do vi khuẩn; nêu nguyên nhân và cách phòng tránh.",
+   "tien_quyet": [
+    "KH_05_VK_DACDIEM"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Vi khuẩn gây bệnh ở người và cách phòng tránh",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Rửa tay bằng nước, không cần xà phòng là đủ sạch",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_CN_HINHTHANH",
+   "ten": "Sự hình thành cơ thể người",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Nêu ý nghĩa sự sinh sản; dùng sơ đồ và thuật ngữ trứng, tinh trùng, sự thụ tinh để trình bày sự hình thành cơ thể người.",
+   "tien_quyet": [
+    "TX_03_CN_TUANHOAN"
+   ],
+   "khuon": "QT",
+   "bai_sach_kntt": "Sự hình thành cơ thể người",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Con gái giống mẹ, con trai giống bố",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [
+    "nhạy cảm: cần duyệt kĩ lời và hình"
+   ],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_CN_GIAIDOAN",
+   "ten": "Các giai đoạn phát triển của con người",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Phân biệt tuổi ấu thơ, tuổi dậy thì, tuổi trưởng thành.",
+   "tien_quyet": [
+    "KH_05_CN_HINHTHANH"
+   ],
+   "khuon": "QT",
+   "bai_sach_kntt": "Các giai đoạn phát triển chính của con người",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_CN_NAMNU",
+   "ten": "Nam và nữ",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Phân biệt đặc điểm sinh học và đặc điểm xã hội của nam, nữ; tôn trọng bạn cùng giới và khác giới.",
+   "tien_quyet": [],
+   "khuon": "PL",
+   "bai_sach_kntt": "Nam và nữ",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Con trai không được khóc, con gái không được chơi bóng đá",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_CN_DAYTHI",
+   "ten": "Chăm sóc sức khỏe tuổi dậy thì",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Nêu và thực hiện việc chăm sóc sức khỏe thể chất, tinh thần; giữ vệ sinh cơ thể tuổi dậy thì.",
+   "tien_quyet": [
+    "KH_05_CN_GIAIDOAN",
+    "TX_01_CN_VESINH"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Chăm sóc sức khoẻ tuổi dậy thì",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [],
+   "co": [
+    "nhạy cảm: cần duyệt kĩ lời và hình"
+   ],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_CN_XAMHAI",
+   "ten": "Phòng tránh bị xâm hại",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Con người và sức khỏe",
+   "yccd": "Nói về quyền được an toàn; nhận ra nguy cơ, cách phòng tránh, ứng phó; lập danh sách người tin cậy; nhờ giúp đỡ.",
+   "tien_quyet": [
+    "TX_01_CN_VUNGRIENGTU"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Phòng tránh bị xâm hại",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Kẻ xâm hại lúc nào cũng là người lạ",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Bị dặn giữ bí mật thì không được kể với ai",
+     "nguon": [],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [
+    "nhạy cảm: cần duyệt kĩ lời và hình"
+   ],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_SVMT_CHUCNANG",
+   "ten": "Chức năng của môi trường đối với sinh vật",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Sinh vật và môi trường",
+   "yccd": "Trình bày chức năng cơ bản của môi trường: chỗ ở, thức ăn, chứa chất thải, bảo vệ.",
+   "tien_quyet": [
+    "KH_04_SVMT_VAITRO_THUCVAT"
+   ],
+   "khuon": "HT",
+   "bai_sach_kntt": "Chức năng của môi trường đối với sinh vật",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  },
+  {
+   "ma": "KH_05_SVMT_TACDONG",
+   "ten": "Con người tác động đến môi trường",
+   "mon": "Khoa học",
+   "lop": 5,
+   "chu_de": "Sinh vật và môi trường",
+   "yccd": "Thu thập bằng chứng tác động tích cực, tiêu cực của con người; làm việc thiết thực bảo vệ môi trường.",
+   "tien_quyet": [
+    "KH_05_SVMT_CHUCNANG",
+    "TX_02_TV_BAOVE_NOISONG"
+   ],
+   "khuon": "AT",
+   "bai_sach_kntt": "Tác động của con người và một số biện pháp bảo vệ môi trường",
+   "nguon": [
+    "P_KH",
+    "B_KH5"
+   ],
+   "quan_niem_sai": [
+    {
+     "noi_dung": "Con người không thuộc hệ sinh thái",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    },
+    {
+     "noi_dung": "Thiên tai phá hủy môi trường nhiều hơn con người",
+     "nguon": [
+      "M_MOSART"
+     ],
+     "trang_thai": "Nháp AI, chờ giáo viên duyệt"
+    }
+   ],
+   "co": [],
+   "nguoi_dien": "Nháp AI, chờ Tú Uyên duyệt"
+  }
+ ]
+}

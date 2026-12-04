@@ -1,0 +1,53 @@
+{
+ "video_id": "TH_04_SO_PS_SOSANH_KHACMAU__KN",
+ "kc": "TH_04_SO_PS_SOSANH_KHACMAU",
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "muc_tieu": "Học sinh so sánh được hai phân số khác mẫu số (một mẫu chia hết cho mẫu kia) bằng cách quy đồng rồi so tử số.",
+ "thoi_luong_s": 0,
+ "mo_khi": "học sinh chưa nắm khái niệm (trả lời sai câu hỏi mở đầu hoặc tự yêu cầu xem lại)",
+ "cau_kiem_tra_lai": [
+  {
+   "hoi": "Ba phần tư và năm phần tám, phân số nào lớn hơn?",
+   "dap_an": "3/4",
+   "phuong_an": [
+    {
+     "text": "3/4",
+     "ma_loi": null
+    },
+    {
+     "text": "5/8",
+     "ma_loi": "L1"
+    }
+   ]
+  },
+  {
+   "hoi": "Hai phần ba và bốn phần chín, phân số nào lớn hơn?",
+   "dap_an": "2/3",
+   "phuong_an": [
+    {
+     "text": "2/3",
+     "ma_loi": null
+    },
+    {
+     "text": "4/9",
+     "ma_loi": "L2"
+    }
+   ]
+  }
+ ],
+ "neu_van_sai": {
+  "mo_video": "TH_04_SO_PS_QUYDONG_L4__KN",
+  "sau_2_video": "báo giáo viên/phụ huynh"
+ },
+ "kc_tien_quyet": [
+  "TH_04_SO_PS_QUYDONG_L4",
+  "TH_04_SO_PS_SOSANH_CUNGMAU"
+ ],
+ "moc": [],
+ "duyet": {
+  "tu_uyen": null,
+  "giao_vien": null
+ }
+}

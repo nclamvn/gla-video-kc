@@ -1,0 +1,72 @@
+{
+ "video_id": "TH_04_SO_PS_DOCVIET__L1",
+ "kc": "TH_04_SO_PS_DOCVIET",
+ "lop": 4,
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Đọc 3/5 thành \"năm phần ba\"",
+ "khuon": "video_loi",
+ "tieu_de": "Lỗi hay gặp: Đọc 3/5 thành \"năm phần ba\"",
+ "yccd": "Đọc, viết được các phân số.",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Đọc 3/5 thành \"năm phần ba\"\".",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "thay_loi",
+   "loi_doc": "Trên bảng có phân số: ba trên, năm dưới. Tũn đọc to: năm phần ba!",
+   "hinh": "Bảng lớp có 3/5. Tũn đứng dậy đọc, tự tin, tay chỉ vào số 5 trước.",
+   "chu": "Bảng: 3/5 · Tũn đọc: năm phần ba",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 2,
+   "nhip": "kiem_hinh",
+   "loi_doc": "Nghe năm phần ba, Mai vẽ ngay: chia ba phần, lấy năm phần. Nhưng trên bảng, số năm nằm dưới, chia năm phần, chỉ lấy ba. Hình không khớp.",
+   "hinh": "Hai hình cạnh nhau: bên trái hình chia 3 phần với 5 phần cần lấy (thừa), bên phải hình chia 5 phần lấy 3. Dấu hỏi trên hình trái.",
+   "chu": "Năm phần ba không phải 3/5",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 3,
+   "nhip": "cach_dung",
+   "loi_doc": "Đọc từ trên xuống: tử số trước, rồi chữ phần, rồi mẫu số. Phân số trên bảng đọc là ba phần năm.",
+   "hinh": "Mũi tên chạy từ 3 xuống 5; chữ \"ba – phần – năm\" hiện theo lời. Tũn gật đầu.",
+   "chu": "Đọc từ trên xuống: ba phần năm",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 4,
+   "nhip": "cau_hoi",
+   "loi_doc": "Nhớ nhé: đọc từ trên xuống. Đố con: phân số bảy trên, chín dưới đọc là gì?",
+   "hinh": "Thẻ 7/9 lớn. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Đọc từ trên xuống",
+   "vat": {},
+   "lang_s": 3
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Phân số bảy trên, chín dưới đọc là gì?",
+  "lang_s": 3,
+  "dap_an": "bảy phần chín",
+  "giai": "Bảy phần chín. Đọc từ trên xuống: tử số bảy, rồi chữ phần, rồi mẫu số chín.",
+  "phuong_an": [
+   {
+    "text": "bảy phần chín",
+    "ma_loi": null
+   },
+   {
+    "text": "chín phần bảy",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Đọc từ trên xuống"
+}

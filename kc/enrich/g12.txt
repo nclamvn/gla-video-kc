@@ -1,0 +1,81 @@
+1.S.CHUC_DONVI | 1.S.DEMVIET_20 | Coi một bó 10 que như một que ; Nhầm số tròn chục 40 với 4
+1.S.DEMVIET_10 |  | Đếm lặp hoặc bỏ sót đồ vật ; Viết ngược chữ số (2 và 5, 6 và 9)
+1.S.DEMVIET_20 | 1.S.DEMVIET_10 | Viết "mười lăm" thành 105 ; Viết 15 thành 51
+1.S.DEMVIET_100 | 1.S.CHUC_DONVI | Viết theo cách đọc: "ba mươi tư" thành 304 ; Đọc 55 thành "năm mươi năm"
+1.S.SOSANH_10 | 1.S.DEMVIET_10 | So sánh theo cỡ đồ vật thay vì số lượng ; Nhầm dấu > và <
+1.S.SOSANH_100 | 1.S.DEMVIET_100, 1.S.SOSANH_10 | So sánh chữ số hàng đơn vị trước (cho 29 > 31) ; Nhầm dấu > và <
+1.S.CONGTRU_YNGHIA | 1.S.DEMVIET_10 | Thấy "thêm" hay "bớt" vẫn chọn sai phép ; Lấy số bé trừ số lớn (3 − 5)
+1.S.CONGTRU_2DAU | 1.S.NHAMCONG10, 1.S.NHAMTRU10 | Tính từ phải sang trái ; Quên kết quả bước đầu, tính lại từ số đầu
+1.S.BAITOAN_YN | 1.S.CONGTRU_YNGHIA | Thấy hai số là chọn phép cộng ; Viết phép tính không khớp tranh
+1.S.BAITOANLOIVAN | 1.S.BAITOAN_YN | Chọn phép tính theo từ khoá ("thêm" luôn là cộng) ; Câu trả lời không đúng câu hỏi
+1.S.CONG100_KN | 1.S.DEMVIET_100, 1.S.NHAMCONG10 | Đặt tính lệch hàng, cộng chục với đơn vị ; Ghép sai kết quả các cột
+1.S.TRU100_KN | 1.S.DEMVIET_100, 1.S.NHAMTRU10 | Đặt tính lệch hàng ; Ở mỗi cột lấy số lớn trừ số bé bất kể trên dưới
+1.S.NHAMCONG10 | 1.S.CONGTRU_YNGHIA | Đếm thêm tính cả số bắt đầu (4 + 3 = 6)
+1.S.NHAMTRU10 | 1.S.CONGTRU_YNGHIA | Đếm lùi tính cả số bắt đầu (7 − 3 = 5)
+1.S.NHAMCONG_TRONCHUC | 1.S.CHUC_DONVI, 1.S.NHAMCONG10 | Viết thiếu chữ số 0 (30 + 20 = 5)
+1.S.NHAMTRU_TRONCHUC | 1.S.CHUC_DONVI, 1.S.NHAMTRU10 | Viết thiếu chữ số 0 (50 − 20 = 3)
+1.H.DL_VITRI_KHONGGIAN |  | Nhầm phải trái khi nhìn người đối diện ; Nhầm trước sau khi đổi hướng nhìn
+1.H.DL_HINHPHANG_COBAN |  | Không nhận ra hình vuông khi xoay nghiêng ; Gọi hình chữ nhật là hình vuông
+1.H.DL_HINHKHOI_COBAN | 1.H.DL_HINHPHANG_COBAN | Nhầm khối lập phương với hình vuông ; Nhầm khối hộp chữ nhật với khối lập phương
+1.H.DL_LAPGHEP | 1.H.DL_HINHPHANG_COBAN | Ghép chồng hình hoặc để hở ; Không xoay hình cho vừa chỗ
+1.H.DL_DAINGAN |  | So sánh mà không đặt hai vật thẳng một đầu ; Cho vật to hơn là dài hơn
+1.H.DL_DODAI_CM | 1.S.DEMVIET_100 | Viết số đo thiếu đơn vị cm
+1.H.DL_TUANLE |  | Cho rằng tuần chỉ có các ngày đi học ; Nhầm thứ tự các ngày trong tuần
+1.H.DL_GIODUNG | 1.S.DEMVIET_10 | Nhầm kim ngắn với kim dài ; Đọc theo kim phút
+1.H.DL_DODAI_TUQUOC | 1.H.DL_DAINGAN | Đặt gang tay chồng lên nhau hoặc để hở ; Không đếm số lần đo
+1.H.DL_DODAI_THUOC_CM | 1.H.DL_DODAI_CM, 1.H.DL_DODAI_TUQUOC | Đặt vật không bắt đầu từ vạch 0 ; Đếm vạch thay vì đếm khoảng
+1.H.DL_DOC_GIODUNG | 1.H.DL_GIODUNG | Đọc theo kim phút thành "12 giờ"
+1.H.DL_XEMLICH_NGAY | 1.H.DL_TUANLE | Nhầm thứ với ngày (ngày 5 đọc là thứ Năm)
+1.H.DL_BAITOAN_DOLUONG | 1.H.DL_DODAI_THUOC_CM, 1.H.DL_DOC_GIODUNG, 1.H.DL_XEMLICH_NGAY | Chọn sai đại lượng cho tình huống ; Quên đơn vị trong câu trả lời
+2.S.DEMVIET1000 | 1.S.DEMVIET_100 | Viết "ba trăm linh năm" thành 3005 ; Bỏ chữ số 0 ở giữa (305 viết 35)
+2.S.TRONTRAM | 2.S.DEMVIET1000 | Nhầm 400 với 40
+2.S.LIENTRUOC_SAU | 2.S.DEMVIET1000 | Số liền sau của 199 viết thành 1910 ; Nhầm liền trước với liền sau
+2.S.VIETSO_TONG | 2.S.DEMVIET1000 | Viết 352 = 3 + 5 + 2 ; Bỏ hàng có chữ số 0 (405 viết 40 + 5)
+2.S.TIASO | 2.S.LIENTRUOC_SAU | Đếm vạch sai khi mỗi vạch không là 1 đơn vị ; Bắt đầu đếm từ vạch 1 thay vì 0
+2.S.SOSANH1000 | 2.S.VIETSO_TONG, 1.S.SOSANH_100 | So sánh từ hàng đơn vị ; Cho số có tổng chữ số lớn hơn là số lớn hơn
+2.S.LONHON_BENHAT | 2.S.SOSANH1000 | Bỏ sót một số trong nhóm ; Nhầm yêu cầu lớn nhất với bé nhất
+2.S.SAPXEP1000 | 2.S.SOSANH1000 | Sắp ngược chiều yêu cầu ; Bỏ sót hoặc lặp số
+2.S.UOCLUONG_DOVAT | 1.S.CHUC_DONVI | Đếm từng cái thay vì nhóm theo chục ; Ước lượng xa thực tế
+2.S.CONGTRU_THANHPHAN | 1.S.CONGTRU_YNGHIA | Nhầm số bị trừ với số trừ ; Gọi kết quả phép trừ là tổng
+2.S.CONGTRU_2DAU_1000 | 2.S.CONG1000_KN, 2.S.TRU1000_KN | Tính từ phải sang trái
+2.S.NHANCHIA_YNGHIA | 1.S.CONGTRU_YNGHIA | Nhầm 3 × 4 thành 3 + 4 ; Chia không đều mà vẫn coi là phép chia
+2.S.NHANCHIA_THANHPHAN | 2.S.NHANCHIA_YNGHIA | Nhầm số bị chia với số chia ; Nhầm thừa số với tích
+2.S.YNTHUC_PT | 2.S.NHANCHIA_YNGHIA | Chọn phép nhân khi các nhóm không bằng nhau ; Chọn phép tính theo từ khoá
+2.S.BAITOAN_1BUOC | 2.S.YNTHUC_PT | Chọn phép tính theo từ khoá ; Câu trả lời thiếu đơn vị
+2.S.BANGNHAN_2 | 2.S.NHANCHIA_YNGHIA | Nhầm nhân với cộng (2 × 4 = 6) ; Nhớ sai tích liền kề
+2.S.BANGNHAN_5 | 2.S.NHANCHIA_YNGHIA | Nhầm nhân với cộng (5 × 3 = 8) ; Nhớ sai tích liền kề (5 × 7 = 30)
+2.S.BANGCHIA_2 | 2.S.BANGNHAN_2 | Không dùng bảng nhân để suy ra phép chia ; Trừ thay vì chia (8 : 2 = 6)
+2.S.BANGCHIA_5 | 2.S.BANGNHAN_5 | Không dùng bảng nhân để suy ra phép chia ; Trừ thay vì chia (15 : 5 = 10)
+2.S.CONG1000_KN | 2.S.VIETSO_TONG, 1.S.CONG100_KN | Đặt tính lệch hàng khi hai số khác số chữ số
+2.S.TRU1000_KN | 2.S.VIETSO_TONG, 1.S.TRU100_KN | Đặt tính lệch hàng ; Ở mỗi cột lấy số lớn trừ số bé
+2.S.CONG1000_CN | 2.S.CONG1000_KN, 2.S.NHAMCONG20 | Quên nhớ sang hàng trên ; Viết cả hai chữ số của tổng một cột
+2.S.TRU1000_CN | 2.S.TRU1000_KN, 2.S.NHAMTRU20 | Lấy chữ số lớn trừ chữ số bé thay vì mượn ; Mượn nhưng quên trừ 1 ở hàng trên
+2.S.NHAMCONG20 | 1.S.NHAMCONG10 | Đếm thêm sai khi qua 10 ; Không tách số để làm tròn 10
+2.S.NHAMTRU20 | 1.S.NHAMTRU10 | Đếm lùi sai khi qua 10
+2.S.NHAMCONG_TRONCHUC_TRAM | 2.S.TRONTRAM, 1.S.NHAMCONG_TRONCHUC | Viết thiếu hoặc thừa chữ số 0 ; Cộng trăm với chục
+2.S.NHAMTRU_TRONCHUC_TRAM | 2.S.TRONTRAM, 1.S.NHAMTRU_TRONCHUC | Viết thiếu hoặc thừa chữ số 0 ; Trừ trăm với chục
+2.H.DL_DIEM_DOANTHANG |  | Nhầm đoạn thẳng với đường thẳng ; Gọi đường gấp khúc là đường cong
+2.H.DL_TUGIAC | 1.H.DL_HINHPHANG_COBAN | Không coi hình vuông, hình chữ nhật là tứ giác ; Đếm sai số cạnh
+2.H.DL_KHOI_TRU_CAU | 1.H.DL_HINHKHOI_COBAN | Nhầm khối trụ với khối cầu ; Nhầm khối cầu với hình tròn
+2.H.DL_VE_DOANTHANG | 1.H.DL_DODAI_THUOC_CM | Vẽ bắt đầu từ vạch 1 ; Vẽ lệch, không thẳng thước
+2.H.DL_GAPCAT_TAOHINH | 1.H.DL_LAPGHEP | Gấp không trùng mép
+2.H.DL_BAITOAN_HHTQ_L2 | 2.H.DL_TUGIAC, 2.H.DL_KHOI_TRU_CAU | Nhận dạng hình theo màu hoặc cỡ thay vì đặc điểm
+2.H.DL_NANGNHE |  | Cho vật to hơn là nặng hơn
+2.H.DL_KHOILUONG_KG | 2.H.DL_NANGNHE | Thiếu đơn vị kg ; Đọc cân sai vạch
+2.H.DL_DUNGTICH_LIT |  | Cho bình cao hơn là chứa nhiều hơn ; Thiếu đơn vị l
+2.H.DL_DODAI_DM_M_KM | 1.H.DL_DODAI_CM | Đổi sai 1 m = 10 cm ; Chọn sai đơn vị cho vật (bút dài 15 m)
+2.H.DL_NGAYGIO | 1.H.DL_DOC_GIODUNG | Cho rằng 1 giờ có 100 phút
+2.H.DL_NGAYTHANG | 1.H.DL_XEMLICH_NGAY | Cho rằng tháng nào cũng có 30 ngày
+2.H.DL_TIEN_VN | 2.S.DEMVIET1000 | Nhận tờ tiền theo màu, nhầm mệnh giá ; Cho nhiều tờ hơn là nhiều tiền hơn
+2.H.DL_DUNGCU_DODE | 2.H.DL_KHOILUONG_KG, 2.H.DL_DUNGTICH_LIT | Đọc cân khi kim chưa đứng yên ; Đọc sai vạch chia
+2.H.DL_DOCGIO_KIM | 2.H.DL_NGAYGIO | Đọc kim phút chỉ số 3 là "3 phút" ; Đọc sai kim giờ khi kim nằm giữa hai số
+2.H.DL_DOIDONVI_DODAI_L2 | 2.H.DL_DODAI_DM_M_KM | Đổi sai chiều, nhân thay vì chia ; Cộng hai số đo khác đơn vị
+2.H.DL_DOIDONVI_KL_L2 | 2.H.DL_KHOILUONG_KG | Tính đúng số nhưng quên đơn vị kg
+2.H.DL_DOIDONVI_DUNGTICH_L2 | 2.H.DL_DUNGTICH_LIT | Tính đúng số nhưng quên đơn vị l
+2.H.DL_UOCLUONG_L2 | 2.H.DL_DODAI_DM_M_KM | Chọn sai đơn vị nên ước lượng xa thực tế
+2.H.DL_DODAI_GAPKHUC | 2.H.DL_DIEM_DOANTHANG, 1.S.CONG100_KN | Bỏ sót một đoạn ; Đo đoạn nối hai đầu thay vì cộng từng đoạn
+2.H.DL_BAITOAN_DOLUONG_L2 | 2.H.DL_DOIDONVI_DODAI_L2, 2.H.DL_DOCGIO_KIM | Chọn sai phép tính ; Quên đơn vị
+2.T.XS_THUTHAP_KIEMDEM |  | Đếm trùng hoặc bỏ sót khi kiểm đếm ; Xếp một đối tượng vào hai nhóm
+2.T.XS_BDTRANH_DOC | 2.T.XS_THUTHAP_KIEMDEM | Đếm hình mà không để ý mỗi hình ứng với mấy đối tượng
+2.T.XS_BDTRANH_NHANXET | 2.T.XS_BDTRANH_DOC | Nhận xét không dựa vào số liệu
+2.T.XS_XS_THUATNGU |  | Nhầm "có thể" với "chắc chắn" ; Cho sự việc hiếm là "không thể"

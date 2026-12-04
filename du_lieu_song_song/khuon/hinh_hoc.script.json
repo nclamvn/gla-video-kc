@@ -1,0 +1,486 @@
+{
+ "video_id": "TH_03_HH_DL_GOC_VUONG__KN",
+ "kc": "TH_03_HH_DL_GOC_VUONG",
+ "lop": 3,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "hinh_hoc",
+ "tieu_de": "Góc vuông, góc không vuông",
+ "chip": "Góc vuông",
+ "ten_tep": "hinh_hoc",
+ "yccd": "Nhận biết được góc, góc vuông, góc không vuông.",
+ "muc_tieu": "Sau video, học sinh dùng ê ke nhận ra góc vuông và góc không vuông, kể cả khi góc xoay nghiêng.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "vat_that",
+   "loi_doc": "Nhìn góc quyển vở, góc bảng, góc cửa sổ. Chỗ hai mép gặp nhau tạo thành một góc.",
+   "hinh": "Quyển vở (hình chữ nhật) hiện, nét góc dưới trái sáng cam.",
+   "chu": "Hai mép gặp nhau tạo thành góc",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "hinh",
+     "o": [
+      150,
+      200,
+      1200,
+      720
+     ],
+     "shapes": [
+      {
+       "kind": "tu_giac",
+       "pts": [
+        [
+         -0.2,
+         0.2
+        ],
+        [
+         1.15,
+         0.2
+        ],
+        [
+         1.15,
+         0.85
+        ],
+        [
+         -0.2,
+         0.85
+        ]
+       ],
+       "fill": true,
+       "col": "blue",
+       "mark_vuong": false
+      },
+      {
+       "kind": "goc",
+       "dinh": [
+        -0.2,
+        0.85
+       ],
+       "deg": 90,
+       "rot": 0,
+       "l1": 0.3,
+       "l2": 0.3,
+       "col": "acc",
+       "at": 2.2,
+       "mark": null
+      }
+     ]
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "tach_net",
+   "loi_doc": "Góc có một đỉnh và hai cạnh. Đỉnh là điểm chung, hai cạnh là hai đoạn thẳng đi ra từ đỉnh.",
+   "hinh": "Góc đỉnh O, cạnh OA, OB vẽ dần.",
+   "chu": "Góc đỉnh O, cạnh OA và OB",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "hinh",
+     "o": [
+      150,
+      180,
+      1200,
+      760
+     ],
+     "shapes": [
+      {
+       "kind": "goc",
+       "dinh": [
+        0.25,
+        0.78
+       ],
+       "deg": 55,
+       "rot": 0,
+       "l1": 0.62,
+       "l2": 0.62,
+       "labels": [
+        "A",
+        "O",
+        "B"
+       ],
+       "mark": "cung"
+      }
+     ]
+    },
+    {
+     "loai": "chu",
+     "s": "Góc đỉnh O, cạnh OA và OB",
+     "kieu": "dung",
+     "o": [
+      800,
+      250,
+      640,
+      140
+     ],
+     "luc": "@hai cạnh là",
+     "co": 44
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "dac_diem",
+   "loi_doc": "Dùng ê ke để kiểm tra. Đặt góc vuông của ê ke vào đỉnh, một cạnh trùng một cạnh của góc. Cạnh kia cũng trùng thì đó là góc vuông.",
+   "hinh": "Góc 90°; ê ke trượt vào khít, dấu tích xanh.",
+   "chu": "Khít ê ke: góc vuông",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "hinh",
+     "o": [
+      150,
+      180,
+      1200,
+      760
+     ],
+     "shapes": [
+      {
+       "kind": "goc",
+       "dinh": [
+        0.3,
+        0.8
+       ],
+       "deg": 90,
+       "rot": 0,
+       "l1": 0.6,
+       "l2": 0.6,
+       "eke": {}
+      }
+     ],
+     "luc_eke": "@đặt góc vuông"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "chi",
+     "bieu_cam": "ngac_nhien",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "doi": [
+      [
+       "@đó là góc vuông",
+       "hoan_ho",
+       "cuoi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "vi_du",
+   "loi_doc": "Góc này hở so với ê ke: góc không vuông. Còn góc vuông bị xoay nghiêng thì sao? Ê ke vẫn khít, nó vẫn là góc vuông.",
+   "hinh": "Trái: góc 70°, ê ke hở (tô tím). Phải: góc vuông xoay 30°, ê ke khít.",
+   "chu": "Xoay nghiêng vẫn là góc vuông",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "hinh",
+     "o": [
+      90,
+      200,
+      680,
+      700
+     ],
+     "shapes": [
+      {
+       "kind": "goc",
+       "dinh": [
+        0.15,
+        0.8
+       ],
+       "deg": 70,
+       "rot": 0,
+       "l1": 0.7,
+       "l2": 0.7,
+       "eke": {
+        "at": 1.0
+       },
+       "lw": 9
+      }
+     ]
+    },
+    {
+     "loai": "hinh",
+     "o": [
+      800,
+      200,
+      680,
+      700
+     ],
+     "luc": "@xoay nghiêng",
+     "shapes": [
+      {
+       "kind": "goc",
+       "dinh": [
+        0.3,
+        0.85
+       ],
+       "deg": 90,
+       "rot": 30,
+       "l1": 0.62,
+       "l2": 0.62,
+       "eke": {
+        "at": 1.6
+       },
+       "lw": 9
+      }
+     ]
+    },
+    {
+     "loai": "chu",
+     "s": "Không vuông",
+     "kieu": "sai",
+     "o": [
+      90,
+      120,
+      680,
+      130
+     ],
+     "luc": 1.6,
+     "co": 42
+    },
+    {
+     "loai": "chu",
+     "s": "Vẫn là góc vuông",
+     "kieu": "dung",
+     "o": [
+      800,
+      120,
+      680,
+      130
+     ],
+     "luc": "@nó vẫn là",
+     "co": 42
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Nhớ nhé: góc khít với góc vuông của ê ke là góc vuông, dù nằm ngang hay xoay nghiêng.",
+   "hinh": "Thẻ chốt; ba góc vuông ở ba hướng khác nhau đều có dấu góc vuông.",
+   "chu": "Khít với ê ke là góc vuông",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Khít với ê ke là góc vuông",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": 0
+    },
+    {
+     "loai": "hinh",
+     "o": [
+      150,
+      300,
+      1200,
+      600
+     ],
+     "luc": 0.4,
+     "shapes": [
+      {
+       "kind": "goc",
+       "dinh": [
+        0.05,
+        0.85
+       ],
+       "deg": 90,
+       "rot": 0,
+       "l1": 0.3,
+       "l2": 0.3,
+       "col": "ok",
+       "lw": 9
+      },
+      {
+       "kind": "goc",
+       "dinh": [
+        0.5,
+        0.9
+       ],
+       "deg": 90,
+       "rot": 25,
+       "l1": 0.3,
+       "l2": 0.3,
+       "col": "ok",
+       "at": 0.6,
+       "lw": 9
+      },
+      {
+       "kind": "goc",
+       "dinh": [
+        1.05,
+        0.5
+       ],
+       "deg": 90,
+       "rot": 135,
+       "l1": 0.3,
+       "l2": 0.3,
+       "col": "ok",
+       "at": 1.0,
+       "lw": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: trong ba góc A, B, C, góc nào là góc vuông?",
+   "hinh": "Ba góc: A 65°, B 90° xoay nghiêng, C 120°; đồng hồ cát, đếm 3-2-1.",
+   "chu": "Góc nào là góc vuông?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "hinh",
+     "o": [
+      110,
+      220,
+      1240,
+      600
+     ],
+     "shapes": [
+      {
+       "kind": "goc",
+       "dinh": [
+        -0.15,
+        0.75
+       ],
+       "deg": 65,
+       "rot": 0,
+       "l1": 0.38,
+       "l2": 0.38,
+       "mark": null,
+       "lw": 9
+      },
+      {
+       "kind": "goc",
+       "dinh": [
+        0.42,
+        0.82
+       ],
+       "deg": 90,
+       "rot": 35,
+       "l1": 0.32,
+       "l2": 0.32,
+       "mark": null,
+       "at": 0.4,
+       "lw": 9
+      },
+      {
+       "kind": "goc",
+       "dinh": [
+        0.92,
+        0.75
+       ],
+       "deg": 120,
+       "rot": 0,
+       "l1": 0.3,
+       "l2": 0.3,
+       "mark": null,
+       "at": 0.6,
+       "lw": 9
+      }
+     ]
+    },
+    {
+     "loai": "chu",
+     "s": "A",
+     "kieu": "tron",
+     "o": [
+      60,
+      780,
+      300,
+      80
+     ],
+     "luc": 0
+    },
+    {
+     "loai": "chu",
+     "s": "B",
+     "kieu": "tron",
+     "o": [
+      500,
+      800,
+      300,
+      80
+     ],
+     "luc": 0
+    },
+    {
+     "loai": "chu",
+     "s": "C",
+     "kieu": "tron",
+     "o": [
+      900,
+      780,
+      300,
+      80
+     ],
+     "luc": 0
+    },
+    {
+     "loai": "chu",
+     "s": "Góc nào là góc vuông?",
+     "kieu": "bang",
+     "o": [
+      110,
+      110,
+      1240,
+      130
+     ],
+     "luc": 0,
+     "co": 46
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Trong ba góc A, B, C, góc nào là góc vuông?",
+  "lang_s": 3,
+  "dap_an": "Góc B",
+  "giai": "Góc B. Đặt ê ke vào góc B thì khít, dù góc B nằm nghiêng; góc A và góc C đều hở.",
+  "phuong_an": [
+   {
+    "text": "Góc B",
+    "ma_loi": null
+   },
+   {
+    "text": "Không có góc vuông",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Khít với ê ke là góc vuông",
+ "ghi_chu": "Kịch bản mẫu nhánh C2 để thử bộ hình vẽ của khuôn; chưa qua duyệt."
+}

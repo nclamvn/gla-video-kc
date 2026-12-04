@@ -1,0 +1,82 @@
+{
+ "video_id": "TH_04_SO_PS_CONG_KHACMAU__L1",
+ "kc": "TH_04_SO_PS_CONG_KHACMAU",
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Cộng tử với tử, mẫu với mẫu",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Cộng tử với tử, mẫu với mẫu\".",
+ "thoi_luong_s": 33.9,
+ "mo_khi": "học sinh chọn phương án gắn L1 (\"Cộng tử với tử, mẫu với mẫu\")",
+ "cau_kiem_tra_lai": [
+  {
+   "hoi": "Một phần hai cộng một phần tư bằng bao nhiêu?",
+   "dap_an": "3/4",
+   "phuong_an": [
+    {
+     "text": "3/4",
+     "ma_loi": null
+    },
+    {
+     "text": "2/6",
+     "ma_loi": "L1"
+    },
+    {
+     "text": "2/4",
+     "ma_loi": "L2"
+    }
+   ]
+  },
+  {
+   "hoi": "Hai phần năm cộng ba phần mười bằng bao nhiêu?",
+   "dap_an": "7/10",
+   "phuong_an": [
+    {
+     "text": "7/10",
+     "ma_loi": null
+    },
+    {
+     "text": "5/15",
+     "ma_loi": "L1"
+    },
+    {
+     "text": "5/10",
+     "ma_loi": "L2"
+    }
+   ]
+  }
+ ],
+ "neu_van_sai": {
+  "mo_video": "TH_04_SO_PS_CONG_KHACMAU__KN",
+  "sau_2_video": "báo giáo viên/phụ huynh"
+ },
+ "kc_tien_quyet": [
+  "TH_04_SO_PS_QUYDONG_L4",
+  "TH_04_SO_PS_CONG_CUNGMAU"
+ ],
+ "moc": [
+  {
+   "t": 0.0,
+   "nhip": "thay_loi"
+  },
+  {
+   "t": 7.35,
+   "nhip": "kiem_hinh"
+  },
+  {
+   "t": 15.05,
+   "nhip": "cach_dung"
+  },
+  {
+   "t": 23.6,
+   "nhip": "cau_hoi"
+  },
+  {
+   "t": 30.1,
+   "nhip": "lang_3s"
+  }
+ ],
+ "duyet": {
+  "tu_uyen": null,
+  "giao_vien": null
+ }
+}

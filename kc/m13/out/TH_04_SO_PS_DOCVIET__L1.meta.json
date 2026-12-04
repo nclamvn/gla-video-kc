@@ -1,0 +1,52 @@
+{
+ "video_id": "TH_04_SO_PS_DOCVIET__L1",
+ "kc": "TH_04_SO_PS_DOCVIET",
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Đọc 3/5 thành \"năm phần ba\"",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Đọc 3/5 thành \"năm phần ba\"\".",
+ "thoi_luong_s": 0,
+ "mo_khi": "học sinh chọn phương án gắn L1 (\"Đọc 3/5 thành \"năm phần ba\"\")",
+ "cau_kiem_tra_lai": [
+  {
+   "hoi": "Phân số có tử số là bốn, mẫu số là bảy đọc là gì?",
+   "dap_an": "bốn phần bảy",
+   "phuong_an": [
+    {
+     "text": "bốn phần bảy",
+     "ma_loi": null
+    },
+    {
+     "text": "bảy phần bốn",
+     "ma_loi": "L1"
+    }
+   ]
+  },
+  {
+   "hoi": "Phân số năm phần tám viết là?",
+   "dap_an": "5/8",
+   "phuong_an": [
+    {
+     "text": "5/8",
+     "ma_loi": null
+    },
+    {
+     "text": "8/5",
+     "ma_loi": "L2"
+    }
+   ]
+  }
+ ],
+ "neu_van_sai": {
+  "mo_video": "TH_04_SO_PS_DOCVIET__KN",
+  "sau_2_video": "báo giáo viên/phụ huynh"
+ },
+ "kc_tien_quyet": [
+  "TH_04_SO_PS_KHAINIEM"
+ ],
+ "moc": [],
+ "duyet": {
+  "tu_uyen": null,
+  "giao_vien": null
+ }
+}

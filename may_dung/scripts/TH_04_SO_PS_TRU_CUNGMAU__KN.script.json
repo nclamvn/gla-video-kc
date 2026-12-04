@@ -1,0 +1,300 @@
+{
+ "video_id": "TH_04_SO_PS_TRU_CUNGMAU__KN",
+ "kc": "TH_04_SO_PS_TRU_CUNGMAU",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "quy_trinh_tinh",
+ "tieu_de": "Trừ hai phân số cùng mẫu số",
+ "yccd": "Thực hiện được phép trừ hai phân số có cùng mẫu số.",
+ "muc_tieu": "Học sinh trừ được hai phân số cùng mẫu số bằng cách trừ tử số, giữ nguyên mẫu số.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Chai nước chia sáu vạch bằng nhau, đang có nước tới năm vạch: năm phần sáu chai. Tũn rót ra hai vạch. Trong chai còn bao nhiêu?",
+   "hinh": "Chai có 6 vạch, nước tới vạch 5. Tũn rót ra cốc, mực nước hạ 2 vạch.",
+   "chu": "Có 5/6 chai · rót ra 2/6",
+   "vat": {
+    "vach": 6,
+    "co": 5,
+    "rot": 2
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chai",
+     "vach": 6,
+     "muc": 5,
+     "o": "trai_t",
+     "luc": 0.2,
+     "muc2": 3,
+     "luc_muc2": "@tũn rót ra",
+     "nhan": "5/6",
+     "luc_nhan": "@năm phần sáu chai"
+    },
+    {
+     "loai": "bt",
+     "s": "Có 5/6 chai · rót ra 2/6",
+     "o": [
+      850,
+      300,
+      640,
+      300
+     ],
+     "luc": "@năm phần sáu chai",
+     "co": 90,
+     "the": true,
+     "hien": "lan_luot",
+     "luc_het": "@rót ra hai vạch"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.1,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "mo_hinh",
+   "loi_doc": "Từ năm vạch bớt hai vạch, còn ba vạch. Các vạch chia trên chai vẫn là sáu.",
+   "hinh": "Mực nước dừng ở vạch 3, đếm lùi 5 → 4 → 3. Sáu vạch chia vẫn in trên chai.",
+   "chu": "5 vạch − 2 vạch = 3 vạch",
+   "vat": {
+    "vach": 6,
+    "con": 3
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chai",
+     "vach": 6,
+     "muc": 5,
+     "o": "trai_t",
+     "luc": 0.1,
+     "muc2": 3,
+     "luc_muc2": "@bớt hai vạch"
+    },
+    {
+     "loai": "chu",
+     "s": "5 vạch − 2 vạch = 3 vạch",
+     "kieu": "bang",
+     "o": [
+      850,
+      300,
+      720,
+      140
+     ],
+     "luc": "@còn ba vạch"
+    },
+    {
+     "loai": "chu",
+     "s": "Vẫn chia 6 vạch",
+     "kieu": "dung",
+     "o": [
+      850,
+      500,
+      720,
+      140
+     ],
+     "luc": "@vẫn là sáu"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "tung_buoc",
+   "loi_doc": "Viết phép tính: năm phần sáu trừ hai phần sáu bằng ba phần sáu. Trừ tử số, giữ nguyên mẫu số.",
+   "hinh": "Phép tính 5/6 − 2/6 = 3/6 hiện từng phần; tử số 5 bớt 2 còn 3; mẫu 6 đứng yên.",
+   "chu": "5/6 − 2/6 = 3/6",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "5/6 − 2/6 = 3/6",
+     "o": "giua_t",
+     "luc": "@năm phần sáu",
+     "co": 140,
+     "the": true,
+     "hien": "lan_luot",
+     "luc_het": "@bằng ba phần sáu",
+     "dung": true
+    },
+    {
+     "loai": "chu",
+     "s": "Trừ tử số, giữ nguyên mẫu số",
+     "kieu": "dung",
+     "o": "duoi_cao",
+     "luc": "@trừ tử số"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "thu_lai",
+   "loi_doc": "Nếu trừ cả mẫu số, sáu trừ sáu bằng không, ta được ba phần không. Không có cái chai nào chia thành không phần cả.",
+   "hinh": "Thẻ 3/0 với chai không có vạch nào, dấu hỏi lớn. Rồi trở lại chai 6 vạch.",
+   "chu": "Trừ cả mẫu: 3/0 vô lý",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "3/0 ?",
+     "o": "trai_t",
+     "luc": "@ba phần không",
+     "co": 160,
+     "the": true,
+     "sai": true
+    },
+    {
+     "loai": "chai",
+     "vach": 0,
+     "muc": 0,
+     "o": "phai_t",
+     "luc": "@không có cái chai",
+     "so_vach": false
+    },
+    {
+     "loai": "hoi",
+     "o": [
+      1300,
+      240,
+      200,
+      200
+     ],
+     "luc": "@không phần cả",
+     "co": 0.6
+    },
+    {
+     "loai": "chu",
+     "s": "Trừ cả mẫu: 3/0 vô lý",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@nếu trừ cả mẫu"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Trừ hai phân số cùng mẫu số: trừ tử số, giữ nguyên mẫu số.",
+   "hinh": "Thẻ tóm tắt: \"−\" ở tử, khóa nhỏ ở mẫu.",
+   "chu": "Trừ tử số, giữ nguyên mẫu số",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "5/6 − 2/6 = 3/6",
+     "o": "giua_t",
+     "luc": 0.2,
+     "co": 120,
+     "nm": "tu_cam",
+     "luc_nm": "@trừ tử số"
+    },
+    {
+     "loai": "chu",
+     "s": "Trừ tử số, giữ nguyên mẫu số",
+     "kieu": "chot",
+     "o": "duoi_cao",
+     "luc": "@trừ tử số"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "like",
+     "bieu_cam": "cuoi",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: bảy phần chín trừ bốn phần chín bằng bao nhiêu?",
+   "hinh": "Thẻ 7/9 − 4/9 = ?. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "7/9 − 4/9 = ?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Trừ tử số, giữ nguyên mẫu số",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": "dau"
+    },
+    {
+     "loai": "cau_hoi",
+     "s": "7/9 − 4/9 = ?",
+     "chu": null,
+     "o": "hoi",
+     "luc": "@đố con"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 2
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Bảy phần chín trừ bốn phần chín bằng bao nhiêu?",
+  "lang_s": 3,
+  "dap_an": "3/9",
+  "giai": "Ba phần chín. Trừ tử số: bảy trừ bốn bằng ba. Mẫu số chín giữ nguyên vì vẫn chia chín phần.",
+  "phuong_an": [
+   {
+    "text": "3/9",
+    "ma_loi": null
+   },
+   {
+    "text": "3/0",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Trừ tử số, giữ nguyên mẫu số"
+}

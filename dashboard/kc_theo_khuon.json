@@ -1,0 +1,38 @@
+{
+ "rows": [
+  {
+   "khuon": "Khái niệm số",
+   "so_kc": 63
+  },
+  {
+   "khuon": "Quy trình tính",
+   "so_kc": 59
+  },
+  {
+   "khuon": "Đo lường",
+   "so_kc": 57
+  },
+  {
+   "khuon": "Hình học",
+   "so_kc": 38
+  },
+  {
+   "khuon": "Giải toán",
+   "so_kc": 26
+  },
+  {
+   "khuon": "Thống kê",
+   "so_kc": 24
+  },
+  {
+   "khuon": "Ghi nhớ bảng",
+   "so_kc": 16
+  }
+ ],
+ "meta": [
+  {
+   "label": "Nguồn",
+   "value": "Phân loại 283 KC lá theo 7 khuôn video (Skill kịch bản), phân loại theo động từ của yêu cầu cần đạt"
+  }
+ ]
+}

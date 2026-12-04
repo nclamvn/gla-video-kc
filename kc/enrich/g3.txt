@@ -1,0 +1,71 @@
+3.S.TRONNGHIN | 3.S.DEMVIET_10K | Nhầm 7000 với 700 ; Đếm sai số chữ số 0
+3.S.CAUTAO_TP | 2.S.VIETSO_TONG, 3.S.DEMVIET_100K | Bỏ hàng có chữ số 0 khi viết thành tổng ; Viết 45 300 = 4 + 5 + 3
+3.S.SO_LAMA | 1.S.DEMVIET_20 | Viết 4 thành IIII ; Đọc IX thành 11
+3.S.SOSANH100K | 3.S.CAUTAO_TP, 2.S.SOSANH1000 | So sánh từ hàng đơn vị ; Không đếm số chữ số trước khi so sánh
+3.S.MIN_MAX_100K | 3.S.SOSANH100K | Bỏ sót một số trong nhóm ; Nhầm yêu cầu lớn nhất với bé nhất
+3.S.SAPXEP_100K | 3.S.SOSANH100K | Sắp ngược chiều yêu cầu ; Bỏ sót hoặc lặp số
+3.S.LAMTRON_L3 | 3.S.CAUTAO_TP | Làm tròn sai hàng ; Chữ số 5 thì làm tròn xuống
+3.S.DEMVIET_10K | 2.S.DEMVIET1000 | Viết "hai nghìn không trăm linh năm" thành 20005 ;Bỏ chữ số 0 ở giữa (3 050 viết 350)
+3.S.DEMVIET_100K | 3.S.DEMVIET_10K | Đọc sai lớp nghìn (45 000 đọc "bốn nghìn năm trăm") ; Bỏ chữ số 0 ở giữa
+3.S.TINHCHAT_CONGTRU | 2.S.CONGTRU_THANHPHAN | Áp tính chất giao hoán cho cả phép trừ ; Không dùng phép cộng để thử lại phép trừ
+3.S.NHAN1CS | 3.S.BANGNHAN_9, 2.S.CONG1000_CN | Quên cộng phần nhớ ; Nhân chữ số hàng chục mà bỏ qua hàng đơn vị
+3.S.CHIA1CS | 3.S.BANGCHIA_9, 3.S.NHAN1CS | Bỏ chữ số 0 trong thương (612 : 6 = 12) ; Chia từ hàng đơn vị
+3.S.CHIA_HETDU | 3.S.CHIA1CS | Số dư lớn hơn hoặc bằng số chia ; Bỏ qua số dư
+3.S.TINHCHAT_NHANCHIA | 2.S.NHANCHIA_THANHPHAN | Áp tính chất giao hoán cho cả phép chia ; Không dùng phép nhân để thử lại phép chia
+3.S.NHAM_DGIAN | 2.S.NHAMCONG_TRONCHUC_TRAM, 3.S.BANGNHAN_9 | Viết thiếu hoặc thừa chữ số 0 khi nhẩm số tròn ; Nhầm phép tính khi nhẩm nhanh
+3.S.BTSO_KHAINIEM | 2.S.CONGTRU_2DAU_1000 | Cho rằng biểu thức phải có dấu bằng ; Không phân biệt biểu thức với giá trị của nó
+3.S.BTSO_KOTH_NGOAC | 3.S.BTSO_KHAINIEM | Tính từ trái sang phải bất kể nhân chia (2 + 3 × 4 = 20)
+3.S.BTSO_NGOAC | 3.S.BTSO_KOTH_NGOAC | Bỏ qua dấu ngoặc, tính từ trái sang phải
+3.S.TIMX | 3.S.TINHCHAT_CONGTRU, 3.S.TINHCHAT_NHANCHIA | Tìm số bị trừ bằng phép trừ ; Tìm số bị chia bằng phép chia
+3.S.BAITOAN_2BUOC | 2.S.BAITOAN_1BUOC, 3.S.BTSO_KOTH_NGOAC | Dừng sau bước một, lấy kết quả trung gian làm đáp số ; Chọn phép tính theo từ khoá
+3.S.BANGNHAN_3 | 2.S.BANGNHAN_2 | Nhầm nhân với cộng ; Nhớ sai tích liền kề
+3.S.BANGNHAN_4 | 2.S.BANGNHAN_2 | Nhầm nhân với cộng ; Nhớ sai tích liền kề
+3.S.BANGNHAN_9 | 2.S.BANGNHAN_5 | Nhớ sai tích liền kề (9 × 7 = 64)
+3.S.BANGNHAN_6 | 2.S.BANGNHAN_5 | Nhầm 6 × 7 với 6 × 8
+3.S.BANGNHAN_7 | 2.S.BANGNHAN_5 | Nhầm 7 × 8 với 7 × 6
+3.S.BANGNHAN_8 | 3.S.BANGNHAN_4 | Nhầm 8 × 7 với 8 × 6
+3.S.BANGCHIA_3 | 3.S.BANGNHAN_3 | Không dùng bảng nhân để suy ra phép chia
+3.S.BANGCHIA_4 | 3.S.BANGNHAN_4 | Không dùng bảng nhân để suy ra phép chia
+3.S.BANGCHIA_9 | 3.S.BANGNHAN_9 | Không dùng bảng nhân để suy ra phép chia
+3.S.BANGCHIA_6 | 3.S.BANGNHAN_6 | Không dùng bảng nhân để suy ra phép chia
+3.S.BANGCHIA_7 | 3.S.BANGNHAN_7 | Không dùng bảng nhân để suy ra phép chia
+3.S.BANGCHIA_8 | 3.S.BANGNHAN_8 | Không dùng bảng nhân để suy ra phép chia
+3.S.CONG_5CS | 3.S.CAUTAO_TP, 2.S.CONG1000_CN | Đặt tính lệch hàng ; Quên nhớ khi có hai lượt nhớ
+3.S.TRU_5CS | 3.S.CAUTAO_TP, 2.S.TRU1000_CN | Đặt tính lệch hàng ; Mượn nhưng quên trừ 1 ở hàng trên
+3.S.PS_1_PHAN_N | 2.S.NHANCHIA_YNGHIA | Chia hình thành các phần không bằng nhau vẫn gọi là 1/n ; Cho 1/4 lớn hơn 1/3 vì 4 lớn hơn 3
+3.S.PS_LAYRA | 3.S.PS_1_PHAN_N, 2.S.BANGCHIA_2 | Lấy n đồ vật thay vì chia nhóm thành n phần đều ; Lấy số phần làm kết quả
+3.H.DL_DIEM_TRUNGDIEM | 2.H.DL_DIEM_DOANTHANG | Coi mọi điểm ở giữa là trung điểm ; Không đo để kiểm tra hai nửa bằng nhau
+3.H.DL_GOC_VUONG | 2.H.DL_DIEM_DOANTHANG | Cho góc to hơn khi hai cạnh dài hơn ; Không nhận góc vuông khi xoay nghiêng
+3.H.DL_TAMGIAC_TUGIAC | 2.H.DL_TUGIAC | Đếm sai số cạnh ; Không nhận hình khi xoay nghiêng
+3.H.DL_HCN_HV_TRON_YEUTO | 3.H.DL_GOC_VUONG, 3.H.DL_TAMGIAC_TUGIAC | Nhầm tâm với một điểm bất kỳ trong hình tròn ; Nhầm bán kính với đường kính
+3.H.DL_KHOI_YEUTO | 2.H.DL_KHOI_TRU_CAU | Đếm sót mặt khuất ; Nhầm cạnh với mặt
+3.H.DL_VE_GOCVUONG_TRON | 3.H.DL_EKE_COMPA | Đặt êke lệch đỉnh góc ; Mở compa sai bán kính
+3.H.DL_EKE_COMPA | 3.H.DL_GOC_VUONG | Đặt êke không trùng đỉnh và cạnh ; Xê dịch kim compa khi vẽ
+3.H.DL_VE_HV_HCN_LUOI | 3.H.DL_HCN_HV_TRON_YEUTO | Đếm điểm lưới thay vì đếm ô ; Vẽ hình vuông có cạnh không bằng nhau
+3.H.DL_BAITOAN_HH_L3 | 3.H.DL_VE_HV_HCN_LUOI | Ghép hình chồng mép hoặc để hở
+3.H.DL_DIENTICH_CM2 | 3.H.DL_HCN_HV_TRON_YEUTO | Nhầm diện tích với chu vi ; Cho hình dài hơn là có diện tích lớn hơn
+3.H.DL_DT_CM2_DONVI | 3.H.DL_DIENTICH_CM2 | Viết cm thay cho cm² ; Đếm cạnh ô thay vì đếm ô
+3.H.DL_DODAI_MM | 2.H.DL_DODAI_DM_M_KM | Đổi 1 cm = 100 mm ; Đọc thước bỏ sót vạch mm
+3.H.DL_KL_GAM | 2.H.DL_KHOILUONG_KG | Đổi 1 kg = 100 g
+3.H.DL_DT_ML | 2.H.DL_DUNGTICH_LIT | Đổi 1 l = 100 ml
+3.H.DL_NHIETDO |  | Đọc nhiệt kế sai vạch ; Cho rằng số độ lớn hơn là mát hơn
+3.H.DL_TIEN_100K | 2.H.DL_TIEN_VN, 3.S.DEMVIET_100K | Nhầm mệnh giá theo màu tờ tiền ; Cho nhiều tờ hơn là nhiều tiền hơn
+3.H.DL_THANG_NAM | 2.H.DL_NGAYTHANG | Cho rằng tháng nào cũng có 30 ngày ; Nhầm thứ tự các tháng
+3.H.DL_DUNGCU_L3 | 2.H.DL_DUNGCU_DODE, 3.H.DL_KL_GAM | Đọc sai vạch chia khi mỗi vạch không là 1 đơn vị
+3.H.DL_DOCGIO_PHUT | 2.H.DL_DOCGIO_KIM | Đọc kim phút theo số trên mặt đồng hồ (số 4 là 4 phút) ; Đọc sai giờ khi kim giờ chưa tới số
+3.H.DL_DOIDONVI_DODAI_L3 | 3.H.DL_DODAI_MM | Đổi sai chiều, nhân thay vì chia ; Tính với hai số đo khác đơn vị
+3.H.DL_DOIDONVI_DT_L3 | 3.H.DL_DT_CM2_DONVI | Quên đơn vị cm² trong kết quả
+3.H.DL_DOIDONVI_KL_L3 | 3.H.DL_KL_GAM | Cộng kg với g mà không đổi
+3.H.DL_DOIDONVI_DUNGTICH_L3 | 3.H.DL_DT_ML | Cộng l với ml mà không đổi
+3.H.DL_DOIDONVI_TG_L3 | 3.H.DL_DOCGIO_PHUT | Đổi 1 giờ = 100 phút ; Tính giờ phút như số thập phân
+3.H.DL_DOIDONVI_TIEN_L3 | 3.H.DL_TIEN_100K | Trả lại tiền thừa tính sai ; Quên đơn vị đồng
+3.H.DL_CHUVI_DAGIAC | 2.H.DL_DODAI_GAPKHUC, 3.H.DL_HCN_HV_TRON_YEUTO | Chỉ cộng hai cạnh của hình chữ nhật ; Nhầm chu vi với diện tích
+3.H.DL_DIENTICH_HCN_HV | 3.H.DL_DT_CM2_DONVI, 3.S.NHAN1CS | Cộng dài với rộng thay vì nhân ; Ghi đơn vị cm thay vì cm²
+3.H.DL_UOCLUONG_L3 | 3.H.DL_DOIDONVI_DODAI_L3 | Chọn sai đơn vị nên ước lượng xa thực tế
+3.H.DL_BAITOAN_DOLUONG_L3 | 3.H.DL_DOIDONVI_DODAI_L3, 3.H.DL_DOIDONVI_TG_L3 | Không đổi về cùng đơn vị trước khi tính ; Quên đơn vị trong đáp số
+3.T.XS_TKE_THUTHAP_L3 | 2.T.XS_THUTHAP_KIEMDEM | Ghi trùng hoặc bỏ sót khi kiểm đếm
+3.T.XS_BANGSL_DOC | 3.T.XS_TKE_THUTHAP_L3 | Đọc nhầm hàng với cột
+3.T.XS_BANGSL_NHANXET | 3.T.XS_BANGSL_DOC | Nhận xét không dựa vào số liệu
+3.T.XS_XS_TUNGTHINGHIEM | 2.T.XS_XS_THUATNGU | Cho rằng kết quả vừa ra sẽ không ra lần sau ; Bỏ sót khả năng có thể xảy ra
+3.S.GAPMOTSOLENMOTSOLAN | 2.S.BANGNHAN_5 | Nhầm "gấp lên" với "thêm" (gấp 3 lần là cộng 3)
+3.S.GIAMMOTSODIMOTSOLAN | 2.S.BANGCHIA_5 | Nhầm "giảm đi" với "bớt" (giảm 2 lần là trừ 2)

@@ -1,0 +1,74 @@
+{
+ "video_id": "TH_04_SO_PS_SOSANH_CUNGMAU__L1",
+ "kc": "TH_04_SO_PS_SOSANH_CUNGMAU",
+ "lop": 4,
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Nhìn mẫu số thay vì tử số",
+ "khuon": "video_loi",
+ "tieu_de": "Lỗi hay gặp: Nhìn mẫu số thay vì tử số",
+ "yccd": "So sánh và sắp xếp được thứ tự các phân số có cùng mẫu số.",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Nhìn mẫu số thay vì tử số\".",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "thay_loi",
+   "loi_doc": "So sánh hai phần bảy và năm phần bảy, Tũn nhìn mẫu số: bảy và bảy. Tũn kết luận hai phân số bằng nhau.",
+   "hinh": "Tũn khoanh hai số 7 ở mẫu, viết dấu \"=\" giữa 2/7 và 5/7.",
+   "chu": "2/7 = 5/7 ?",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 2,
+   "nhip": "kiem_hinh",
+   "loi_doc": "Lấy hai thanh kẹo cùng chia bảy phần: một thanh tô hai phần, một thanh tô năm phần. Rõ ràng không bằng nhau.",
+   "hinh": "Hai thanh kẹo 7 phần trên dưới, thanh trên sáng 2, thanh dưới sáng 5. Đường dóng lệch xa.",
+   "chu": "Tô 2 phần và tô 5 phần",
+   "vat": {
+    "phan": 7
+   },
+   "lang_s": 0
+  },
+  {
+   "id": 3,
+   "nhip": "cach_dung",
+   "loi_doc": "Cùng mẫu số thì các phần to bằng nhau, phải so tử số. Năm lớn hơn hai, nên năm phần bảy lớn hơn hai phần bảy.",
+   "hinh": "Mẫu số mờ đi, tử số 5 và 2 phóng to. Dấu \">\" thay chỗ dấu \"=\".",
+   "chu": "Cùng mẫu: so tử · 5/7 > 2/7",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 4,
+   "nhip": "cau_hoi",
+   "loi_doc": "Nhớ nhé: cùng mẫu, so tử. Đố con: bốn phần chín và sáu phần chín, phân số nào bé hơn?",
+   "hinh": "Hai thẻ 4/9 và 6/9. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Cùng mẫu, so tử",
+   "vat": {},
+   "lang_s": 3
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Bốn phần chín và sáu phần chín, phân số nào bé hơn?",
+  "lang_s": 3,
+  "dap_an": "4/9",
+  "giai": "Bốn phần chín. Hai phân số cùng mẫu số chín nên ta so tử số: bốn bé hơn sáu, vậy bốn phần chín bé hơn.",
+  "phuong_an": [
+   {
+    "text": "4/9",
+    "ma_loi": null
+   },
+   {
+    "text": "Bằng nhau",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Cùng mẫu, so tử"
+}

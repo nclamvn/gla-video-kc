@@ -1,0 +1,315 @@
+{
+ "video_id": "TH_04_SO_PS_KHAINIEM__KN",
+ "kc": "TH_04_SO_PS_KHAINIEM",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "khai_niem_so",
+ "tieu_de": "Phân số là gì?",
+ "yccd": "Nhận biết được khái niệm ban đầu về phân số, tử số, mẫu số.",
+ "muc_tieu": "Học sinh viết được phân số chỉ số phần đã lấy của một vật chia thành các phần bằng nhau, chỉ đúng tử số và mẫu số.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Bà nội cắt chiếc bánh chưng thành bốn phần bằng nhau. Mai lấy một phần, Tũn lấy hai phần.",
+   "hinh": "Bàn bếp. Bà nội dùng lạt cắt bánh chưng vuông thành 4 phần đều. Mai cầm 1 phần, Tũn cầm 2 phần, cười.",
+   "chu": "Bánh chia 4 phần bằng nhau",
+   "vat": {
+    "phan": 4,
+    "mai": 1,
+    "tun": 2
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "vuong",
+     "n": 4,
+     "to": 1,
+     "o": "giua_t",
+     "luc": 0.2,
+     "mau": "vang",
+     "luc_to": "@mai lấy",
+     "to2": 2,
+     "mau2": "cam",
+     "luc_to2": "@tũn lấy"
+    },
+    {
+     "loai": "chu",
+     "s": "Bánh chia 4 phần bằng nhau",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@bốn phần bằng nhau"
+    },
+    {
+     "loai": "nv",
+     "ai": "ba",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv_trai",
+     "co": 1.1,
+     "luc": 0,
+     "quay": false,
+     "seed": 1
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "dung",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 1,
+     "doi": [
+      [
+       "@tũn lấy",
+       "like",
+       "cuoi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "vat_that",
+   "loi_doc": "Tũn lấy bao nhiêu bánh? Ta đếm: cả chiếc bánh có bốn phần bằng nhau. Tũn lấy hai phần trong bốn phần đó.",
+   "hinh": "Bánh nhìn từ trên, 4 phần đánh số 1–4 lần lượt. Hai phần của Tũn sáng màu.",
+   "chu": "4 phần bằng nhau, Tũn lấy 2",
+   "vat": {
+    "phan": 4,
+    "to_mau": 2
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "vuong",
+     "n": 4,
+     "to": 2,
+     "o": "giua_t",
+     "luc": 0.1,
+     "luc_to": "@tũn lấy hai phần",
+     "dem": 4,
+     "luc_dem": "@ta đếm",
+     "nhip_dem": 0.45
+    },
+    {
+     "loai": "chu",
+     "s": "4 phần bằng nhau, Tũn lấy 2",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@tũn lấy hai phần"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1,
+     "doi": [
+      [
+       "@tũn lấy hai phần",
+       "like",
+       "cuoi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "ten_ki_hieu",
+   "loi_doc": "Ta viết: hai phần tư. Số bốn ở dưới gạch ngang là mẫu số, cho biết chia thành mấy phần bằng nhau. Số hai ở trên là tử số, cho biết lấy mấy phần.",
+   "hinh": "Phân số 2/4 hiện cạnh bánh. Mũi tên từ 4 phần nối tới số 4 (nhãn \"mẫu số\"), từ 2 phần sáng nối tới số 2 (nhãn \"tử số\").",
+   "chu": "2/4 · tử số 2 · mẫu số 4",
+   "vat": {
+    "phan": 4,
+    "to_mau": 2
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "vuong",
+     "n": 4,
+     "to": 2,
+     "o": "trai_t",
+     "luc": 0.1
+    },
+    {
+     "loai": "ps",
+     "n": 2,
+     "d": 4,
+     "o": "phai_t",
+     "luc": "@ta viết",
+     "co": 230,
+     "nhan_mau": "mẫu số",
+     "luc_nhan_mau": "@là mẫu số",
+     "nhan_tu": "tử số",
+     "luc_nhan_tu": "@là tử số"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "doi_bieu_dien",
+   "loi_doc": "Phần của Mai là một phần tư. Nhưng nhớ nhé: các phần phải bằng nhau. Bánh cắt to nhỏ lệch nhau thì chưa viết được phân số.",
+   "hinh": "Phần của Mai sáng, hiện 1/4. Rồi một bánh cắt lệch 4 miếng to nhỏ khác nhau, có dấu hỏi lớn; trở lại bánh cắt đều.",
+   "chu": "1/4 · Các phần phải bằng nhau",
+   "vat": {
+    "phan": 4,
+    "to_mau": 1
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "vuong",
+     "n": 4,
+     "to": 1,
+     "o": "trai_t",
+     "luc": 0.1,
+     "mau": "vang",
+     "nhan": "1/4"
+    },
+    {
+     "loai": "banh",
+     "n": 4,
+     "to": 0,
+     "o": "phai_t",
+     "luc": "@bánh cắt to nhỏ",
+     "lech": true
+    },
+    {
+     "loai": "hoi",
+     "o": [
+      1120,
+      300,
+      200,
+      200
+     ],
+     "luc": "@chưa viết được",
+     "co": 0.7
+    },
+    {
+     "loai": "chu",
+     "s": "Các phần phải bằng nhau",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@các phần phải bằng nhau"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Mẫu số ở dưới: chia mấy phần bằng nhau. Tử số ở trên: lấy mấy phần.",
+   "hinh": "Phân số lớn ở giữa, hai nhãn \"chia mấy phần\" (dưới) và \"lấy mấy phần\" (trên). Mai và Tũn gật đầu.",
+   "chu": "Dưới: chia mấy phần · Trên: lấy mấy phần",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "ps",
+     "n": 2,
+     "d": 4,
+     "o": "giua_t",
+     "luc": 0.1,
+     "co": 250,
+     "nhan_mau": "chia mấy phần",
+     "luc_nhan_mau": "@chia mấy phần",
+     "nhan_tu": "lấy mấy phần",
+     "luc_nhan_tu": "@lấy mấy phần"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "like",
+     "bieu_cam": "cuoi",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: thanh kẹo lạc chia thành năm phần bằng nhau, Mai ăn ba phần. Mai ăn mấy phần mấy thanh kẹo?",
+   "hinh": "Thanh kẹo lạc chia 5 phần đều, 3 phần bị cắn. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "? phần ? thanh kẹo",
+   "vat": {
+    "phan": 5,
+    "to_mau": 3
+   },
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "cau_hoi",
+     "s": null,
+     "chu": "? phần ? thanh kẹo",
+     "o": "hoi",
+     "luc": "@đố con"
+    },
+    {
+     "loai": "thanh",
+     "n": 5,
+     "to": 3,
+     "o": [
+      470,
+      400,
+      780,
+      200
+     ],
+     "luc": "@thanh kẹo lạc",
+     "luc_to": "@mai ăn ba phần"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 2
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Thanh kẹo chia năm phần bằng nhau, Mai ăn ba phần. Viết phân số chỉ phần Mai ăn.",
+  "lang_s": 3,
+  "dap_an": "3/5",
+  "giai": "Ba phần năm. Thanh kẹo chia năm phần, viết năm ở dưới; Mai ăn ba phần, viết ba ở trên.",
+  "phuong_an": [
+   {
+    "text": "3/5",
+    "ma_loi": null
+   },
+   {
+    "text": "5/3",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Dưới: chia mấy phần · Trên: lấy mấy phần"
+}

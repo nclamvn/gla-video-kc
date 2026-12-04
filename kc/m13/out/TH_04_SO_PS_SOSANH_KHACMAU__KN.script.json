@@ -1,0 +1,90 @@
+{
+ "video_id": "TH_04_SO_PS_SOSANH_KHACMAU__KN",
+ "kc": "TH_04_SO_PS_SOSANH_KHACMAU",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "khai_niem_so",
+ "tieu_de": "So sánh phân số khác mẫu số",
+ "yccd": "So sánh và sắp xếp được thứ tự các phân số trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại.",
+ "muc_tieu": "Học sinh so sánh được hai phân số khác mẫu số (một mẫu chia hết cho mẫu kia) bằng cách quy đồng rồi so tử số.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Hai chai nước như nhau. Mai uống hai phần ba chai, Tũn uống năm phần sáu chai. Ai uống nhiều hơn?",
+   "hinh": "Hai chai trong suốt cạnh nhau, chai của Mai có 3 vạch chia, chai của Tũn có 6 vạch chia. Hai bạn cầm cốc.",
+   "chu": "Mai: 2/3 · Tũn: 5/6",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 2,
+   "nhip": "vat_that",
+   "loi_doc": "Mẫu số khác nhau thì các phần to nhỏ khác nhau: phần ba to, phần sáu nhỏ. Chưa so tử số ngay được.",
+   "hinh": "Phóng to vạch chia: một khoảng \"phần ba\" cao gấp đôi một khoảng \"phần sáu\".",
+   "chu": "Khác mẫu: các phần không to bằng nhau",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 3,
+   "nhip": "ten_ki_hieu",
+   "loi_doc": "Sáu chia hết cho ba, được hai. Quy đồng: nhân cả tử và mẫu của hai phần ba với hai, được bốn phần sáu.",
+   "hinh": "Chai của Mai thêm vạch giữa mỗi khoảng, thành 6 vạch; thẻ 2/3 = 4/6 với \"×2\" trên và dưới.",
+   "chu": "2/3 = 4/6",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 4,
+   "nhip": "doi_bieu_dien",
+   "loi_doc": "Giờ cùng mẫu số sáu: so tử số, năm lớn hơn bốn. Vậy năm phần sáu lớn hơn hai phần ba. Tũn uống nhiều hơn.",
+   "hinh": "Hai chai cùng 6 vạch, chai của Tũn mực nước thấp hơn (đã uống nhiều hơn). Thẻ 5/6 > 4/6.",
+   "chu": "5/6 > 4/6, nên 5/6 > 2/3",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Hai phân số khác mẫu số: quy đồng trước, rồi mới so tử số.",
+   "hinh": "Thẻ tóm tắt hai bước: \"quy đồng\" → \"so tử\".",
+   "chu": "Quy đồng trước, so tử sau",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: một phần hai và ba phần tám, phân số nào lớn hơn?",
+   "hinh": "Hai thẻ 1/2 và 3/8 trên cái cân. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "1/2 hay 3/8 lớn hơn?",
+   "vat": {},
+   "lang_s": 3
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Một phần hai và ba phần tám, phân số nào lớn hơn?",
+  "lang_s": 3,
+  "dap_an": "1/2",
+  "giai": "Một phần hai. Quy đồng: một phần hai bằng bốn phần tám, mà bốn phần tám lớn hơn ba phần tám.",
+  "phuong_an": [
+   {
+    "text": "1/2",
+    "ma_loi": null
+   },
+   {
+    "text": "3/8",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Quy đồng trước, so tử sau"
+}

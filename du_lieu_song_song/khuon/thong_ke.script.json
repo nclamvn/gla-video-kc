@@ -1,0 +1,301 @@
+{
+ "video_id": "TH_04_TK_XS_BDCOT_DOC__KN",
+ "kc": "TH_04_TK_XS_BDCOT_DOC",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "thong_ke",
+ "tieu_de": "Đọc biểu đồ cột",
+ "chip": "Biểu đồ cột",
+ "ten_tep": "thong_ke",
+ "yccd": "Đọc và mô tả được các số liệu ở dạng biểu đồ cột.",
+ "muc_tieu": "Sau video, học sinh đọc đúng số liệu của một cột trên biểu đồ cột khi mỗi vạch chia không là một đơn vị.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "cau_hoi_that",
+   "loi_doc": "Lớp bốn A muốn biết mỗi ngày trong tuần có bao nhiêu bạn đi xe đạp đến trường.",
+   "hinh": "Mai cầm sổ; thẻ câu hỏi của lớp.",
+   "chu": "Mỗi ngày bao nhiêu bạn đi xe đạp?",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Mỗi ngày bao nhiêu bạn đi xe đạp?",
+     "kieu": "bang",
+     "o": [
+      110,
+      380,
+      1340,
+      200
+     ],
+     "luc": 0,
+     "co": 60
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "thu_thap",
+   "loi_doc": "Lớp trưởng kiểm đếm mỗi sáng: mỗi bạn một vạch, đủ năm vạch thì gạch chéo một nhóm.",
+   "hinh": "Bảng kiểm đếm bốn ngày gạch dần từng vạch.",
+   "chu": "Kiểm đếm",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thong_ke",
+     "kieu": "kiem_dem",
+     "step_s": 0.12,
+     "o": [
+      200,
+      200,
+      1150,
+      700
+     ],
+     "rows": [
+      {
+       "ten": "Thứ Hai",
+       "so": 8
+      },
+      {
+       "ten": "Thứ Ba",
+       "so": 12
+      },
+      {
+       "ten": "Thứ Tư",
+       "so": 6
+      },
+      {
+       "ten": "Thứ Năm",
+       "so": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "bieu_dien",
+   "loi_doc": "Từ bảng kiểm đếm, ta vẽ biểu đồ cột. Mỗi ngày một cột, cột càng cao thì càng nhiều bạn.",
+   "hinh": "Bốn cột mọc lên lần lượt.",
+   "chu": "Cột càng cao, càng nhiều bạn",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thong_ke",
+     "kieu": "cot",
+     "cats": [
+      "Thứ Hai",
+      "Thứ Ba",
+      "Thứ Tư",
+      "Thứ Năm"
+     ],
+     "vals": [
+      8,
+      12,
+      6,
+      10
+     ],
+     "buoc": 2,
+     "don_vi": "bạn",
+     "ten_truc_y": "Số bạn",
+     "o": [
+      150,
+      170,
+      1250,
+      760
+     ],
+     "luc_ve": "@mỗi ngày một cột"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "doc_so_lieu",
+   "loi_doc": "Nhìn trục bên trái: mỗi vạch là hai bạn, không phải một bạn. Cột thứ Ba lên tới vạch mười hai, vậy thứ Ba có mười hai bạn.",
+   "hinh": "Trục số sáng; vạch đứt từ đỉnh cột thứ Ba sang trục, nhãn 12 bạn.",
+   "chu": "Mỗi vạch là 2 bạn",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thong_ke",
+     "kieu": "cot",
+     "cats": [
+      "Thứ Hai",
+      "Thứ Ba",
+      "Thứ Tư",
+      "Thứ Năm"
+     ],
+     "vals": [
+      8,
+      12,
+      6,
+      10
+     ],
+     "buoc": 2,
+     "don_vi": "bạn",
+     "ten_truc_y": "Số bạn",
+     "hl": 1,
+     "luc_ve": -5,
+     "luc_doc": "@cột thứ ba",
+     "doc": {
+      "i": 1
+     },
+     "o": [
+      150,
+      170,
+      1250,
+      760
+     ]
+    },
+    {
+     "loai": "chu",
+     "s": "Mỗi vạch là 2 bạn",
+     "kieu": "dung",
+     "o": [
+      900,
+      130,
+      560,
+      120
+     ],
+     "luc": "@mỗi vạch",
+     "co": 40
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Nhớ nhé: dóng đỉnh cột sang trục, đọc số trên trục, và xem mỗi vạch là bao nhiêu.",
+   "hinh": "Thẻ chốt trên biểu đồ.",
+   "chu": "Dóng đỉnh cột sang trục, xem mỗi vạch bao nhiêu",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thong_ke",
+     "kieu": "cot",
+     "cats": [
+      "Thứ Hai",
+      "Thứ Ba",
+      "Thứ Tư",
+      "Thứ Năm"
+     ],
+     "vals": [
+      8,
+      12,
+      6,
+      10
+     ],
+     "buoc": 2,
+     "don_vi": "bạn",
+     "ten_truc_y": "Số bạn",
+     "luc_ve": -5,
+     "o": [
+      150,
+      300,
+      1250,
+      640
+     ]
+    },
+    {
+     "loai": "chu",
+     "s": "Dóng đỉnh cột sang trục, xem mỗi vạch bao nhiêu",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": 0,
+     "co": 46
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: thứ Năm có bao nhiêu bạn đi xe đạp đến trường?",
+   "hinh": "Biểu đồ, cột thứ Năm tô cam; đồng hồ cát, đếm 3-2-1.",
+   "chu": "Thứ Năm có bao nhiêu bạn?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "thong_ke",
+     "kieu": "cot",
+     "cats": [
+      "Thứ Hai",
+      "Thứ Ba",
+      "Thứ Tư",
+      "Thứ Năm"
+     ],
+     "vals": [
+      8,
+      12,
+      6,
+      10
+     ],
+     "buoc": 2,
+     "don_vi": "bạn",
+     "ten_truc_y": "Số bạn",
+     "hl": 3,
+     "luc_ve": -5,
+     "o": [
+      110,
+      220,
+      1180,
+      700
+     ]
+    },
+    {
+     "loai": "chu",
+     "s": "Thứ Năm: ? bạn",
+     "kieu": "bang",
+     "o": [
+      110,
+      100,
+      1180,
+      130
+     ],
+     "luc": 0,
+     "co": 46
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Thứ Năm có bao nhiêu bạn đi xe đạp đến trường?",
+  "lang_s": 3,
+  "dap_an": "10 bạn",
+  "giai": "Mười bạn. Đỉnh cột thứ Năm dóng sang trục là vạch mười; mỗi vạch là hai bạn nên không đọc là năm.",
+  "phuong_an": [
+   {
+    "text": "10 bạn",
+    "ma_loi": null
+   },
+   {
+    "text": "5 bạn",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Dóng đỉnh cột sang trục, xem mỗi vạch bao nhiêu",
+ "ghi_chu": "Kịch bản mẫu nhánh C2 để thử bộ hình vẽ của khuôn; chưa qua duyệt."
+}

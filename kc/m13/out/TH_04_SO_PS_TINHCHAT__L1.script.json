@@ -1,0 +1,76 @@
+{
+ "video_id": "TH_04_SO_PS_TINHCHAT__L1",
+ "kc": "TH_04_SO_PS_TINHCHAT",
+ "lop": 4,
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Nhân tử mà không nhân mẫu",
+ "khuon": "video_loi",
+ "tieu_de": "Lỗi hay gặp: Nhân tử mà không nhân mẫu",
+ "yccd": "Nhận biết được tính chất cơ bản của phân số.",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Nhân tử mà không nhân mẫu\".",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "thay_loi",
+   "loi_doc": "Tũn muốn viết một phân số bằng một phần ba. Tũn nhân tử số với hai, được hai phần ba.",
+   "hinh": "Tũn viết 1/3 rồi \"×2\" chỉ ở tử, ra 2/3, giơ bảng con khoe.",
+   "chu": "1/3 thành 2/3 ?",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 2,
+   "nhip": "kiem_hinh",
+   "loi_doc": "Đặt lên thanh kẹo: một phần ba là một khúc, hai phần ba là hai khúc. Dài gấp đôi, đâu có bằng nhau.",
+   "hinh": "Hai thanh kẹo chia 3, một thanh sáng 1 khúc, một thanh sáng 2 khúc; đường dóng lệch nhau.",
+   "chu": "1/3 và 2/3 khác nhau",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 3,
+   "nhip": "cach_dung",
+   "loi_doc": "Muốn bằng nhau, nhân cả tử số và mẫu số với hai. Mỗi khúc cắt đôi: một phần ba bằng hai phần sáu, phần kẹo vẫn như cũ.",
+   "hinh": "Thanh 1/3 có nét cắt đôi từng khúc thành 6 khúc, 2 khúc sáng; đường dóng trùng khít với 1/3.",
+   "chu": "1/3 = 2/6",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 4,
+   "nhip": "cau_hoi",
+   "loi_doc": "Nhớ nhé: tử nhân mấy, mẫu nhân bấy nhiêu. Đố con: phân số nào bằng ba phần năm?",
+   "hinh": "Ba thẻ 6/10, 6/5, 5/7 xếp hàng. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Phân số nào bằng 3/5?",
+   "vat": {},
+   "lang_s": 3
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Phân số nào bằng ba phần năm?",
+  "lang_s": 3,
+  "dap_an": "6/10",
+  "giai": "Sáu phần mười. Nhân cả tử và mẫu của ba phần năm với hai: ba nhân hai bằng sáu, năm nhân hai bằng mười.",
+  "phuong_an": [
+   {
+    "text": "6/10",
+    "ma_loi": null
+   },
+   {
+    "text": "6/5",
+    "ma_loi": "L1"
+   },
+   {
+    "text": "5/7",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Phân số nào bằng 3/5?"
+}

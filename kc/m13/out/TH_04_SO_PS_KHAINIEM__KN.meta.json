@@ -1,0 +1,52 @@
+{
+ "video_id": "TH_04_SO_PS_KHAINIEM__KN",
+ "kc": "TH_04_SO_PS_KHAINIEM",
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "muc_tieu": "Học sinh viết được phân số chỉ số phần đã lấy của một vật chia thành các phần bằng nhau, chỉ đúng tử số và mẫu số.",
+ "thoi_luong_s": 0,
+ "mo_khi": "học sinh chưa nắm khái niệm (trả lời sai câu hỏi mở đầu hoặc tự yêu cầu xem lại)",
+ "cau_kiem_tra_lai": [
+  {
+   "hoi": "Chiếc bánh chia sáu phần bằng nhau, Mai lấy một phần. Viết phân số chỉ phần Mai lấy.",
+   "dap_an": "1/6",
+   "phuong_an": [
+    {
+     "text": "1/6",
+     "ma_loi": null
+    },
+    {
+     "text": "6/1",
+     "ma_loi": "L1"
+    }
+   ]
+  },
+  {
+   "hoi": "Mảnh vườn chia bảy luống bằng nhau, bà trồng hoa ở hai luống. Phần trồng hoa là phân số nào?",
+   "dap_an": "2/7",
+   "phuong_an": [
+    {
+     "text": "2/7",
+     "ma_loi": null
+    },
+    {
+     "text": "7/2",
+     "ma_loi": "L1"
+    }
+   ]
+  }
+ ],
+ "neu_van_sai": {
+  "mo_video": "TH_03_SO_PS_1_PHAN_N__KN",
+  "sau_2_video": "báo giáo viên/phụ huynh"
+ },
+ "kc_tien_quyet": [
+  "TH_03_SO_PS_1_PHAN_N"
+ ],
+ "moc": [],
+ "duyet": {
+  "tu_uyen": null,
+  "giao_vien": null
+ }
+}

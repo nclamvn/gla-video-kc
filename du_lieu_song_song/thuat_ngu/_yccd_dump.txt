@@ -1,0 +1,305 @@
+304
+1 TH_01_SO_DEMVIET | Đếm, đọc, viết được các số trong phạm vi 10; trong phạm vi 20; trong phạm vi 100. | viết số, đếm, đọc số
+1 TH_01_SO_CHUC_DONVI | Nhận biết được chục và đơn vị, số tròn chục. | chục, số tròn chục, đơn vị
+1 TH_01_SO_SOSANH100 | Nhận biết được cách so sánh, xếp thứ tự các số trong phạm vi 100 (ở các nhóm có không quá 4 số). | bé hơn, lớn hơn, so sánh, xếp thứ tự
+1 TH_01_SO_DEMVIET_10 | Đếm, đọc, viết được các số trong phạm vi 10. | viết số, đếm, đọc số
+1 TH_01_SO_DEMVIET_20 | Đếm, đọc, viết được các số trong phạm vi 20. | viết số, đếm, đọc số
+1 TH_01_SO_DEMVIET_100 | Đếm, đọc, viết được các số trong phạm vi 100. | viết số, đếm, đọc số
+1 TH_01_SO_SOSANH_10 | Nhận biết được cách so sánh, xếp thứ tự các số trong phạm vi 10 (ở các nhóm có không quá 4 số). | bé hơn, lớn hơn, so sánh, xếp thứ tự
+1 TH_01_SO_SOSANH_100 | Nhận biết được cách so sánh, xếp thứ tự các số trong phạm vi 100 (ở các nhóm có không quá 4 số). | bé hơn, lớn hơn, so sánh, xếp thứ tự
+1 TH_01_SO_CONGTRU_YNGHIA | Nhận biết được ý nghĩa của phép cộng, phép trừ. | cộng, phép cộng, phép trừ, trừ
+1 TH_01_SO_CONGTRU100_KOMUO | Thực hiện được phép cộng, phép trừ (không nhớ) các số trong phạm vi 100. | cộng, phép cộng, phép trừ, trừ
+1 TH_01_SO_CONGTRU_2DAU | Làm quen với việc thực hiện tính toán trong trường hợp có hai dấu phép tính cộng, trừ (theo thứ tự từ trái sang phải). | cộng, phép cộng, phép trừ, trừ
+1 TH_01_SO_NHAMCT10 | Thực hiện được việc cộng, trừ nhẩm trong phạm vi 10. | nhẩm, tính nhẩm
+1 TH_01_SO_NHAMCT_TRONCHUC | Thực hiện được việc cộng, trừ nhẩm các số tròn chục. | bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn
+1 TH_01_SO_BAITOAN_YN | Nhận biết được ý nghĩa thực tiễn của phép tính (cộng, trừ) thông qua tranh ảnh, hình vẽ hoặc tình huống thực tiễn. | bài toán, bài toán có lời văn, giải bài toán
+1 TH_01_SO_BAITOANLOIVAN | Nhận biết và viết được phép tính (cộng, trừ) phù hợp với câu trả lời của bài toán có lời văn và tính được kết quả đúng. | bài toán, bài toán có lời văn, giải bài toán
+1 TH_01_SO_CONG100_KN | Thực hiện được phép cộng (không nhớ) các số trong phạm vi 100. | cộng, phép cộng, phép trừ, trừ
+1 TH_01_SO_TRU100_KN | Thực hiện được phép trừ (không nhớ) các số trong phạm vi 100. | cộng, phép cộng, phép trừ, trừ
+1 TH_01_SO_NHAMCONG10 | Thực hiện được việc cộng nhẩm trong phạm vi 10. | nhẩm, tính nhẩm
+1 TH_01_SO_NHAMTRU10 | Thực hiện được việc trừ nhẩm trong phạm vi 10. | nhẩm, tính nhẩm
+1 TH_01_SO_NHAMCONG_TRONCHUC | Thực hiện được việc cộng nhẩm các số tròn chục. | bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn
+1 TH_01_SO_NHAMTRU_TRONCHUC | Thực hiện được việc trừ nhẩm các số tròn chục. | bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn
+1 TH_01_HH_DL_VITRI_KHONGGIAN | Nhận biết được vị trí, định hướng trong không gian: trên - dưới, phải - trái, trước - sau, ở giữa. | trên dưới phải trái, vị trí
+1 TH_01_HH_DL_HINHPHANG_COBAN | Nhận dạng được hình vuông, hình tròn, hình tam giác, hình chữ nhật thông qua việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật. | None
+1 TH_01_HH_DL_HINHKHOI_COBAN | Nhận dạng được khối lập phương, khối hộp chữ nhật thông qua việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật. | hình hộp chữ nhật, hình khối, khối cầu, khối lập phương, khối trụ
+1 TH_01_HH_DL_LAPGHEP | Nhận biết và thực hiện được việc lắp ghép, xếp hình gắn với sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật. | None
+1 TH_01_HH_DL_DAINGAN | Nhận biết được về 'dài hơn', 'ngắn hơn'. | None
+1 TH_01_HH_DL_DODAI_CM | Nhận biết được đơn vị đo độ dài: cm (xăng-ti-mét); đọc và viết được số đo độ dài trong phạm vi 100cm. | đo độ dài, độ dài
+1 TH_01_HH_DL_TUANLE | Nhận biết được mỗi tuần lễ có 7 ngày và tên gọi, thứ tự các ngày trong tuần lễ. | None
+1 TH_01_HH_DL_GIODUNG | Nhận biết được giờ đúng trên đồng hồ. | giờ, phút, thời gian, đồng hồ
+1 TH_01_HH_DL_DODAI_TUQUOC | Thực hiện được việc đo và ước lượng độ dài theo đơn vị đo tự quy ước (gang tay, bước chân,...). | đo độ dài, độ dài
+1 TH_01_HH_DL_DODAI_THUOC_CM | Thực hiện được việc đo độ dài bằng thước thẳng với đơn vị đo là cm. | đo độ dài, độ dài
+1 TH_01_HH_DL_DOC_GIODUNG | Thực hiện được việc đọc giờ đúng trên đồng hồ. | giờ, phút, thời gian, đồng hồ
+1 TH_01_HH_DL_XEMLICH_NGAY | Xác định được thứ, ngày trong tuần khi xem lịch (loại lịch tờ hàng ngày). | lịch, ngày, tháng, tuần
+1 TH_01_HH_DL_BAITOAN_DOLUONG | Giải quyết được một số vấn đề thực tiễn đơn giản liên quan đến đo độ dài, đọc giờ đúng và xem lịch (loại lịch tờ hằng ngày). | bài toán, bài toán có lời văn, giải bài toán
+2 TH_02_SO_DEMVIET1000 | Đếm, đọc, viết được các số trong phạm vi 1000. | viết số, đếm, đọc số
+2 TH_02_SO_TRONTRAM | Nhận biết được số tròn trăm. | bán kính, chu vi, diện tích, hình tròn, tâm, đường kính, đường tròn
+2 TH_02_SO_LIENTRUOC_SAU | Nhận biết được số liền trước, số liền sau của một số. | None
+2 TH_02_SO_VIETSO_TONG | Thực hiện được việc viết số thành tổng của trăm, chục, đơn vị. | phần trăm, tỉ lệ, tỉ số
+2 TH_02_SO_TIASO | Nhận biết được tia số và viết được số thích hợp trên tia số. | tia số
+2 TH_02_SO_SOSANH1000 | Nhận biết được cách so sánh hai số trong phạm vi 1000. | bé hơn, lớn hơn, so sánh, xếp thứ tự
+2 TH_02_SO_LONHON_BENHAT | Xác định được số lớn nhất hoặc số bé nhất trong một nhóm có không quá 4 số (trong phạm vi 1000). | None
+2 TH_02_SO_SAPXEP1000 | Thực hiện được việc sắp xếp các số theo thứ tự (từ bé đến lớn hoặc ngược lại) trong một nhóm có không quá 4 số (trong phạm vi 1000). | None
+2 TH_02_SO_UOCLUONG_DOVAT | Làm quen với việc ước lượng số đồ vật theo các nhóm 1 chục. | ước lượng
+2 TH_02_SO_CONGTRU_THANHPHAN | Nhận biết được các thành phần của phép cộng, phép trừ. | cộng, phép cộng, phép trừ, trừ
+2 TH_02_SO_CONGTRU1000 | Thực hiện được phép cộng, phép trừ (không nhớ, có nhớ không quá một lượt) các số trong phạm vi 1000. | cộng, phép cộng, phép trừ, trừ
+2 TH_02_SO_CONGTRU_2DAU_1000 | Thực hiện được việc tính toán trong trường hợp có hai dấu phép tính cộng, trừ (theo thứ tự từ trái sang phải). | cộng, phép cộng, phép trừ, trừ
+2 TH_02_SO_NHANCHIA_YNGHIA | Nhận biết được ý nghĩa của phép nhân, phép chia. | chia, nhân, phép chia, phép nhân
+2 TH_02_SO_NHANCHIA_THANHPHAN | Nhận biết được các thành phần của phép nhân, phép chia. | chia, nhân, phép chia, phép nhân
+2 TH_02_SO_NHAMCT20 | Thực hiện được việc cộng, trừ nhẩm trong phạm vi 20. | nhẩm, tính nhẩm
+2 TH_02_SO_NHAMCT_TRONCHUC_TRAM | Thực hiện được việc cộng, trừ nhẩm các số tròn chục, tròn trăm trong phạm vi 1000. | bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn
+2 TH_02_SO_YNTHUC_PT | Nhận biết ý nghĩa thực tiễn của phép tính (cộng, trừ, nhân, chia) thông qua tranh ảnh, hình vẽ hoặc tình huống thực tiễn. | None
+2 TH_02_SO_BAITOAN_1BUOC | Giải quyết được một số vấn đề gắn với việc giải các bài toán có một bước tính (trong phạm vi các số và phép tính đã học) liên quan đến ý nghĩa thực tế | bài toán, bài toán có lời văn, giải bài toán
+2 TH_02_SO_BANGNHAN_2 | Vận dụng được bảng nhân 2 trong thực hành tính. | nhân, phép nhân
+2 TH_02_SO_BANGNHAN_5 | Vận dụng được bảng nhân 5 trong thực hành tính. | nhân, phép nhân
+2 TH_02_SO_BANGCHIA_2 | Vận dụng được bảng chia 2 trong thực hành tính. | chia, phép chia
+2 TH_02_SO_BANGCHIA_5 | Vận dụng được bảng chia 5 trong thực hành tính. | chia, phép chia
+2 TH_02_SO_CONG1000_KN | Thực hiện được phép cộng (không nhớ) các số trong phạm vi 1000. | cộng, phép cộng, phép trừ, trừ
+2 TH_02_SO_TRU1000_KN | Thực hiện được phép trừ (không nhớ) các số trong phạm vi 1000. | cộng, phép cộng, phép trừ, trừ
+2 TH_02_SO_CONG1000_CN | Thực hiện được phép cộng (có nhớ không quá một lượt) các số trong phạm vi 1000. | cộng, phép cộng, phép trừ, trừ
+2 TH_02_SO_TRU1000_CN | Thực hiện được phép trừ (có nhớ không quá một lượt) các số trong phạm vi 1000. | cộng, phép cộng, phép trừ, trừ
+2 TH_02_SO_NHAMCONG20 | Thực hiện được việc cộng nhẩm trong phạm vi 20. | nhẩm, tính nhẩm
+2 TH_02_SO_NHAMTRU20 | Thực hiện được việc trừ nhẩm trong phạm vi 20. | nhẩm, tính nhẩm
+2 TH_02_SO_NHAMCONG_TRONCHUC_TRAM | Thực hiện được việc cộng nhẩm các số tròn chục, tròn trăm trong phạm vi 1000. | bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn
+2 TH_02_SO_NHAMTRU_TRONCHUC_TRAM | Thực hiện được việc trừ nhẩm các số tròn chục, tròn trăm trong phạm vi 1000. | bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn
+2 TH_02_HH_DL_DIEM_DOANTHANG | Nhận biết được điểm, đoạn thẳng, đường cong, đường thẳng, đường gấp khúc, ba điểm thẳng hàng thông qua hình ảnh trực quan. | hình thang, thẳng hàng, đường gấp khúc
+2 TH_02_HH_DL_TUGIAC | Nhận dạng được hình tứ giác thông qua việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật. | None
+2 TH_02_HH_DL_KHOI_TRU_CAU | Nhận dạng được khối trụ, khối cầu thông qua việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật. | hình hộp chữ nhật, hình khối, khối cầu, khối lập phương, khối trụ
+2 TH_02_HH_DL_VE_DOANTHANG | Thực hiện được việc vẽ đoạn thẳng có độ dài cho trước. | hình thang
+2 TH_02_HH_DL_GAPCAT_TAOHINH | Nhận biết và thực hiện được việc gấp, cắt, ghép, xếp và tạo hình gắn với việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật. | tạ
+2 TH_02_HH_DL_BAITOAN_HHTQ_L2 | Giải quyết được một số vấn đề thực tiễn đơn giản liên quan đến hình phẳng và hình khối đã học. | bài toán, bài toán có lời văn, giải bài toán
+2 TH_02_HH_DL_NANGNHE | Nhận biết được về 'nặng hơn', 'nhẹ hơn'. | None
+2 TH_02_HH_DL_KHOILUONG_KG | Nhận biết được đơn vị đo khối lượng: kg (ki-lô-gam); đọc và viết được số đo khối lượng trong phạm vi 1000kg. | hình hộp chữ nhật, hình khối, khối cầu, khối lập phương, khối trụ
+2 TH_02_HH_DL_DUNGTICH_LIT | Nhận biết được đơn vị đo dung tích: l (lít); đọc và viết được số đo dung tích trong phạm vi 1000 lít. | dung tích
+2 TH_02_HH_DL_DODAI_DM_M_KM | Nhận biết được các đơn vị đo độ dài dm (đề-xi-mét), m (mét), km (ki-lô-mét) và quan hệ giữa các đơn vị đo độ dài đã học. | đo độ dài, độ dài
+2 TH_02_HH_DL_NGAYGIO | Nhận biết được một ngày có 24 giờ; một giờ có 60 phút. | giờ, phút, thời gian, đồng hồ
+2 TH_02_HH_DL_NGAYTHANG | Nhận biết được số ngày trong tháng, ngày trong tháng (ví dụ: tháng Ba có 31 ngày; sinh nhật Bác Hồ là ngày 19 tháng 5). | hình thang
+2 TH_02_HH_DL_TIEN_VN | Nhận biết được tiền Việt Nam thông qua hình ảnh một số tờ tiền. | mua bán, tiền, tiền Việt Nam
+2 TH_02_HH_DL_DUNGCU_DODE | Sử dụng được một số dụng cụ thông dụng (một số loại cân thông dụng, thước thẳng có chia vạch đến xăng-ti-mét,...) để thực hành cân, đo, đong, đếm. | None
+2 TH_02_HH_DL_DOCGIO_KIM | Đọc được giờ trên đồng hồ khi kim phút chỉ số 3, số 6. | giờ, phút, thời gian, đồng hồ
+2 TH_02_HH_DL_DOIDONVI_DODAI_L2 | Thực hiện được việc chuyển đổi và tính toán với các số đo độ dài đã học (dm, m, km). | chuyển đổi đơn vị, đo độ dài, đổi đơn vị, độ dài
+2 TH_02_HH_DL_DOIDONVI_KL_L2 | Thực hiện được việc chuyển đổi và tính toán với các số đo khối lượng đã học (kg). | chuyển đổi đơn vị, cân nặng, khối lượng, đổi đơn vị
+2 TH_02_HH_DL_DOIDONVI_DUNGTICH_L2 | Thực hiện được việc chuyển đổi và tính toán với các số đo dung tích đã học (l). | chuyển đổi đơn vị, dung tích, đổi đơn vị
+2 TH_02_HH_DL_UOCLUONG_L2 | Thực hiện được việc ước lượng các số đo trong một số trường hợp đơn giản (ví dụ: cột cờ trường em cao khoảng 6m, cửa ra vào của lớp học cao khoảng 2m, | ước lượng
+2 TH_02_HH_DL_DODAI_GAPKHUC | Tính được độ dài đường gấp khúc khi biết độ dài các cạnh. | đo độ dài, đường gấp khúc, độ dài
+2 TH_02_HH_DL_BAITOAN_DOLUONG_L2 | Giải quyết được một số vấn đề thực tiễn liên quan đến đo lường các đại lượng đã học. | bài toán, bài toán có lời văn, giải bài toán
+2 TH_02_TK_XS_THUTHAP_KIEMDEM | Làm quen với việc thu thập, phân loại, kiểm đếm các đối tượng thống kê (trong một số tình huống đơn giản). | None
+2 TH_02_TK_XS_BDTRANH_DOC | Đọc và mô tả được các số liệu ở dạng biểu đồ tranh. | biểu đồ tranh, diện tích
+2 TH_02_TK_XS_BDTRANH_NHANXET | Nêu được một số nhận xét đơn giản từ biểu đồ tranh. | biểu đồ tranh, diện tích, nhân, phép nhân
+2 TH_02_TK_XS_XS_THUATNGU | Làm quen với việc mô tả những hiện tượng liên quan tới các thuật ngữ: có thể, chắc chắn, không thể, thông qua một vài thí nghiệm, trò chơi, hoặc xuất  | chắc chắn, có thể, không thể, ngẫu nhiên, thí nghiệm, tung đồng xu, xác suất, xúc xắc
+3 TH_03_SO_DEMVIET100K | Đọc, viết được các số trong phạm vi 10 000; trong phạm vi 100 000. | viết số, đếm, đọc số
+3 TH_03_SO_TRONNGHIN | Nhận biết được số tròn nghìn, tròn mười nghìn. | bán kính, chu vi, diện tích, hình tròn, tâm, đường kính, đường tròn
+3 TH_03_SO_CAUTAO_TP | Nhận biết được cấu tạo thập phân của một số. | tạ
+3 TH_03_SO_SO_LAMA | Nhận biết được chữ số La Mã và viết được các số tự nhiên trong phạm vi 20 bằng cách sử dụng chữ số La Mã. | chữ số La Mã
+3 TH_03_SO_SOSANH100K | Nhận biết được cách so sánh hai số trong phạm vi 100 000. | bé hơn, lớn hơn, so sánh, xếp thứ tự
+3 TH_03_SO_MIN_MAX_100K | Xác định được số lớn nhất hoặc số bé nhất trong một nhóm có không quá 4 số (trong phạm vi 100 000). | None
+3 TH_03_SO_SAPXEP_100K | Thực hiện được việc sắp xếp các số theo thứ tự (từ bé đến lớn hoặc ngược lại) trong một nhóm có không quá 4 số (trong phạm vi 100 000). | None
+3 TH_03_SO_LAMTRON_L3 | Làm quen với việc làm tròn số đến tròn chục, tròn trăm, tròn nghìn, tròn mười nghìn (ví dụ: làm tròn số 1234 đến hàng chục thì được số 1230). | bán kính, chu vi, diện tích, hình tròn, làm tròn, tâm, đường kính, đường tròn
+3 TH_03_SO_DEMVIET_10K | Đọc, viết được các số trong phạm vi 10 000. | viết số, đếm, đọc số
+3 TH_03_SO_DEMVIET_100K | Đọc, viết được các số trong phạm vi 100 000. | viết số, đếm, đọc số
+3 TH_03_SO_CONGTRU_5CS | Thực hiện được phép cộng, phép trừ các số có đến 5 chữ số (có nhớ không quá hai lượt và không liên tiếp). | cộng, phép cộng, phép trừ, trừ
+3 TH_03_SO_TINHCHAT_CONGTRU | Nhận biết được tính chất giao hoán, tính chất kết hợp của phép cộng và mối quan hệ giữa phép cộng với phép trừ trong thực hành tính. | cộng, phép cộng, phép trừ, trừ
+3 TH_03_SO_BANGNHAN_3_4_9 | Vận dụng được bảng nhân 3, bảng nhân 4 và bảng nhân 9 trong thực hành tính. | nhân, phép nhân
+3 TH_03_SO_BANGNHAN_6_7_8 | Vận dụng được bảng nhân 6, bảng nhân 7 và bảng nhân 8 trong thực hành tính. | nhân, phép nhân
+3 TH_03_SO_BANGCHIA_3_4_9 | Vận dụng được bảng chia 3, bảng chia 4 và bảng chia 9 trong thực hành tính. | chia, phép chia
+3 TH_03_SO_BANGCHIA_6_7_8 | Vận dụng được bảng chia 6, bảng chia 7 và bảng chia 8 trong thực hành tính. | chia, phép chia
+3 TH_03_SO_NHAN1CS | Thực hiện được phép nhân với số có một chữ số (có nhớ không quá hai lượt và không liên tiếp). | nhân, phép nhân
+3 TH_03_SO_CHIA1CS | Thực hiện được phép chia cho số có một chữ số. | chia, phép chia
+3 TH_03_SO_CHIA_HETDU | Nhận biết và thực hiện được phép chia hết và phép chia có dư. | chia, phép chia
+3 TH_03_SO_TINHCHAT_NHANCHIA | Nhận biết được tính chất giao hoán, tính chất kết hợp của phép nhân và mối quan hệ giữa phép nhân với phép chia trong thực hành tính. | chia, nhân, phép chia, phép nhân
+3 TH_03_SO_NHAM_DGIAN | Thực hiện được cộng, trừ, nhân, chia nhẩm trong những trường hợp đơn giản. | nhẩm, tính nhẩm
+3 TH_03_SO_BTSO_KHAINIEM | Làm quen với biểu thức số. | biểu thức số, phần trăm, tỉ lệ, tỉ số
+3 TH_03_SO_BTSO_KOTH_NGOAC | Tính được giá trị của biểu thức số có đến hai dấu phép tính và không có dấu ngoặc. | biểu thức số, phần trăm, tỉ lệ, tỉ số
+3 TH_03_SO_BTSO_NGOAC | Tính được giá trị của biểu thức số có đến hai dấu phép tính và có dấu ngoặc theo nguyên tắc thực hiện trong dấu ngoặc trước. | biểu thức số, phần trăm, tỉ lệ, tỉ số
+3 TH_03_SO_TIMX | Xác định được thành phần chưa biết của phép tính thông qua các giá trị đã biết. | thành phần chưa biết, tìm x
+3 TH_03_SO_BAITOAN_2BUOC | Giải quyết được một số vấn đề gắn với việc giải các bài toán có đến hai bước tính (trong phạm vi các số và phép tính đã học) liên quan đến ý nghĩa thự | bài toán, bài toán có lời văn, giải bài toán
+3 TH_03_SO_BANGNHAN_3 | Vận dụng được bảng nhân 3 trong thực hành tính. | nhân, phép nhân
+3 TH_03_SO_BANGNHAN_4 | Vận dụng được bảng nhân 4 trong thực hành tính. | nhân, phép nhân
+3 TH_03_SO_BANGNHAN_9 | Vận dụng được bảng nhân 9 trong thực hành tính. | nhân, phép nhân
+3 TH_03_SO_BANGNHAN_6 | Vận dụng được bảng nhân 6 trong thực hành tính. | nhân, phép nhân
+3 TH_03_SO_BANGNHAN_7 | Vận dụng được bảng nhân 7 trong thực hành tính. | nhân, phép nhân
+3 TH_03_SO_BANGNHAN_8 | Vận dụng được bảng nhân 8 trong thực hành tính. | nhân, phép nhân
+3 TH_03_SO_BANGCHIA_3 | Vận dụng được bảng chia 3 trong thực hành tính. | chia, phép chia
+3 TH_03_SO_BANGCHIA_4 | Vận dụng được bảng chia 4 trong thực hành tính. | chia, phép chia
+3 TH_03_SO_BANGCHIA_9 | Vận dụng được bảng chia 9 trong thực hành tính. | chia, phép chia
+3 TH_03_SO_BANGCHIA_6 | Vận dụng được bảng chia 6 trong thực hành tính. | chia, phép chia
+3 TH_03_SO_BANGCHIA_7 | Vận dụng được bảng chia 7 trong thực hành tính. | chia, phép chia
+3 TH_03_SO_BANGCHIA_8 | Vận dụng được bảng chia 8 trong thực hành tính. | chia, phép chia
+3 TH_03_SO_CONG_5CS | Thực hiện được phép cộng các số có đến 5 chữ số (có nhớ không quá hai lượt và không liên tiếp). | cộng, phép cộng, phép trừ, trừ
+3 TH_03_SO_TRU_5CS | Thực hiện được phép trừ các số có đến 5 chữ số (có nhớ không quá hai lượt và không liên tiếp). | cộng, phép cộng, phép trừ, trừ
+3 TH_03_SO_PS_1_PHAN_N | Nhận biết được 1/n (n không vượt quá 9, n là số tự nhiên khác 0) thông qua các hình ảnh trực quan. | mẫu số, phân số, tử số
+3 TH_03_SO_PS_LAYRA | Xác định được 1/n của một nhóm đồ vật (đối tượng) bằng việc chia thành các phần đều nhau. | mẫu số, phân số, tử số
+3 TH_03_HH_DL_DIEM_TRUNGDIEM | Nhận biết được điểm ở giữa, trung điểm của đoạn thẳng. | trung điểm
+3 TH_03_HH_DL_GOC_VUONG | Nhận biết được góc, góc vuông, góc không vuông. | góc, góc bẹt, góc nhọn, góc tù, góc vuông
+3 TH_03_HH_DL_TAMGIAC_TUGIAC | Nhận biết được tam giác, tứ giác. | nhọn, tam giác, tù, vuông, đường cao, đều
+3 TH_03_HH_DL_HCN_HV_TRON_YEUTO | Nhận biết được một số yếu tố cơ bản như đỉnh, cạnh, góc của hình chữ nhật, hình vuông; tâm, bán kính, đường kính của hình tròn. | bán kính, chu vi, diện tích, hình chữ nhật, hình tròn, hình vuông, tâm, đường kính, đường tròn
+3 TH_03_HH_DL_KHOI_YEUTO | Nhận biết được một số yếu tố cơ bản như đỉnh, cạnh, mặt của khối lập phương, khối hộp chữ nhật. | hình hộp chữ nhật, hình khối, khối cầu, khối lập phương, khối trụ
+3 TH_03_HH_DL_VE_GOCVUONG_TRON | Thực hiện được việc vẽ góc vuông, đường tròn, vẽ trang trí. | bán kính, chu vi, diện tích, góc, góc bẹt, góc nhọn, góc tù, góc vuông, hình tròn, tâm, đường kính, đường tròn
+3 TH_03_HH_DL_EKE_COMPA | Sử dụng được êke để kiểm tra góc vuông, sử dụng được compa để vẽ đường tròn. | compa, êke
+3 TH_03_HH_DL_VE_HV_HCN_LUOI | Thực hiện được việc vẽ hình vuông, hình chữ nhật bằng lưới ô vuông. | hình chữ nhật, hình vuông, lưới ô vuông
+3 TH_03_HH_DL_BAITOAN_HH_L3 | Giải quyết được một số vấn đề liên quan đến gấp, cắt, ghép, xếp, vẽ và tạo hình trang trí. | bài toán, bài toán có lời văn, giải bài toán, tạ
+3 TH_03_HH_DL_DIENTICH_CM2 | Nhận biết được 'diện tích' thông qua một số biểu tượng cụ thể. | None
+3 TH_03_HH_DL_DT_CM2_DONVI | Nhận biết được đơn vị đo diện tích: cm2 (xăng-ti-mét vuông). | diện tích
+3 TH_03_HH_DL_DODAI_MM | Nhận biết được đơn vị đo độ dài: mm (mi-li-mét); quan hệ giữa các đơn vị m, dm, cm và mm. | đo độ dài, độ dài
+3 TH_03_HH_DL_KL_GAM | Nhận biết được đơn vị đo khối lượng: g (gam); quan hệ giữa g và kg. | cân nặng, khối lượng
+3 TH_03_HH_DL_DT_ML | Nhận biết được đơn vị đo dung tích: ml (mi-li-lít); quan hệ giữa l và ml. | diện tích
+3 TH_03_HH_DL_NHIETDO | Nhận biết được đơn vị đo nhiệt độ (°C). | nhiệt độ
+3 TH_03_HH_DL_TIEN_100K | Nhận biết được mệnh giá của các tờ tiền Việt Nam (trong phạm vi 100 000 đồng); nhận biết được tờ tiền hai trăm nghìn đồng và năm trăm nghìn đồng (khôn | mua bán, tiền, tiền Việt Nam
+3 TH_03_HH_DL_THANG_NAM | Nhận biết được tháng trong năm. | hình thang
+3 TH_03_HH_DL_DUNGCU_L3 | Sử dụng được một số dụng cụ thông dụng (một số loại cân thông dụng, thước thẳng có chia vạch đến mi-li-mét, nhiệt kế,...) để thực hành cân, đo, đong,  | None
+3 TH_03_HH_DL_DOCGIO_PHUT | Đọc được giờ chính xác đến 5 phút và từng phút trên đồng hồ. | giờ, phút, thời gian, đồng hồ
+3 TH_03_HH_DL_DOIDONVI_DODAI_L3 | Thực hiện được việc chuyển đổi và tính toán với các số đo độ dài (mm, cm, dm, m, km). | chuyển đổi đơn vị, đo độ dài, đổi đơn vị, độ dài
+3 TH_03_HH_DL_DOIDONVI_DT_L3 | Thực hiện được việc chuyển đổi và tính toán với các số đo diện tích (cm2). | chuyển đổi đơn vị, diện tích, đổi đơn vị
+3 TH_03_HH_DL_DOIDONVI_KL_L3 | Thực hiện được việc chuyển đổi và tính toán với các số đo khối lượng (g, kg). | chuyển đổi đơn vị, cân nặng, khối lượng, đổi đơn vị
+3 TH_03_HH_DL_DOIDONVI_DUNGTICH_L3 | Thực hiện được việc chuyển đổi và tính toán với các số đo dung tích (ml, l). | chuyển đổi đơn vị, dung tích, đổi đơn vị
+3 TH_03_HH_DL_DOIDONVI_TG_L3 | Thực hiện được việc chuyển đổi và tính toán với các số đo thời gian (phút, giờ, ngày, tuần lễ, tháng, năm). | chuyển đổi đơn vị, đổi đơn vị
+3 TH_03_HH_DL_DOIDONVI_TIEN_L3 | Thực hiện được việc chuyển đổi và tính toán với tiền Việt Nam đã học. | chuyển đổi đơn vị, mua bán, tiền, tiền Việt Nam, đổi đơn vị
+3 TH_03_HH_DL_CHUVI_DAGIAC | Tính được chu vi của hình tam giác, hình tứ giác, hình chữ nhật, hình vuông khi biết độ dài các cạnh. | None
+3 TH_03_HH_DL_DIENTICH_HCN_HV | Tính được diện tích hình chữ nhật, hình vuông. | hình chữ nhật, hình vuông
+3 TH_03_HH_DL_UOCLUONG_L3 | Thực hiện được việc ước lượng các kết quả đo lường trong một số trường hợp đơn giản (ví dụ: cân nặng của một con gà khoảng 2kg,...). | ước lượng
+3 TH_03_HH_DL_BAITOAN_DOLUONG_L3 | Giải quyết được một số vấn đề thực tiễn liên quan đến đo lường. | bài toán, bài toán có lời văn, giải bài toán
+3 TH_03_TK_XS_TKE_THUTHAP_L3 | Nhận biết được cách thu thập, phân loại, ghi chép số liệu thống kê (trong một số tình huống đơn giản) theo các tiêu chí cho trước. | số liệu, thống kê
+3 TH_03_TK_XS_BANGSL_DOC | Đọc và mô tả được các số liệu ở dạng bảng. | bảng số liệu
+3 TH_03_TK_XS_BANGSL_NHANXET | Nêu được một số nhận xét đơn giản từ bảng số liệu. | bảng số liệu, nhân, phép nhân
+3 TH_03_TK_XS_XS_TUNGTHINGHIEM | Nhận biết và mô tả được các khả năng xảy ra (có tính ngẫu nhiên) của một sự kiện khi thực hiện (1 lần) thí nghiệm đơn giản (ví dụ: nhận ra được hai kh | ngẫu nhiên, thí nghiệm, tung đồng xu, xác suất, xúc xắc
+3 TH_03_SO_GAPMOTSOLENMOTSOLAN |  | None
+3 TH_03_SO_GIAMMOTSODIMOTSOLAN |  | None
+4 TH_04_SO_DEMVIET_TRIEU | Đọc, viết được các số có nhiều chữ số (đến lớp triệu). | viết số, đếm, đọc số
+4 TH_04_SO_CAUTAO_TP_GIATRI | Nhận biết được cấu tạo thập phân của một số và giá trị theo vị trí của từng chữ số trong mỗi số. | tạ
+4 TH_04_SO_SO_CHANLE | Nhận biết được số chẵn, số lẻ. | số chẵn, số lẻ
+4 TH_04_SO_DAY_STN | Làm quen với dãy số tự nhiên và đặc điểm. | dãy số tự nhiên
+4 TH_04_SO_SOSANH_TRIEU | Nhận biết được cách so sánh hai số trong phạm vi lớp triệu. | bé hơn, lớn hơn, so sánh, xếp thứ tự
+4 TH_04_SO_SAPXEP_TRIEU | Thực hiện được việc sắp xếp các số theo thứ tự (từ bé đến lớn hoặc ngược lại) trong một nhóm có không quá 4 số (trong phạm vi lớp triệu). | None
+4 TH_04_SO_LAMTRON_L4 | Làm tròn được số đến tròn chục, tròn trăm, tròn nghìn, tròn mười nghìn, tròn trăm nghìn (ví dụ: làm tròn số 12 345 đến hàng trăm thì được số 12 300). | bán kính, chu vi, diện tích, hình tròn, làm tròn, tâm, đường kính, đường tròn
+4 TH_04_SO_CONGTRU_NHIEU_CS | Thực hiện được các phép cộng, phép trừ các số tự nhiên có nhiều chữ số (có nhớ không quá ba lượt và không liên tiếp). | cộng, phép cộng, phép trừ, trừ
+4 TH_04_SO_TINHCHAT_CONG_GH_KH | Vận dụng được tính chất giao hoán, tính chất kết hợp của phép cộng và quan hệ giữa phép cộng và phép trừ trong thực hành tính toán. | None
+4 TH_04_SO_TRUNGBINH_CONG | Tính được số trung bình cộng của hai hay nhiều số. | trung bình cộng
+4 TH_04_SO_NHAN2CS | Thực hiện được phép nhân với các số có không quá hai chữ số. | nhân, phép nhân
+4 TH_04_SO_CHIA2CS | Thực hiện được phép chia cho số có không quá hai chữ số. | chia, phép chia
+4 TH_04_SO_NHAN_10_100_1K | Thực hiện được phép nhân với 10; 100; 1000;... | nhân, phép nhân
+4 TH_04_SO_CHIA_10_100_1K | Thực hiện được phép chia cho 10; 100; 1000;... | chia, phép chia
+4 TH_04_SO_TINHCHAT_NHAN_GH_KH | Vận dụng được tính chất giao hoán, tính chất kết hợp của phép nhân và mối quan hệ giữa phép nhân với phép chia trong thực hành tính toán. | nhân, phép nhân
+4 TH_04_SO_TINH_HOPLI | Vận dụng được tính chất của phép tính để tính nhẩm và tính bằng cách thuận tiện nhất. | None
+4 TH_04_SO_UOCLUONG_TINH | Ước lượng được trong những tính toán đơn giản (ví dụ: chia 572 cho 21 thì được thương không thể là 30). | không thể, ước lượng
+4 TH_04_SO_BTCHU_TINH | Làm quen với biểu thức chứa một, hai, ba chữ và tính được giá trị của biểu thức chứa một, hai, hoặc ba chữ (trường hợp đơn giản). | biểu thức chữ
+4 TH_04_SO_PHAN_PHOI_NHAN_CONG | Vận dụng được tính chất phân phối của phép nhân đối với phép cộng trong tính giá trị của biểu thức. | nhân, phép nhân
+4 TH_04_SO_BAITOAN_TBC | Giải quyết được bài toán có đến hai hoặc ba bước tính liên quan đến tìm số trung bình cộng của hai số. | bài toán, bài toán có lời văn, giải bài toán
+4 TH_04_SO_BAITOAN_TONG_HIEU | Giải quyết được bài toán có đến hai hoặc ba bước tính liên quan đến tìm hai số khi biết tổng và hiệu của hai số đó. | bài toán, bài toán có lời văn, giải bài toán
+4 TH_04_SO_BAITOAN_RUTVEDONVI | Giải quyết được bài toán có đến hai hoặc ba bước tính liên quan đến rút về đơn vị. | bài toán, bài toán có lời văn, giải bài toán, rút về đơn vị, thể tích
+4 TH_04_SO_CONG_NHIEU_CS | Thực hiện được phép cộng các số tự nhiên có nhiều chữ số (có nhớ không quá ba lượt và không liên tiếp). | cộng, phép cộng, phép trừ, trừ
+4 TH_04_SO_TRU_NHIEU_CS | Thực hiện được phép trừ các số tự nhiên có nhiều chữ số (có nhớ không quá ba lượt và không liên tiếp). | cộng, phép cộng, phép trừ, trừ
+4 TH_04_SO_PS_KHAINIEM | Nhận biết được khái niệm ban đầu về phân số, tử số, mẫu số. | mẫu số, phân số, tử số
+4 TH_04_SO_PS_DOCVIET | Đọc, viết được các phân số. | mẫu số, phân số, tử số
+4 TH_04_SO_PS_TINHCHAT | Nhận biết được tính chất cơ bản của phân số. | mẫu số, phân số, tử số
+4 TH_04_SO_PS_RUTGON_L4 | Thực hiện được việc rút gọn phân số trong những trường hợp đơn giản. | mẫu số, phân số, rút gọn, tử số
+4 TH_04_SO_PS_QUYDONG_L4 | Thực hiện được việc quy đồng mẫu số hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại. | mẫu số, phân số, quy đồng, tử số
+4 TH_04_SO_PS_SOSANH_L4 | So sánh và sắp xếp được thứ tự các phân số trong những trường hợp sau: các phân số có cùng mẫu số; có một mẫu số chia hết cho các mẫu số còn lại. | bé hơn, lớn hơn, mẫu số, phân số, so sánh, tử số, xếp thứ tự
+4 TH_04_SO_PS_MIN_MAX_L4 | Xác định được phân số lớn nhất, bé nhất (trong một nhóm có không quá 4 phân số) trong những trường hợp sau: các phân số có cùng mẫu số; có một mẫu số  | mẫu số, phân số, tử số
+4 TH_04_SO_PS_CONGTRU_L4 | Thực hiện được phép cộng, phép trừ phân số trong những trường hợp sau: các phân số có cùng mẫu số; có một mẫu số chia hết cho các mẫu số còn lại. | cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số
+4 TH_04_SO_PS_NHANCHIA_L4 | Thực hiện được phép nhân, phép chia hai phân số. | chia, mẫu số, nhân, phân số, phép chia, phép nhân, tử số
+4 TH_04_SO_BAITOAN_PS | Giải quyết được một số vấn đề gắn với việc giải các bài toán (có đến hai hoặc ba bước tính) liên quan đến 4 phép tính với phân số (ví dụ: bài toán liê | bài toán, bài toán có lời văn, giải bài toán, mẫu số, phân số, tử số
+4 TH_04_SO_PS_CONG_CUNGMAU | Thực hiện được phép cộng hai phân số có cùng mẫu số. | cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số
+4 TH_04_SO_PS_TRU_CUNGMAU | Thực hiện được phép trừ hai phân số có cùng mẫu số. | cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số
+4 TH_04_SO_PS_CONG_KHACMAU | Thực hiện được phép cộng hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại. | cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số
+4 TH_04_SO_PS_TRU_KHACMAU | Thực hiện được phép trừ hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại. | cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số
+4 TH_04_SO_PS_SOSANH_CUNGMAU | So sánh và sắp xếp được thứ tự các phân số có cùng mẫu số. | bé hơn, lớn hơn, mẫu số, phân số, so sánh, tử số, xếp thứ tự
+4 TH_04_SO_PS_SOSANH_KHACMAU | So sánh và sắp xếp được thứ tự các phân số trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại. | bé hơn, lớn hơn, mẫu số, phân số, so sánh, tử số, xếp thứ tự
+4 TH_04_SO_PS_MIN_MAX_CUNGMAU | Xác định được phân số lớn nhất, bé nhất (trong một nhóm có không quá 4 phân số) có cùng mẫu số. | mẫu số, phân số, tử số
+4 TH_04_SO_PS_MIN_MAX_KHACMAU | Xác định được phân số lớn nhất, bé nhất (trong một nhóm có không quá 4 phân số) trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại. | mẫu số, phân số, tử số
+4 TH_04_SO_PS_NHAN | Thực hiện được phép nhân hai phân số. | chia, mẫu số, nhân, phân số, phép chia, phép nhân, tử số
+4 TH_04_SO_PS_CHIA | Thực hiện được phép chia hai phân số. | chia, mẫu số, nhân, phân số, phép chia, phép nhân, tử số
+4 TH_04_HH_DL_GOC_NHON_TU_BET | Nhận biết được góc nhọn, góc tù, góc bẹt. | góc, góc bẹt, góc nhọn, góc tù, góc vuông
+4 TH_04_HH_DL_VE_LAPGHEP_L4 | Thực hiện được việc đo, vẽ, lắp ghép, tạo lập một số hình phẳng và hình khối đã học. | tạ
+4 TH_04_HH_DL_BAITOAN_HH_L4 | Giải quyết được một số vấn đề liên quan đến đo góc, vẽ hình, lắp ghép, tạo lập hình gắn với một số hình phẳng và hình khối đã học. | bài toán, bài toán có lời văn, giải bài toán, tạ
+4 TH_04_HH_DL_KL_YEN_TA_TAN | Nhận biết được các đơn vị đo khối lượng: yến, tạ, tấn và quan hệ giữa các đơn vị đó với kg. | cân nặng, khối lượng, tạ, tấn, yến
+4 TH_04_HH_DL_DT_DM2_M2_MM2 | Nhận biết được các đơn vị đo diện tích: dm2 (đề-xi-mét vuông), m2 (mét vuông), mm2 (mi-li-mét vuông) và quan hệ giữa các đơn vị đó. | diện tích
+4 TH_04_HH_DL_TG_GIAY_THEKI | Nhận biết được các đơn vị đo thời gian: giây, thế kỉ và quan hệ giữa các đơn vị đo thời gian đã học. | thế kỉ
+4 TH_04_HH_DL_DOGOC_DO | Nhận biết được đơn vị đo góc: độ (°). | góc, góc bẹt, góc nhọn, góc tù, góc vuông
+4 TH_04_HH_DL_DUNGCU_L4 | Sử dụng được một số dụng cụ thông dụng để thực hành cân, đo, đong, đếm, xem thời gian với các đơn vị đo đã học. | None
+4 TH_04_HH_DL_THUOC_DOGOC | Sử dụng được thước đo góc để đo các góc: 60°; 90°; 120°; 180°. | góc, góc bẹt, góc nhọn, góc tù, góc vuông
+4 TH_04_HH_DL_DOIDONVI_DODAI_L4 | Thực hiện được việc chuyển đổi và tính toán với các số đo độ dài (mm, cm, dm, m, km). | chuyển đổi đơn vị, đo độ dài, đổi đơn vị, độ dài
+4 TH_04_HH_DL_DOIDONVI_DT_L4 | Thực hiện được việc chuyển đổi và tính toán với các số đo diện tích (mm2, cm2, dm2, m2). | chuyển đổi đơn vị, diện tích, đổi đơn vị
+4 TH_04_HH_DL_DOIDONVI_KL_L4 | Thực hiện được việc chuyển đổi và tính toán với các số đo khối lượng (g, kg, yến, tạ, tấn). | chuyển đổi đơn vị, cân nặng, khối lượng, tạ, tấn, yến, đổi đơn vị
+4 TH_04_HH_DL_DOIDONVI_DUNGTICH_L4 | Thực hiện được việc chuyển đổi và tính toán với các số đo dung tích (ml, l). | chuyển đổi đơn vị, dung tích, đổi đơn vị
+4 TH_04_HH_DL_DOIDONVI_TG_L4 | Thực hiện được việc chuyển đổi và tính toán với các số đo thời gian (giây, phút, giờ, ngày, tuần lễ, tháng, năm, thế kỉ). | chuyển đổi đơn vị, thế kỉ, đổi đơn vị
+4 TH_04_HH_DL_DOIDONVI_TIEN_L4 | Thực hiện được việc chuyển đổi và tính toán với tiền Việt Nam đã học. | chuyển đổi đơn vị, mua bán, tiền, tiền Việt Nam, đổi đơn vị
+4 TH_04_HH_DL_UOCLUONG_L4 | Thực hiện được việc ước lượng các kết quả đo lường trong một số trường hợp đơn giản (ví dụ: con bò cân nặng khoảng 3 tạ,...). | tạ, ước lượng
+4 TH_04_HH_DL_BAITOAN_DOLUONG_L4 | Giải quyết được một số vấn đề thực tiễn liên quan đến đo độ dài, diện tích, khối lượng, dung tích, thời gian, tiền Việt Nam. | bài toán, bài toán có lời văn, giải bài toán
+4 TH_04_HH_DL_VUONGGOC | Nhận biết được hai đường thẳng vuông góc, hai đường thẳng song song. | None
+4 TH_04_HH_DL_SONGSONG | Nhận biết được hai đường thẳng vuông góc, hai đường thẳng song song. | None
+4 TH_04_HH_DL_VE_VUONGGOC | Thực hiện được việc vẽ đường thẳng vuông góc, đường thẳng song song bằng thước thẳng và êke. | None
+4 TH_04_HH_DL_VE_SONGSONG | Thực hiện được việc vẽ đường thẳng vuông góc, đường thẳng song song bằng thước thẳng và êke. | None
+4 TH_04_HH_DL_HINHBINHHANH | Nhận biết được hình bình hành, hình thoi. | None
+4 TH_04_HH_DL_HINHTHOI | Nhận biết được hình bình hành, hình thoi. | None
+4 TH_04_TK_XS_DAYSL_NHANBIET | Nhận biết được về dãy số liệu thống kê. | nhân, phép nhân
+4 TH_04_TK_XS_DAYSL_SAPXEP | Nhận biết được cách sắp xếp dãy số liệu thống kê theo các tiêu chí cho trước. | None
+4 TH_04_TK_XS_BDCOT_DOC | Đọc và mô tả được các số liệu ở dạng biểu đồ cột. | biểu đồ cột
+4 TH_04_TK_XS_BDCOT_SAPXEP | Sắp xếp được số liệu vào biểu đồ cột (không yêu cầu học sinh vẽ biểu đồ). | biểu đồ cột
+4 TH_04_TK_XS_BDCOT_NHANXET | Nêu được một số nhận xét đơn giản từ biểu đồ cột. | biểu đồ cột, nhân, phép nhân
+4 TH_04_TK_XS_BDCOT_TRUNGBINH | Tính được giá trị trung bình của các số liệu trong bảng hay biểu đồ cột. | biểu đồ cột, trung bình cộng
+4 TH_04_TK_XS_BDCOT_QUYLUAT | Làm quen với việc phát hiện vấn đề hoặc quy luật đơn giản dựa trên quan sát các số liệu từ biểu đồ cột. | biểu đồ cột
+4 TH_04_TK_XS_BDCOT_GIAIVD | Giải quyết được những vấn đề đơn giản liên quan đến các số liệu thu được từ biểu đồ cột. | biểu đồ cột
+4 TH_04_TK_XS_XS_KIEMDEM | Kiểm đếm được số lần lặp lại của một khả năng xảy ra (nhiều lần) của một sự kiện khi thực hiện (nhiều lần) thí nghiệm, trò chơi đơn giản (ví dụ: trong | ngẫu nhiên, thí nghiệm, tung đồng xu, xác suất, xúc xắc
+4 TH_04_SO_BAITOAN_3BUOCTINH |  | None
+4 TH_04_HH_DL_TINHTOAN_TIEN_L4 |  | None
+5 TH_05_SO_STN_ONTAP_DOCVIET | Đọc, viết, so sánh, xếp thứ tự được các số tự nhiên. | None
+5 TH_05_SO_STN_ONTAP_4PHEPTINH | Thực hiện được các phép tính cộng, trừ, nhân, chia các số tự nhiên. Vận dụng được tính chất của phép tính với số tự nhiên để tính nhẩm và tính hợp lí. | None
+5 TH_05_SO_STN_ONTAP_UOCLUONG | Ước lượng và làm tròn được số trong những tính toán đơn giản. | ước lượng
+5 TH_05_SO_BAITOAN_4BUOC | Giải quyết được vấn đề gắn với việc giải các bài toán có đến bốn bước tính liên quan đến các phép tính về số tự nhiên; liên quan đến quan hệ phụ thuộc | bài toán, bài toán có lời văn, giải bài toán
+5 TH_05_SO_PS_ONTAP_RUTGON | Rút gọn được phân số. | mẫu số, phân số, rút gọn, tử số
+5 TH_05_SO_PS_ONTAP_QUYDONG_SS | Quy đồng, so sánh, xếp thứ tự được các phân số trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại. | mẫu số, phân số, quy đồng, tử số
+5 TH_05_SO_PS_4PT | Thực hiện được phép cộng, phép trừ các phân số trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại và nhân, chia phân số. | mẫu số, phân số, tử số
+5 TH_05_SO_PS_CONGTRU_TICH_MS | Thực hiện được phép cộng, phép trừ hai phân số bằng cách lấy mẫu số chung là tích của hai mẫu số. | cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số
+5 TH_05_SO_PS_THAPPHAN | Nhận biết được phân số thập phân và cách viết phân số thập phân ở dạng hỗn số. | hỗn số, mẫu số, phân số, phân số thập phân, tử số
+5 TH_05_SO_BAITOAN_PS_L5 | Giải quyết được vấn đề gắn với việc giải các bài toán (có một hoặc một vài bước tính) liên quan đến các phép tính về phân số. | bài toán, bài toán có lời văn, giải bài toán, mẫu số, phân số, tử số
+5 TH_05_SO_PS_CONG_L5 | Thực hiện được phép cộng các phân số (trường hợp có một mẫu số chia hết cho các mẫu số còn lại). | mẫu số, phân số, tử số
+5 TH_05_SO_PS_TRU_L5 | Thực hiện được phép trừ các phân số (trường hợp có một mẫu số chia hết cho các mẫu số còn lại). | mẫu số, phân số, tử số
+5 TH_05_SO_PS_NHAN_L5 | Thực hiện được phép nhân phân số. | mẫu số, phân số, tử số
+5 TH_05_SO_PS_CHIA_L5 | Thực hiện được phép chia phân số. | mẫu số, phân số, tử số
+5 TH_05_SO_STP_DOCVIET | Đọc, viết được số thập phân. | dấu phẩy, phần nguyên, phần thập phân, số thập phân
+5 TH_05_SO_STP_CAUTAO | Nhận biết được số thập phân gồm phần nguyên, phần thập phân và hàng của số thập phân. | dấu phẩy, phần nguyên, phần thập phân, số thập phân
+5 TH_05_SO_STP_DOLUONG | Thể hiện được các số đo đại lượng bằng cách dùng số thập phân. | dấu phẩy, phần nguyên, phần thập phân, số thập phân
+5 TH_05_SO_STP_SOSANH | Nhận biết được cách so sánh hai số thập phân. | bé hơn, dấu phẩy, lớn hơn, phần nguyên, phần thập phân, so sánh, số thập phân, xếp thứ tự
+5 TH_05_SO_STP_SAPXEP | Thực hiện được việc sắp xếp các số thập phân theo thứ tự (từ bé đến lớn hoặc ngược lại) trong một nhóm có không quá 4 số thập phân. | dấu phẩy, phần nguyên, phần thập phân, số thập phân
+5 TH_05_SO_STP_LAMTRON | Làm tròn được một số thập phân tới số tự nhiên gần nhất hoặc tới số thập phân có một hoặc hai chữ số ở phần thập phân. | bán kính, chu vi, diện tích, dấu phẩy, hình tròn, làm tròn, phần nguyên, phần thập phân, số thập phân, tâm, đường kính, đường tròn
+5 TH_05_SO_STP_CONGTRU | Thực hiện được phép cộng, phép trừ hai số thập phân. | cộng, dấu phẩy, phép cộng, phép trừ, phần nguyên, phần thập phân, số thập phân, trừ
+5 TH_05_SO_STP_NHAN | Thực hiện được phép nhân một số với số thập phân có không quá hai chữ số ở dạng: a,b và 0,ab. | dấu phẩy, nhân, phép nhân, phần nguyên, phần thập phân, số thập phân
+5 TH_05_SO_STP_CHIA | Thực hiện được phép chia một số với số thập phân có không quá hai chữ số khác không ở dạng: a,b và 0,ab. | chia, dấu phẩy, phép chia, phần nguyên, phần thập phân, số thập phân
+5 TH_05_SO_STP_TINHCHAT | Vận dụng được tính chất của các phép tính với số thập phân và quan hệ giữa các phép tính đó trong thực hành tính toán. | dấu phẩy, phần nguyên, phần thập phân, số thập phân
+5 TH_05_SO_STP_NHAMNHAN_10 | Thực hiện được phép nhân nhẩm một số thập phân với 10; 100; 1000;... hoặc với 0,1; 0,01; 0,001;... | dấu phẩy, nhân, nhẩm, phép nhân, phần nguyên, phần thập phân, số thập phân, tính nhẩm
+5 TH_05_SO_STP_NHAMCHIA_10 | Thực hiện được phép chia nhẩm một số thập phân cho 10; 100; 1000;... hoặc cho 0,1; 0,01; 0,001;... | chia, dấu phẩy, nhẩm, phép chia, phần nguyên, phần thập phân, số thập phân, tính nhẩm
+5 TH_05_SO_BAITOAN_STP | Giải quyết vấn đề gắn với việc giải các bài toán (có một hoặc một vài bước tính) liên quan đến các phép tính với các số thập phân. | bài toán, bài toán có lời văn, dấu phẩy, giải bài toán, phần nguyên, phần thập phân, số thập phân
+5 TH_05_SO_STP_CONG | Thực hiện được phép cộng hai số thập phân. | cộng, dấu phẩy, phép cộng, phép trừ, phần nguyên, phần thập phân, số thập phân, trừ
+5 TH_05_SO_STP_TRU | Thực hiện được phép trừ hai số thập phân. | cộng, dấu phẩy, phép cộng, phép trừ, phần nguyên, phần thập phân, số thập phân, trừ
+5 TH_05_SO_TS_PHANTRAM_KHAINIEM | Nhận biết được tỉ số, tỉ số phần trăm của hai đại lượng cùng loại. | phần trăm, tỉ lệ, tỉ số
+5 TH_05_SO_BAITOAN_TONG_HIEU_TI | Giải quyết được một số vấn đề gắn với việc giải các bài toán liên quan đến: tìm hai số khi biết tổng (hoặc hiệu) và tỉ số của hai số đó; tính tỉ số ph | bài toán, bài toán có lời văn, giải bài toán
+5 TH_05_SO_TI_LE_BANDO | Nhận biết được tỉ lệ bản đồ. Vận dụng được tỉ lệ bản đồ để giải quyết một số tình huống thực tiễn. | tỉ lệ bản đồ
+5 TH_05_SO_MTCT | Làm quen với việc sử dụng máy tính cầm tay để thực hiện các phép tính cộng, trừ, nhân, chia các số tự nhiên; tính tỉ số phần trăm của hai số; tính giá | máy tính cầm tay
+5 TH_05_HH_DL_HINHTHANG_TRON_TG | Nhận biết được hình thang, đường tròn, một số loại hình tam giác như tam giác nhọn, tam giác vuông, tam giác tù, tam giác đều. | bán kính, chu vi, diện tích, hình thang, hình tròn, tâm, đường kính, đường tròn
+5 TH_05_HH_DL_HINHKHAITRIEN | Nhận biết được hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ. | khai triển
+5 TH_05_HH_DL_VE_THANG_BHANH_THOI | Vẽ được hình thang, hình bình hành, hình thoi (sử dụng lưới ô vuông). | hình bình hành, hình thang, hình thoi, lưới ô vuông
+5 TH_05_HH_DL_VE_DUONGCAO_TG | Vẽ được đường cao của hình tam giác. | None
+5 TH_05_HH_DL_VE_DUONGTRON_BK | Vẽ được đường tròn có tâm và độ dài bán kính hoặc đường kính cho trước. | bán kính, chu vi, diện tích, hình tròn, tâm, đường kính, đường tròn
+5 TH_05_HH_DL_BAITOAN_HH_L5 | Giải quyết được một số vấn đề về đo, vẽ, lắp ghép, tạo hình gắn với một số hình phẳng và hình khối đã học, liên quan đến ứng dụng của hình học trong t | bài toán, bài toán có lời văn, giải bài toán, tạ
+5 TH_05_HH_DL_DT_KM2_HA | Nhận biết được các đơn vị đo diện tích: km2 (ki-lô-mét vuông), ha (héc-ta). | diện tích, héc-ta
+5 TH_05_HH_DL_THETICH_KHAINIEM | Nhận biết được 'thể tích' thông qua một số biểu tượng cụ thể. | None
+5 TH_05_HH_DL_TV_CM3_DM3_M3 | Nhận biết được một số đơn vị đo thể tích thông dụng: cm3 (xăng-ti-mét khối), dm3 (đề-xi-mét khối), m3 (mét khối). | thể tích
+5 TH_05_HH_DL_VANTOC_KMH_MS | Nhận biết được vận tốc của một chuyển động đều; tên gọi, kí hiệu của một số đơn vị đo vận tốc: km/h (km/giờ), m/s (m/giây). | chuyển động đều, quãng đường, vận tốc
+5 TH_05_HH_DL_DUNGCU_L5 | Sử dụng được một số dụng cụ thông dụng để thực hành cân, đo, đong, đếm, xem thời gian, mua bán với các đơn vị đo đại lượng và tiền tệ đã học. | None
+5 TH_05_HH_DL_DOIDONVI_TV_TG | Thực hiện được việc chuyển đổi và tính toán với các số đo thể tích (cm3, dm3, m3) và số đo thời gian. | chuyển đổi đơn vị, thể tích, đổi đơn vị
+5 TH_05_HH_DL_DT_TAMGIAC_THANG | Tính được diện tích hình tam giác, hình thang. | diện tích, hình thang, nhọn, tam giác, tù, vuông, đường cao, đều
+5 TH_05_HH_DL_CHUVI_DT_TRON | Tính được chu vi và diện tích hình tròn. | bán kính, chu vi, diện tích, hình tròn, tâm, đường kính, đường tròn
+5 TH_05_HH_DL_DT_TV_HOPCN_LP | Tính được diện tích xung quanh, diện tích toàn phần, thể tích của hình hộp chữ nhật, hình lập phương. | diện tích, diện tích xung quanh, hình hộp chữ nhật, hình lập phương, thể tích, toàn phần
+5 TH_05_HH_DL_UOCLUONG_TV | Thực hiện được việc ước lượng thể tích trong một số trường hợp đơn giản (ví dụ: thể tích của hộp phấn viết bảng,...). | thể tích, ước lượng
+5 TH_05_HH_DL_BAITOAN_TV_TG_DT | Giải quyết được một số vấn đề thực tiễn liên quan đến đo thể tích, dung tích, thời gian. | bài toán, bài toán có lời văn, diện tích, giải bài toán, thể tích
+5 TH_05_HH_DL_BAITOAN_CHUYENDONG | Giải quyết được một số vấn đề gắn với việc giải các bài toán liên quan đến chuyển động đều (tìm vận tốc, quãng đường, thời gian của một chuyển động đề | bài toán, bài toán có lời văn, giải bài toán
+5 TH_05_TK_XS_TKE_THUTHAP_L5 | Thực hiện được việc thu thập, phân loại, so sánh, sắp xếp số liệu thống kê theo các tiêu chí cho trước. | số liệu, thống kê
+5 TH_05_TK_XS_BDQUAT_DOC | Đọc và mô tả được các số liệu ở dạng biểu đồ hình quạt tròn. | biểu đồ hình quạt tròn, quạt tròn
+5 TH_05_TK_XS_BDQUAT_SAPXEP | Sắp xếp được số liệu vào biểu đồ hình quạt tròn (không yêu cầu học sinh vẽ hình). | biểu đồ hình quạt tròn, quạt tròn
+5 TH_05_TK_XS_TKE_CHONBIEUDIEN | Lựa chọn được cách biểu diễn (bằng dãy số liệu, bảng số liệu, hoặc bằng biểu đồ) các số liệu thống kê. | số liệu, thống kê
+5 TH_05_TK_XS_BDQUAT_NHANXET | Nêu được một số nhận xét đơn giản từ biểu đồ hình quạt tròn. | biểu đồ hình quạt tròn, nhân, phép nhân, quạt tròn
+5 TH_05_TK_XS_BDQUAT_QUYLUAT | Làm quen với việc phát hiện vấn đề hoặc quy luật đơn giản dựa trên quan sát các số liệu từ biểu đồ hình quạt tròn. | biểu đồ hình quạt tròn, quạt tròn
+5 TH_05_TK_XS_BDQUAT_GIAIVD | Giải quyết được những vấn đề đơn giản liên quan đến các số liệu thu được từ biểu đồ hình quạt tròn. | biểu đồ hình quạt tròn, quạt tròn
+5 TH_05_TK_XS_TKE_LIENHE | Nhận biết được mối liên hệ giữa thống kê với các kiến thức khác trong môn Toán và trong thực tiễn (ví dụ: số thập phân, tỉ số phần trăm,...). | số liệu, thống kê
+5 TH_05_TK_XS_XS_TISO | Sử dụng được tỉ số để mô tả số lần lặp lại của một khả năng xảy ra (nhiều lần) của một sự kiện trong một thí nghiệm so với tổng số lần thực hiện thí n | ngẫu nhiên, thí nghiệm, tung đồng xu, xác suất, xúc xắc

@@ -1,0 +1,75 @@
+{
+ "video_id": "TH_04_SO_PS_CONG_CUNGMAU__L1",
+ "kc": "TH_04_SO_PS_CONG_CUNGMAU",
+ "lop": 4,
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Cộng tử với tử, mẫu với mẫu",
+ "khuon": "video_loi",
+ "tieu_de": "Lỗi hay gặp: Cộng tử với tử, mẫu với mẫu",
+ "yccd": "Thực hiện được phép cộng hai phân số có cùng mẫu số.",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Cộng tử với tử, mẫu với mẫu\".",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "thay_loi",
+   "loi_doc": "Tũn tính hai phần năm cộng một phần năm: cộng tử được ba, cộng mẫu được mười. Tũn viết ba phần mười.",
+   "hinh": "Tũn viết 2/5 + 1/5 = 3/10, mũi tên cộng ở cả tử và mẫu.",
+   "chu": "2/5 + 1/5 = 3/10 ?",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 2,
+   "nhip": "kiem_hinh",
+   "loi_doc": "So trên thanh kẹo: ba phần mười còn nhỏ hơn hai phần năm lúc đầu. Ăn thêm mà phần kẹo lại ít đi, thật vô lý.",
+   "hinh": "Thanh kẹo chia 5 sáng 2 phần đặt trên thanh chia 10 sáng 3 phần: thanh dưới ngắn hơn.",
+   "chu": "Cộng thêm mà lại ít đi?",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 3,
+   "nhip": "cach_dung",
+   "loi_doc": "Mẫu số cho biết thanh kẹo chia mấy phần, không đổi khi cộng. Cộng tử số, giữ mẫu số: hai phần năm cộng một phần năm bằng ba phần năm.",
+   "hinh": "Thanh chia 5: 2 phần sáng thêm 1 phần thành 3. Thẻ 2/5 + 1/5 = 3/5.",
+   "chu": "2/5 + 1/5 = 3/5",
+   "vat": {
+    "phan": 5,
+    "to_mau": 3
+   },
+   "lang_s": 0
+  },
+  {
+   "id": 4,
+   "nhip": "cau_hoi",
+   "loi_doc": "Nhớ nhé: cộng tử, giữ mẫu. Đố con: ba phần tám cộng bốn phần tám bằng bao nhiêu?",
+   "hinh": "Thẻ 3/8 + 4/8 = ?. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Cộng tử, giữ mẫu",
+   "vat": {},
+   "lang_s": 3
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Ba phần tám cộng bốn phần tám bằng bao nhiêu?",
+  "lang_s": 3,
+  "dap_an": "7/8",
+  "giai": "Bảy phần tám. Cộng tử số: ba cộng bốn bằng bảy. Mẫu số tám giữ nguyên vì chiếc bánh vẫn chia tám phần.",
+  "phuong_an": [
+   {
+    "text": "7/8",
+    "ma_loi": null
+   },
+   {
+    "text": "7/16",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Cộng tử, giữ mẫu"
+}

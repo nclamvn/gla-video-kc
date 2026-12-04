@@ -1,0 +1,131 @@
+4.S.DEMVIET_TRIEU | 3.S.DEMVIET_100K | Đọc sai lớp triệu, lớp nghìn ; Bỏ chữ số 0 ở giữa khi viết
+4.S.CAUTAO_TP_GIATRI | 4.S.DEMVIET_TRIEU, 3.S.CAUTAO_TP | Nhầm giá trị của chữ số với chính chữ số (chữ số 5 trong 3 500 có giá trị 5) ; Đếm sai hàng
+4.S.SO_CHANLE | 2.S.BANGCHIA_2 | Xét chữ số đầu thay vì chữ số tận cùng ; Không coi 0 là số chẵn
+4.S.DAY_STN | 4.S.SO_CHANLE | Cho rằng dãy số tự nhiên bắt đầu từ 1 ; Cho rằng có số tự nhiên lớn nhất
+4.S.SOSANH_TRIEU | 4.S.CAUTAO_TP_GIATRI, 3.S.SOSANH100K | So sánh từ hàng đơn vị ; Không đếm số chữ số trước khi so sánh
+4.S.SAPXEP_TRIEU | 4.S.SOSANH_TRIEU | Sắp ngược chiều yêu cầu ; Bỏ sót hoặc lặp số
+4.S.LAMTRON_L4 | 3.S.LAMTRON_L3, 4.S.CAUTAO_TP_GIATRI | Làm tròn sai hàng ; Chữ số 5 thì làm tròn xuống
+4.S.TINHCHAT_CONG_GH_KH | 3.S.TINHCHAT_CONGTRU | Áp tính chất giao hoán cho phép trừ ; Nhóm các số không tạo ra số tròn
+4.S.TRUNGBINH_CONG | 4.S.CONG_NHIEU_CS, 3.S.CHIA1CS | Cộng xong quên chia ; Chia cho sai số các số hạng
+4.S.NHAN2CS | 3.S.NHAN1CS | Viết tích riêng thứ hai không lùi sang trái một cột ; Quên cộng các tích riêng
+4.S.CHIA2CS | 4.S.NHAN2CS, 3.S.CHIA1CS | Ước lượng thương sai rồi không thử lại ; Bỏ chữ số 0 trong thương
+4.S.NHAN_10_100_1K | 3.S.NHAN1CS | Thêm sai số chữ số 0
+4.S.CHIA_10_100_1K | 4.S.NHAN_10_100_1K | Bớt sai số chữ số 0
+4.S.TINHCHAT_NHAN_GH_KH | 3.S.TINHCHAT_NHANCHIA | Áp tính chất giao hoán cho phép chia ; Nhóm các thừa số không tạo ra số tròn
+4.S.TINH_HOPLI | 4.S.TINHCHAT_CONG_GH_KH, 4.S.TINHCHAT_NHAN_GH_KH | Đổi chỗ cả số trừ, số chia ; Nhóm số nhưng không tính nhanh hơn
+4.S.UOCLUONG_TINH | 4.S.LAMTRON_L4 | Làm tròn quá xa nên kết quả ước lượng lệch nhiều
+4.S.BTCHU_TINH | 3.S.BTSO_KOTH_NGOAC | Hiểu 3 × a là ghép chữ số (a = 5 thì 3 × a = 35) ; Thay số đúng nhưng tính sai thứ tự
+4.S.PHAN_PHOI_NHAN_CONG | 4.S.TINHCHAT_NHAN_GH_KH | Chỉ nhân với số hạng đầu: 3 × (4 + 5) = 12 + 5
+4.S.BAITOAN_TBC | 4.S.TRUNGBINH_CONG | Cộng xong quên chia ; Chia cho sai số lượng
+4.S.BAITOAN_TONG_HIEU | 3.S.BAITOAN_2BUOC | Lấy tổng chia 2 rồi dừng ; Tìm số lớn bằng cách trừ hiệu thay vì cộng hiệu
+4.S.BAITOAN_RUTVEDONVI | 3.S.BAITOAN_2BUOC, 3.S.CHIA1CS | Bỏ bước tìm giá trị một đơn vị ; Nhân thay vì chia ở bước rút về đơn vị
+4.S.CONG_NHIEU_CS | 3.S.CONG_5CS | Đặt tính lệch hàng ; Quên nhớ khi có ba lượt nhớ
+4.S.TRU_NHIEU_CS | 3.S.TRU_5CS | Mượn qua chữ số 0 sai ; Lấy chữ số lớn trừ chữ số bé
+4.S.PS_KHAINIEM | 3.S.PS_1_PHAN_N | Nhầm tử số với mẫu số ; Chia hình không đều vẫn viết phân số
+4.S.PS_DOCVIET | 4.S.PS_KHAINIEM | Đọc 3/5 thành "năm phần ba" ; Viết ngược tử và mẫu
+4.S.PS_TINHCHAT | 4.S.PS_KHAINIEM, 3.S.BANGNHAN_9 | Nhân tử mà không nhân mẫu ; Cộng cùng một số vào tử và mẫu
+4.S.PS_RUTGON_L4 | 4.S.PS_TINHCHAT | Chia tử và mẫu cho hai số khác nhau ; Dừng khi chưa tối giản
+4.S.PS_QUYDONG_L4 | 4.S.PS_TINHCHAT | Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số ; Nhân tử với số khác số đã nhân mẫu
+4.S.BAITOAN_PS | 4.S.PS_CONG_KHACMAU, 4.S.PS_NHAN | Tìm phân số của một số bằng phép chia ; Cộng phân số với số tự nhiên bằng cách cộng vào tử và mẫu
+4.S.PS_CONG_CUNGMAU | 4.S.PS_KHAINIEM | Cộng tử với tử, mẫu với mẫu
+4.S.PS_TRU_CUNGMAU | 4.S.PS_KHAINIEM | Trừ cả mẫu số với nhau
+4.S.PS_CONG_KHACMAU | 4.S.PS_QUYDONG_L4, 4.S.PS_CONG_CUNGMAU | Cộng tử với tử, mẫu với mẫu ; Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số
+4.S.PS_TRU_KHACMAU | 4.S.PS_QUYDONG_L4, 4.S.PS_TRU_CUNGMAU | Trừ tử với tử, mẫu với mẫu ; Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số
+4.S.PS_SOSANH_CUNGMAU | 4.S.PS_KHAINIEM | Nhìn mẫu số thay vì tử số
+4.S.PS_SOSANH_KHACMAU | 4.S.PS_QUYDONG_L4, 4.S.PS_SOSANH_CUNGMAU | Cho phân số có mẫu lớn hơn là lớn hơn ; So sánh tử số khi chưa quy đồng
+4.S.PS_MIN_MAX_CUNGMAU | 4.S.PS_SOSANH_CUNGMAU | Chọn theo mẫu số
+4.S.PS_MIN_MAX_KHACMAU | 4.S.PS_SOSANH_KHACMAU | Chọn theo tử số khi chưa quy đồng
+4.S.PS_NHAN | 4.S.PS_KHAINIEM | Quy đồng rồi nhân tử, giữ nguyên mẫu ; Nhân chéo tử với mẫu
+4.S.PS_CHIA | 4.S.PS_NHAN | Đảo ngược phân số bị chia thay vì phân số chia ; Quên đảo ngược, nhân thẳng
+4.H.DL_GOC_NHON_TU_BET | 3.H.DL_GOC_VUONG | Cho góc có cạnh dài hơn là góc lớn hơn ; Không coi góc bẹt là một góc
+4.H.DL_VE_LAPGHEP_L4 | 4.H.DL_THUOC_DOGOC, 3.H.DL_VE_HV_HCN_LUOI | Ghép hình chồng mép hoặc để hở ; Đo vẽ lệch đơn vị
+4.H.DL_BAITOAN_HH_L4 | 4.H.DL_VE_LAPGHEP_L4 | Nhận dạng hình theo dáng thay vì theo đặc điểm cạnh và góc
+4.H.DL_KL_YEN_TA_TAN | 3.H.DL_KL_GAM | Đổi 1 tạ = 10 kg ; Đổi 1 tấn = 100 kg
+4.H.DL_DT_DM2_M2_MM2 | 3.H.DL_DT_CM2_DONVI | Đổi 1 dm² = 10 cm²
+4.H.DL_TG_GIAY_THEKI | 3.H.DL_DOIDONVI_TG_L3 | Cho năm 2026 thuộc thế kỉ XX ; Đổi 1 phút = 100 giây
+4.H.DL_DOGOC_DO | 4.H.DL_GOC_NHON_TU_BET | Cho số đo góc phụ thuộc độ dài cạnh
+4.H.DL_DUNGCU_L4 | 3.H.DL_DUNGCU_L3 | Đọc sai vạch chia khi mỗi vạch không là 1 đơn vị
+4.H.DL_THUOC_DOGOC | 4.H.DL_DOGOC_DO | Đọc nhầm vòng số (60° thành 120°) ; Không đặt tâm thước trùng đỉnh góc
+4.H.DL_DOIDONVI_DODAI_L4 | 3.H.DL_DOIDONVI_DODAI_L3 | Đổi sai số chữ số 0 ; Đổi sai chiều, nhân thay vì chia
+4.H.DL_DOIDONVI_DT_L4 | 4.H.DL_DT_DM2_M2_MM2 | Đổi diện tích như độ dài (gấp 10 thay vì gấp 100)
+4.H.DL_DOIDONVI_KL_L4 | 4.H.DL_KL_YEN_TA_TAN | Đổi sai bậc giữa yến, tạ, tấn
+4.H.DL_DOIDONVI_DUNGTICH_L4 | 3.H.DL_DOIDONVI_DUNGTICH_L3 | Cộng l với ml mà không đổi
+4.H.DL_DOIDONVI_TG_L4 | 4.H.DL_TG_GIAY_THEKI | Đổi giờ, phút, giây theo hệ 10
+4.H.DL_DOIDONVI_TIEN_L4 | 3.H.DL_DOIDONVI_TIEN_L3 | Tính tiền trả lại sai ; Quên đơn vị đồng
+4.H.DL_UOCLUONG_L4 | 4.H.DL_DOIDONVI_DODAI_L4 | Chọn sai đơn vị nên ước lượng xa thực tế
+4.H.DL_BAITOAN_DOLUONG_L4 | 4.H.DL_DOIDONVI_DT_L4, 4.H.DL_DOIDONVI_KL_L4 | Không đổi về cùng đơn vị trước khi tính ; Quên đơn vị trong đáp số
+4.H.DL_VUONGGOC | 3.H.DL_GOC_VUONG | Cho hai đường cắt nhau là vuông góc ; Không nhận khi hình xoay nghiêng
+4.H.DL_SONGSONG | 4.H.DL_VUONGGOC | Cho hai đoạn ngắn không cắt nhau là song song ; Nhầm song song với vuông góc
+4.H.DL_VE_VUONGGOC | 4.H.DL_VUONGGOC, 3.H.DL_EKE_COMPA | Đặt êke lệch đường thẳng cho trước
+4.H.DL_VE_SONGSONG | 4.H.DL_SONGSONG, 4.H.DL_VE_VUONGGOC | Vẽ bằng mắt, không dùng êke
+4.H.DL_HINHBINHHANH | 4.H.DL_SONGSONG | Không coi hình chữ nhật là hình bình hành ; Nhận hình theo dáng nghiêng
+4.H.DL_HINHTHOI | 4.H.DL_HINHBINHHANH | Không coi hình vuông là hình thoi ; Nhầm hình thoi với hình bình hành
+4.T.XS_DAYSL_NHANBIET | 3.T.XS_TKE_THUTHAP_L3 | Bỏ sót số liệu trong dãy
+4.T.XS_DAYSL_SAPXEP | 4.T.XS_DAYSL_NHANBIET | Sắp theo sai tiêu chí ; Sắp ngược chiều
+4.T.XS_BDCOT_DOC | 3.T.XS_BANGSL_DOC | Đọc chiều cao cột sai khi mỗi vạch không là 1 đơn vị
+4.T.XS_BDCOT_SAPXEP | 4.T.XS_BDCOT_DOC | Gán số liệu nhầm cột
+4.T.XS_BDCOT_NHANXET | 4.T.XS_BDCOT_DOC | Nhận xét không dựa vào số liệu
+4.T.XS_BDCOT_TRUNGBINH | 4.T.XS_BDCOT_DOC, 4.S.TRUNGBINH_CONG | Cộng xong quên chia cho số cột
+4.T.XS_BDCOT_QUYLUAT | 4.T.XS_BDCOT_NHANXET | Kết luận quy luật từ một cột
+4.T.XS_BDCOT_GIAIVD | 4.T.XS_BDCOT_NHANXET | Lấy số liệu ở sai cột
+4.T.XS_XS_KIEMDEM | 3.T.XS_XS_TUNGTHINGHIEM | Ghi sót hoặc ghi trùng lần xảy ra
+4.S.BAITOAN_3BUOCTINH | 3.S.BAITOAN_2BUOC | Dừng ở kết quả trung gian ; Chọn phép tính theo từ khoá
+4.H.DL_TINHTOAN_TIEN_L4 | 4.H.DL_DOIDONVI_TIEN_L4 | Tính tiền trả lại sai ; Quên đơn vị đồng
+5.S.STN_ONTAP_DOCVIET | 4.S.SOSANH_TRIEU | Đọc sai lớp triệu, lớp nghìn ; So sánh từ hàng đơn vị
+5.S.STN_ONTAP_4PHEPTINH | 4.S.NHAN2CS, 4.S.CHIA2CS | Tính từ trái sang phải bất kể nhân chia ; Bỏ chữ số 0 trong thương
+5.S.STN_ONTAP_UOCLUONG | 4.S.UOCLUONG_TINH | Làm tròn sai hàng
+5.S.BAITOAN_4BUOC | 4.S.BAITOAN_3BUOCTINH | Dừng ở kết quả trung gian ; Làm các bước sai thứ tự
+5.S.PS_ONTAP_RUTGON | 4.S.PS_RUTGON_L4 | Dừng khi chưa tối giản ; Chia tử và mẫu cho hai số khác nhau
+5.S.PS_ONTAP_QUYDONG_SS | 4.S.PS_QUYDONG_L4, 4.S.PS_SOSANH_KHACMAU | Cho phân số có mẫu lớn hơn là lớn hơn ; Quy đồng giữ nguyên tử
+5.S.PS_CONGTRU_TICH_MS | 5.S.PS_ONTAP_QUYDONG_SS | Nhân hai mẫu nhưng giữ nguyên tử ; Cộng tử với tử, mẫu với mẫu
+5.S.PS_THAPPHAN | 4.S.PS_TINHCHAT | Không nhận 25/100 là phân số thập phân ; Viết hỗn số sai phần nguyên
+5.S.BAITOAN_PS_L5 | 5.S.PS_NHAN_L5 | Tìm phân số của một số bằng phép chia
+5.S.PS_CONG_L5 | 4.S.PS_CONG_KHACMAU | Cộng tử với tử, mẫu với mẫu
+5.S.PS_TRU_L5 | 4.S.PS_TRU_KHACMAU | Trừ tử với tử, mẫu với mẫu
+5.S.PS_NHAN_L5 | 4.S.PS_NHAN | Quy đồng rồi nhân tử, giữ nguyên mẫu
+5.S.PS_CHIA_L5 | 4.S.PS_CHIA | Đảo ngược nhầm phân số bị chia
+5.S.STP_DOCVIET | 5.S.PS_THAPPHAN | Đọc 3,05 thành "ba phẩy năm" ; Viết "hai phẩy không bảy" thành 2,7
+5.S.STP_CAUTAO | 5.S.STP_DOCVIET | Gọi hàng phần mười là hàng chục ; Cho chữ số càng xa dấu phẩy càng lớn
+5.S.STP_DOLUONG | 5.S.STP_CAUTAO, 4.H.DL_DOIDONVI_DODAI_L4 | Viết 2 m 5 cm thành 2,5 m
+5.S.STP_SOSANH | 5.S.STP_CAUTAO | Cho số nhiều chữ số thập phân hơn là lớn hơn (2,15 > 2,5) ; So sánh phần thập phân như số tự nhiên
+5.S.STP_SAPXEP | 5.S.STP_SOSANH | Sắp theo độ dài phần thập phân
+5.S.STP_LAMTRON | 5.S.STP_CAUTAO, 4.S.LAMTRON_L4 | Làm tròn sai hàng ; Chữ số 5 thì làm tròn xuống
+5.S.STP_NHAN | 5.S.STP_CAUTAO, 4.S.NHAN2CS | Đặt dấu phẩy theo một thừa số, không đếm tổng chữ số thập phân ; Thẳng hàng dấu phẩy như phép cộng
+5.S.STP_CHIA | 5.S.STP_NHAN, 4.S.CHIA2CS | Dời dấu phẩy ở số chia mà quên dời ở số bị chia ; Đặt dấu phẩy sai trong thương
+5.S.STP_TINHCHAT | 5.S.STP_NHAN, 4.S.TINH_HOPLI | Áp tính chất giao hoán cho phép trừ, phép chia
+5.S.STP_NHAMNHAN_10 | 5.S.STP_CAUTAO, 4.S.NHAN_10_100_1K | Thêm chữ số 0 vào cuối thay vì dời dấu phẩy ; Dời dấu phẩy sai chiều
+5.S.STP_NHAMCHIA_10 | 5.S.STP_NHAMNHAN_10 | Dời dấu phẩy sai chiều ; Dời sai số chữ số
+5.S.BAITOAN_STP | 5.S.STP_CONG, 5.S.STP_NHAN | Đặt dấu phẩy sai trong đáp số ; Quên đơn vị
+5.S.STP_CONG | 5.S.STP_CAUTAO | Đặt tính thẳng lề phải thay vì thẳng dấu phẩy
+5.S.STP_TRU | 5.S.STP_CAUTAO | Không viết thêm chữ số 0 khi phần thập phân ngắn hơn ; Đặt tính lệch dấu phẩy
+5.S.TS_PHANTRAM_KHAINIEM | 5.S.PS_THAPPHAN | Viết tỉ số ngược thứ tự ; Đổi 1/4 thành 4%
+5.S.BAITOAN_TONG_HIEU_TI | 5.S.TS_PHANTRAM_KHAINIEM, 4.S.BAITOAN_TONG_HIEU | Lấy tổng chia cho tỉ số ; Quên cộng số phần
+5.S.TI_LE_BANDO | 5.S.TS_PHANTRAM_KHAINIEM, 4.H.DL_DOIDONVI_DODAI_L4 | Chia thay vì nhân với tỉ lệ ; Quên đổi đơn vị
+5.S.MTCT | 5.S.STN_ONTAP_4PHEPTINH | Bấm phím sai thứ tự ; Không kiểm tra lại bằng ước lượng
+5.H.DL_HINHTHANG_TRON_TG | 4.H.DL_SONGSONG, 3.H.DL_HCN_HV_TRON_YEUTO | Không nhận hình thang khi xoay nghiêng ; Nhầm tam giác tù với tam giác nhọn
+5.H.DL_HINHKHAITRIEN | 3.H.DL_KHOI_YEUTO | Chọn hình khai triển có hai mặt chồng lên nhau
+5.H.DL_VE_THANG_BHANH_THOI | 5.H.DL_HINHTHANG_TRON_TG, 4.H.DL_HINHTHOI | Vẽ cạnh đối không song song
+5.H.DL_VE_DUONGCAO_TG | 5.H.DL_HINHTHANG_TRON_TG, 4.H.DL_VE_VUONGGOC | Vẽ đường cao không vuông góc với đáy ; Không kéo dài đáy khi đường cao nằm ngoài
+5.H.DL_VE_DUONGTRON_BK | 3.H.DL_EKE_COMPA | Mở compa bằng đường kính thay vì bán kính
+5.H.DL_BAITOAN_HH_L5 | 5.H.DL_VE_THANG_BHANH_THOI | Nhận dạng hình theo dáng thay vì theo đặc điểm
+5.H.DL_DT_KM2_HA | 4.H.DL_DT_DM2_M2_MM2 | Đổi 1 ha = 1000 m² ; Đổi 1 km² = 1000 m²
+5.H.DL_THETICH_KHAINIEM | 3.H.DL_DIENTICH_CM2 | Nhầm thể tích với diện tích ; Cho vật cao hơn là có thể tích lớn hơn
+5.H.DL_TV_CM3_DM3_M3 | 5.H.DL_THETICH_KHAINIEM | Đổi 1 dm³ = 10 cm³
+5.H.DL_VANTOC_KMH_MS | 4.H.DL_DOIDONVI_TG_L4 | Lấy thời gian chia quãng đường ; Nhầm km/giờ với km
+5.H.DL_DUNGCU_L5 | 4.H.DL_DUNGCU_L4 | Đọc sai vạch chia
+5.H.DL_DOIDONVI_TV_TG | 5.H.DL_TV_CM3_DM3_M3 | Đổi thể tích gấp 10 thay vì gấp 1000
+5.H.DL_DT_TAMGIAC_THANG | 5.H.DL_VE_DUONGCAO_TG, 3.H.DL_DIENTICH_HCN_HV | Quên chia 2 ; Dùng cạnh bên thay cho chiều cao
+5.H.DL_CHUVI_DT_TRON | 5.H.DL_HINHTHANG_TRON_TG, 5.S.STP_NHAN | Nhầm bán kính với đường kính ; Lẫn công thức chu vi và diện tích
+5.H.DL_DT_TV_HOPCN_LP | 5.H.DL_TV_CM3_DM3_M3, 5.H.DL_HINHKHAITRIEN | Tính diện tích toàn phần chỉ với 4 mặt ; Nhầm đơn vị m² với m³
+5.H.DL_UOCLUONG_TV | 5.H.DL_TV_CM3_DM3_M3 | Chọn sai đơn vị nên ước lượng xa thực tế
+5.H.DL_BAITOAN_TV_TG_DT | 5.H.DL_DOIDONVI_TV_TG, 5.H.DL_DT_TV_HOPCN_LP | Không đổi về cùng đơn vị trước khi tính
+5.H.DL_BAITOAN_CHUYENDONG | 5.H.DL_VANTOC_KMH_MS | Không đổi giờ phút ra giờ ; Cộng vận tốc khi hai vật đi cùng chiều
+5.T.XS_TKE_THUTHAP_L5 | 4.T.XS_DAYSL_SAPXEP | Phân loại trùng nhóm ; Ghi sót số liệu
+5.T.XS_BDQUAT_DOC | 5.S.TS_PHANTRAM_KHAINIEM | Đọc theo cảm giác to nhỏ thay vì số phần trăm ; Không kiểm tổng 100%
+5.T.XS_BDQUAT_SAPXEP | 5.T.XS_BDQUAT_DOC | Gán số liệu nhầm phần
+5.T.XS_TKE_CHONBIEUDIEN | 4.T.XS_BDCOT_DOC, 5.T.XS_BDQUAT_DOC | Dùng biểu đồ quạt cho số liệu theo thời gian
+5.T.XS_BDQUAT_NHANXET | 5.T.XS_BDQUAT_DOC | Nhận xét không dựa vào số liệu
+5.T.XS_BDQUAT_QUYLUAT | 5.T.XS_BDQUAT_NHANXET | Kết luận quy luật từ một phần
+5.T.XS_BDQUAT_GIAIVD | 5.T.XS_BDQUAT_NHANXET | Tính số lượng từ phần trăm sai
+5.T.XS_TKE_LIENHE | 5.T.XS_TKE_CHONBIEUDIEN | Không nhận ra số liệu đã học ở môn khác
+5.T.XS_XS_TISO | 4.T.XS_XS_KIEMDEM, 5.S.TS_PHANTRAM_KHAINIEM | Viết tỉ số ngược (tổng số lần trên số lần xảy ra)

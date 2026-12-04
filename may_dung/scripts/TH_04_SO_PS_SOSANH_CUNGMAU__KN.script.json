@@ -1,0 +1,300 @@
+{
+ "video_id": "TH_04_SO_PS_SOSANH_CUNGMAU__KN",
+ "kc": "TH_04_SO_PS_SOSANH_CUNGMAU",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "khai_niem_so",
+ "tieu_de": "So sánh phân số cùng mẫu số",
+ "yccd": "So sánh và sắp xếp được thứ tự các phân số có cùng mẫu số.",
+ "muc_tieu": "Học sinh so sánh và sắp xếp được các phân số có cùng mẫu số bằng cách so tử số.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Hai đòn bánh tét dài như nhau, mỗi đòn cắt năm khoanh bằng nhau. Mai ăn hai khoanh đòn của mình, Tũn ăn bốn khoanh. Ai ăn nhiều hơn?",
+   "hinh": "Hai đòn bánh tét trên mâm, mỗi đòn 5 khoanh. Đĩa của Mai có 2 khoanh, đĩa của Tũn có 4 khoanh.",
+   "chu": "Mai: 2/5 · Tũn: 4/5",
+   "vat": {
+    "phan": 5,
+    "mai": 2,
+    "tun": 4
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thanh",
+     "n": 5,
+     "to": 2,
+     "o": [
+      330,
+      190,
+      1100,
+      260
+     ],
+     "luc": 0.2,
+     "luc_to": "@mai ăn hai",
+     "nhan": "Mai",
+     "nhan_trai": true
+    },
+    {
+     "loai": "thanh",
+     "n": 5,
+     "to": 4,
+     "o": [
+      330,
+      450,
+      1100,
+      260
+     ],
+     "luc": 0.4,
+     "luc_to": "@tũn ăn bốn",
+     "nhan": "Tũn",
+     "nhan_trai": true
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": "nv",
+     "co": 1.1,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "vat_that",
+   "loi_doc": "Mai ăn hai phần năm, Tũn ăn bốn phần năm. Các khoanh to bằng nhau, nên ai ăn nhiều khoanh hơn thì ăn nhiều hơn.",
+   "hinh": "Các khoanh của hai đĩa xếp thành hai hàng thẳng, khoanh nào cũng to bằng nhau. Hàng của Tũn dài hơn.",
+   "chu": "Cùng mẫu: khoanh to bằng nhau",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thanh",
+     "n": 5,
+     "to": 2,
+     "o": [
+      330,
+      190,
+      1100,
+      260
+     ],
+     "luc": 0.1,
+     "nhan": "2/5",
+     "nhan_trai": true,
+     "luc_nhan": "@hai phần năm"
+    },
+    {
+     "loai": "thanh",
+     "n": 5,
+     "to": 4,
+     "o": [
+      330,
+      450,
+      1100,
+      260
+     ],
+     "luc": 0.1,
+     "nhan": "4/5",
+     "nhan_trai": true,
+     "luc_nhan": "@bốn phần năm"
+    },
+    {
+     "loai": "chu",
+     "s": "Cùng mẫu: khoanh to bằng nhau",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@các khoanh"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.1,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "ten_ki_hieu",
+   "loi_doc": "Hai phân số cùng mẫu số năm. Ta chỉ cần so tử số: bốn lớn hơn hai, nên bốn phần năm lớn hơn hai phần năm.",
+   "hinh": "Thẻ 4/5 > 2/5, tử số 4 và 2 sáng lên, mẫu số 5 mờ đi.",
+   "chu": "4/5 > 2/5",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "4/5 > 2/5",
+     "o": "giua_t",
+     "luc": "@hai phân số",
+     "co": 150,
+     "the": true,
+     "nm": "tu",
+     "luc_nm": "@so tử số",
+     "luc_kq": "@nên bốn phần năm"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "doi_bieu_dien",
+   "loi_doc": "Xếp ba phân số một phần năm, bốn phần năm và ba phần năm từ bé đến lớn: nhìn tử số một, ba, bốn.",
+   "hinh": "Ba thẻ xáo trộn tự trượt vào hàng 1/5, 3/5, 4/5; dưới mỗi thẻ là thanh bánh tét tương ứng.",
+   "chu": "1/5 < 3/5 < 4/5",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "1/5 4/5 3/5",
+     "o": "giua_t",
+     "luc": "@xếp ba phân số",
+     "co": 130,
+     "thay": [
+      [
+       "@từ bé đến lớn",
+       "1/5 < 3/5 < 4/5"
+      ]
+     ],
+     "nm": "tu_cam",
+     "luc_nm": "@nhìn tử số"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Hai phân số cùng mẫu số: phân số nào có tử số lớn hơn thì lớn hơn.",
+   "hinh": "Thẻ tóm tắt: mẫu số giống nhau mờ đi, tử số được phóng to.",
+   "chu": "Cùng mẫu: so tử số",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "4/5 > 2/5",
+     "o": "giua_t",
+     "luc": 0.2,
+     "co": 140,
+     "nm": "tu",
+     "luc_nm": "@tử số lớn hơn"
+    },
+    {
+     "loai": "chu",
+     "s": "Cùng mẫu: so tử số",
+     "kieu": "chot",
+     "o": "duoi_cao",
+     "luc": "@tử số lớn hơn"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "like",
+     "bieu_cam": "cuoi",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: ba phần bảy và năm phần bảy, phân số nào lớn hơn?",
+   "hinh": "Hai thẻ 3/7 và 5/7 đặt hai bên cái cân. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "3/7 hay 5/7 lớn hơn?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Cùng mẫu: so tử số",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": "dau"
+    },
+    {
+     "loai": "cau_hoi",
+     "s": "3/7 5/7",
+     "chu": "Lớn hơn?",
+     "o": "hoi",
+     "luc": "@đố con"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 2
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Ba phần bảy và năm phần bảy, phân số nào lớn hơn?",
+  "lang_s": 3,
+  "dap_an": "5/7",
+  "giai": "Năm phần bảy. Hai phân số cùng mẫu số bảy nên ta so tử số: năm lớn hơn ba, vậy năm phần bảy lớn hơn.",
+  "phuong_an": [
+   {
+    "text": "5/7",
+    "ma_loi": null
+   },
+   {
+    "text": "Bằng nhau",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Cùng mẫu: so tử số"
+}

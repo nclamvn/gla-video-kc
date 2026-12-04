@@ -1,0 +1,29 @@
+TH_01_SO_CHUC_DONVI | Đếm, đọc, viết các số trong phạm vi 100 | Nhận biết được chục và đơn vị, số tròn chục. | L1:Coi một bó 10 que như một que ; L2:Nhầm số tròn chục 40 với 4
+TH_01_SO_DEMVIET_10 | Đếm, đọc, viết các số trong phạm vi 100 | Đếm, đọc, viết được các số trong phạm vi 10. | L1:Đếm lặp hoặc bỏ sót đồ vật ; L2:Viết ngược chữ số (2 và 5, 6 và 9)
+TH_01_SO_DEMVIET_20 | Đếm, đọc, viết các số trong phạm vi 100 | Đếm, đọc, viết được các số trong phạm vi 20. | L1:Viết "mười lăm" thành 105 ; L2:Viết 15 thành 51
+TH_01_SO_DEMVIET_100 | Đếm, đọc, viết các số trong phạm vi 100 | Đếm, đọc, viết được các số trong phạm vi 100. | L1:Viết theo cách đọc: "ba mươi tư" thành 304 ; L2:Đọc 55 thành "năm mươi năm"
+TH_01_SO_SOSANH_10 | So sánh các số trong phạm vi 100 | Nhận biết được cách so sánh, xếp thứ tự các số trong phạm vi 10 (ở các nhóm có không quá 4 số). | L1:So sánh theo cỡ đồ vật thay vì số lượng ; L2:Nhầm dấu > và <
+TH_01_SO_SOSANH_100 | So sánh các số trong phạm vi 100 | Nhận biết được cách so sánh, xếp thứ tự các số trong phạm vi 100 (ở các nhóm có không quá 4 số). | L1:So sánh chữ số hàng đơn vị trước (cho 29 > 31) ; L2:Nhầm dấu > và <
+TH_01_SO_CONGTRU_YNGHIA | Phép cộng, phép trừ | Nhận biết được ý nghĩa của phép cộng, phép trừ. | L1:Thấy "thêm" hay "bớt" vẫn chọn sai phép ; L2:Lấy số bé trừ số lớn (3 − 5)
+TH_01_SO_CONGTRU_2DAU | Phép cộng, phép trừ | Làm quen với việc thực hiện tính toán trong trường hợp có hai dấu phép tính cộng, trừ (theo thứ tự từ trái sang phải). | L1:Tính từ phải sang trái ; L2:Quên kết quả bước đầu, tính lại từ số đầu
+TH_01_SO_BAITOAN_YN | Giải quyết vấn đề liên quan đến cộng, trừ | Nhận biết được ý nghĩa thực tiễn của phép tính (cộng, trừ) thông qua tranh ảnh, hình vẽ hoặc tình huống thực tiễn. | L1:Thấy hai số là chọn phép cộng ; L2:Viết phép tính không khớp tranh
+TH_01_SO_BAITOANLOIVAN | Giải quyết vấn đề liên quan đến cộng, trừ | Nhận biết và viết được phép tính (cộng, trừ) phù hợp với câu trả lời của bài toán có lời văn và tính được kết quả đúng. | L1:Chọn phép tính theo từ khoá ("thêm" luôn là cộng) ; L2:Câu trả lời không đúng câu hỏi
+TH_01_SO_CONG100_KN | Phép cộng, phép trừ | Thực hiện được phép cộng (không nhớ) các số trong phạm vi 100. | L1:Đặt tính lệch hàng, cộng chục với đơn vị ; L2:Ghép sai kết quả các cột
+TH_01_SO_TRU100_KN | Phép cộng, phép trừ | Thực hiện được phép trừ (không nhớ) các số trong phạm vi 100. | L1:Đặt tính lệch hàng ; L2:Ở mỗi cột lấy số lớn trừ số bé bất kể trên dưới
+TH_01_SO_NHAMCONG10 | Tính nhẩm | Thực hiện được việc cộng nhẩm trong phạm vi 10. | L1:Đếm thêm tính cả số bắt đầu (4 + 3 = 6)
+TH_01_SO_NHAMTRU10 | Tính nhẩm | Thực hiện được việc trừ nhẩm trong phạm vi 10. | L1:Đếm lùi tính cả số bắt đầu (7 − 3 = 5)
+TH_01_SO_NHAMCONG_TRONCHUC | Tính nhẩm | Thực hiện được việc cộng nhẩm các số tròn chục. | L1:Viết thiếu chữ số 0 (30 + 20 = 5)
+TH_01_SO_NHAMTRU_TRONCHUC | Tính nhẩm | Thực hiện được việc trừ nhẩm các số tròn chục. | L1:Viết thiếu chữ số 0 (50 − 20 = 3)
+TH_01_HH_DL_VITRI_KHONGGIAN | Quan sát, nhận biết hình dạng hình phẳng và hình khối | Nhận biết được vị trí, định hướng trong không gian: trên - dưới, phải - trái, trước - sau, ở giữa. | L1:Nhầm phải trái khi nhìn người đối diện ; L2:Nhầm trước sau khi đổi hướng nhìn
+TH_01_HH_DL_HINHPHANG_COBAN | Quan sát, nhận biết hình dạng hình phẳng và hình khối | Nhận dạng được hình vuông, hình tròn, hình tam giác, hình chữ nhật thông qua việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật. | L1:Không nhận ra hình vuông khi xoay nghiêng ; L2:Gọi hình chữ nhật là hình vuông
+TH_01_HH_DL_HINHKHOI_COBAN | Quan sát, nhận biết hình dạng hình phẳng và hình khối | Nhận dạng được khối lập phương, khối hộp chữ nhật thông qua việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật. | L1:Nhầm khối lập phương với hình vuông ; L2:Nhầm khối hộp chữ nhật với khối lập phương
+TH_01_HH_DL_LAPGHEP | Thực hành lắp ghép, xếp hình | Nhận biết và thực hiện được việc lắp ghép, xếp hình gắn với sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật. | L1:Ghép chồng hình hoặc để hở ; L2:Không xoay hình cho vừa chỗ
+TH_01_HH_DL_DAINGAN | Biểu tượng đại lượng và đơn vị đo | Nhận biết được về 'dài hơn', 'ngắn hơn'. | L1:So sánh mà không đặt hai vật thẳng một đầu ; L2:Cho vật to hơn là dài hơn
+TH_01_HH_DL_DODAI_CM | Biểu tượng đại lượng và đơn vị đo | Nhận biết được đơn vị đo độ dài: cm (xăng-ti-mét); đọc và viết được số đo độ dài trong phạm vi 100cm. | L1:Viết số đo thiếu đơn vị cm
+TH_01_HH_DL_TUANLE | Biểu tượng đại lượng và đơn vị đo | Nhận biết được mỗi tuần lễ có 7 ngày và tên gọi, thứ tự các ngày trong tuần lễ. | L1:Cho rằng tuần chỉ có các ngày đi học ; L2:Nhầm thứ tự các ngày trong tuần
+TH_01_HH_DL_GIODUNG | Biểu tượng đại lượng và đơn vị đo | Nhận biết được giờ đúng trên đồng hồ. | L1:Nhầm kim ngắn với kim dài ; L2:Đọc theo kim phút
+TH_01_HH_DL_DODAI_TUQUOC | Thực hành đo đại lượng | Thực hiện được việc đo và ước lượng độ dài theo đơn vị đo tự quy ước (gang tay, bước chân,...). | L1:Đặt gang tay chồng lên nhau hoặc để hở ; L2:Không đếm số lần đo
+TH_01_HH_DL_DODAI_THUOC_CM | Thực hành đo đại lượng | Thực hiện được việc đo độ dài bằng thước thẳng với đơn vị đo là cm. | L1:Đặt vật không bắt đầu từ vạch 0 ; L2:Đếm vạch thay vì đếm khoảng
+TH_01_HH_DL_DOC_GIODUNG | Thực hành đo đại lượng | Thực hiện được việc đọc giờ đúng trên đồng hồ. | L1:Đọc theo kim phút thành "12 giờ"
+TH_01_HH_DL_XEMLICH_NGAY | Thực hành đo đại lượng | Xác định được thứ, ngày trong tuần khi xem lịch (loại lịch tờ hàng ngày). | L1:Nhầm thứ với ngày (ngày 5 đọc là thứ Năm)
+TH_01_HH_DL_BAITOAN_DOLUONG | Thực hành đo đại lượng | Giải quyết được một số vấn đề thực tiễn đơn giản liên quan đến đo độ dài, đọc giờ đúng và xem lịch (loại lịch tờ hằng ngày). | L1:Chọn sai đại lượng cho tình huống ; L2:Quên đơn vị trong câu trả lời

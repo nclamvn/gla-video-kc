@@ -1,0 +1,52 @@
+{
+ "video_id": "TH_04_SO_PS_TRU_CUNGMAU__L1",
+ "kc": "TH_04_SO_PS_TRU_CUNGMAU",
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Trừ cả mẫu số với nhau",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Trừ cả mẫu số với nhau\".",
+ "thoi_luong_s": 0,
+ "mo_khi": "học sinh chọn phương án gắn L1 (\"Trừ cả mẫu số với nhau\")",
+ "cau_kiem_tra_lai": [
+  {
+   "hoi": "Bảy phần chín trừ bốn phần chín bằng bao nhiêu?",
+   "dap_an": "3/9",
+   "phuong_an": [
+    {
+     "text": "3/9",
+     "ma_loi": null
+    },
+    {
+     "text": "3/0",
+     "ma_loi": "L1"
+    }
+   ]
+  },
+  {
+   "hoi": "Sáu phần tám trừ một phần tám bằng bao nhiêu?",
+   "dap_an": "5/8",
+   "phuong_an": [
+    {
+     "text": "5/8",
+     "ma_loi": null
+    },
+    {
+     "text": "5/0",
+     "ma_loi": "L1"
+    }
+   ]
+  }
+ ],
+ "neu_van_sai": {
+  "mo_video": "TH_04_SO_PS_TRU_CUNGMAU__KN",
+  "sau_2_video": "báo giáo viên/phụ huynh"
+ },
+ "kc_tien_quyet": [
+  "TH_04_SO_PS_KHAINIEM"
+ ],
+ "moc": [],
+ "duyet": {
+  "tu_uyen": null,
+  "giao_vien": null
+ }
+}

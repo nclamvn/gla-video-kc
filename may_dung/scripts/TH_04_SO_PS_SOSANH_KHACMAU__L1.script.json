@@ -1,0 +1,239 @@
+{
+ "video_id": "TH_04_SO_PS_SOSANH_KHACMAU__L1",
+ "kc": "TH_04_SO_PS_SOSANH_KHACMAU",
+ "lop": 4,
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Cho phân số có mẫu lớn hơn là lớn hơn",
+ "khuon": "video_loi",
+ "tieu_de": "Lỗi hay gặp: Cho phân số có mẫu lớn hơn là lớn hơn",
+ "yccd": "So sánh và sắp xếp được thứ tự các phân số trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại.",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Cho phân số có mẫu lớn hơn là lớn hơn\".",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "thay_loi",
+   "loi_doc": "So sánh một phần hai và một phần tám, Tũn nghĩ: tám lớn hơn hai, vậy một phần tám lớn hơn.",
+   "hinh": "Tũn khoanh số 8 và số 2 ở mẫu, viết 1/8 > 1/2.",
+   "chu": "1/8 > 1/2 ?",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "1/2 và 1/8",
+     "o": [
+      250,
+      230,
+      980,
+      520
+     ],
+     "luc": 0.2,
+     "co": 125,
+     "the": true,
+     "khoanh_mau": true,
+     "luc_khoanh": "@tám lớn hơn hai",
+     "thay": [
+      [
+       "@vậy một phần tám",
+       "1/8 > 1/2 ?"
+      ]
+     ],
+     "tim": [
+      1
+     ],
+     "hoi_tim": true
+    },
+    {
+     "loai": "hoi",
+     "o": [
+      1060,
+      240,
+      200,
+      200
+     ],
+     "luc": "het",
+     "co": 0.55
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "venh",
+     "o": [
+      1320,
+      300,
+      400,
+      665
+     ],
+     "co": 1.6,
+     "luc": 0,
+     "quay": true,
+     "seed": 1,
+     "doi": [
+      [
+       "@vậy một phần tám",
+       "like",
+       "venh"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "kiem_hinh",
+   "loi_doc": "Chia hai cái bánh như nhau: một cái chia đôi, một cái chia tám. Một miếng của bánh chia tám nhỏ hơn hẳn.",
+   "hinh": "Hai bánh, mỗi bánh nhấc ra 1 miếng: miếng nửa bánh to, miếng một phần tám nhỏ xíu.",
+   "chu": "Chia càng nhiều, miếng càng nhỏ",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "banh",
+     "n": 2,
+     "to": 1,
+     "o": "trai_t",
+     "luc": "@một cái chia đôi",
+     "nhan": "1/2"
+    },
+    {
+     "loai": "banh",
+     "n": 8,
+     "to": 1,
+     "o": "phai_t",
+     "luc": "@một cái chia tám",
+     "nhan": "1/8"
+    },
+    {
+     "loai": "chu",
+     "s": "Chia càng nhiều, miếng càng nhỏ",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@nhỏ hơn hẳn"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "ngac_nhien",
+     "o": [
+      1490,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "cach_dung",
+   "loi_doc": "Quy đồng cho chắc: một phần hai bằng bốn phần tám. Bốn phần tám lớn hơn một phần tám.",
+   "hinh": "Bánh chia đôi được cắt thành 8 phần, nửa bánh thành 4 phần. Thẻ 1/2 = 4/8 > 1/8.",
+   "chu": "1/2 = 4/8 > 1/8",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "banh",
+     "n": 2,
+     "to": 1,
+     "o": "trai_t",
+     "luc": 0.1,
+     "cat": 4,
+     "luc_cat": "@một phần hai bằng"
+    },
+    {
+     "loai": "bt",
+     "s": "1/2 = 4/8",
+     "o": "phai_t",
+     "luc": "@một phần hai bằng",
+     "co": 120,
+     "nhan": "x4",
+     "luc_kq": "@bằng bốn phần tám",
+     "thay": [
+      [
+       "@bốn phần tám lớn hơn",
+       "4/8 > 1/8",
+       {
+        "dung": false,
+        "xanh": [
+         0
+        ]
+       }
+      ]
+     ],
+     "dung": true
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "cau_hoi",
+   "loi_doc": "Nhớ nhé: quy đồng rồi mới so. Đố con: ba phần tư và năm phần tám, phân số nào lớn hơn?",
+   "hinh": "Hai thẻ 3/4 và 5/8. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Quy đồng rồi mới so",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Quy đồng rồi mới so",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": "dau"
+    },
+    {
+     "loai": "cau_hoi",
+     "s": "3/4 5/8",
+     "chu": "Lớn hơn?",
+     "o": "hoi",
+     "luc": "@đố con"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 2
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Ba phần tư và năm phần tám, phân số nào lớn hơn?",
+  "lang_s": 3,
+  "dap_an": "3/4",
+  "giai": "Ba phần tư. Quy đồng: ba phần tư bằng sáu phần tám, lớn hơn năm phần tám.",
+  "phuong_an": [
+   {
+    "text": "3/4",
+    "ma_loi": null
+   },
+   {
+    "text": "5/8",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Quy đồng rồi mới so"
+}

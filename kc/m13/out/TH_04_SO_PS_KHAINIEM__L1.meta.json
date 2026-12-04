@@ -1,0 +1,52 @@
+{
+ "video_id": "TH_04_SO_PS_KHAINIEM__L1",
+ "kc": "TH_04_SO_PS_KHAINIEM",
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Nhầm tử số với mẫu số",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Nhầm tử số với mẫu số\".",
+ "thoi_luong_s": 0,
+ "mo_khi": "học sinh chọn phương án gắn L1 (\"Nhầm tử số với mẫu số\")",
+ "cau_kiem_tra_lai": [
+  {
+   "hoi": "Thanh kẹo chia năm phần bằng nhau, Mai ăn ba phần. Viết phân số chỉ phần Mai ăn.",
+   "dap_an": "3/5",
+   "phuong_an": [
+    {
+     "text": "3/5",
+     "ma_loi": null
+    },
+    {
+     "text": "5/3",
+     "ma_loi": "L1"
+    }
+   ]
+  },
+  {
+   "hoi": "Mảnh vườn chia bảy luống bằng nhau, bà trồng hoa ở hai luống. Phần trồng hoa là phân số nào?",
+   "dap_an": "2/7",
+   "phuong_an": [
+    {
+     "text": "2/7",
+     "ma_loi": null
+    },
+    {
+     "text": "7/2",
+     "ma_loi": "L1"
+    }
+   ]
+  }
+ ],
+ "neu_van_sai": {
+  "mo_video": "TH_04_SO_PS_KHAINIEM__KN",
+  "sau_2_video": "báo giáo viên/phụ huynh"
+ },
+ "kc_tien_quyet": [
+  "TH_03_SO_PS_1_PHAN_N"
+ ],
+ "moc": [],
+ "duyet": {
+  "tu_uyen": null,
+  "giao_vien": null
+ }
+}

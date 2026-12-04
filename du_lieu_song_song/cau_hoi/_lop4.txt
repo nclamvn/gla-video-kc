@@ -1,0 +1,73 @@
+TH_04_SO_DEMVIET_TRIEU | Số và cấu tạo thập phân của một số | Đọc, viết được các số có nhiều chữ số (đến lớp triệu). | L1:Đọc sai lớp triệu, lớp nghìn ; L2:Bỏ chữ số 0 ở giữa khi viết
+TH_04_SO_CAUTAO_TP_GIATRI | Số và cấu tạo thập phân của một số | Nhận biết được cấu tạo thập phân của một số và giá trị theo vị trí của từng chữ số trong mỗi số. | L1:Nhầm giá trị của chữ số với chính chữ số (chữ số 5 trong 3 500 có giá trị 5) ; L2:Đếm sai hàng
+TH_04_SO_SO_CHANLE | Số và cấu tạo thập phân của một số | Nhận biết được số chẵn, số lẻ. | L1:Xét chữ số đầu thay vì chữ số tận cùng ; L2:Không coi 0 là số chẵn
+TH_04_SO_DAY_STN | Số và cấu tạo thập phân của một số | Làm quen với dãy số tự nhiên và đặc điểm. | L1:Cho rằng dãy số tự nhiên bắt đầu từ 1 ; L2:Cho rằng có số tự nhiên lớn nhất
+TH_04_SO_SOSANH_TRIEU | So sánh các số | Nhận biết được cách so sánh hai số trong phạm vi lớp triệu. | L1:So sánh từ hàng đơn vị ; L2:Không đếm số chữ số trước khi so sánh
+TH_04_SO_SAPXEP_TRIEU | So sánh các số | Thực hiện được việc sắp xếp các số theo thứ tự (từ bé đến lớn hoặc ngược lại) trong một nhóm có không quá 4 số (trong phạm vi lớp triệu). | L1:Sắp ngược chiều yêu cầu ; L2:Bỏ sót hoặc lặp số
+TH_04_SO_LAMTRON_L4 | Làm tròn số | Làm tròn được số đến tròn chục, tròn trăm, tròn nghìn, tròn mười nghìn, tròn trăm nghìn (ví dụ: làm tròn số 12 345 đến hàng trăm thì được số 12 300). | L1:Làm tròn sai hàng ; L2:Chữ số 5 thì làm tròn xuống
+TH_04_SO_TINHCHAT_CONG_GH_KH | Phép cộng, phép trừ | Vận dụng được tính chất giao hoán, tính chất kết hợp của phép cộng và quan hệ giữa phép cộng và phép trừ trong thực hành tính toán. | L1:Áp tính chất giao hoán cho phép trừ ; L2:Nhóm các số không tạo ra số tròn
+TH_04_SO_TRUNGBINH_CONG | Phép nhân, phép chia | Tính được số trung bình cộng của hai hay nhiều số. | L1:Cộng xong quên chia ; L2:Chia cho sai số các số hạng
+TH_04_SO_NHAN2CS | Phép nhân, phép chia | Thực hiện được phép nhân với các số có không quá hai chữ số. | L1:Viết tích riêng thứ hai không lùi sang trái một cột ; L2:Quên cộng các tích riêng
+TH_04_SO_CHIA2CS | Phép nhân, phép chia | Thực hiện được phép chia cho số có không quá hai chữ số. | L1:Ước lượng thương sai rồi không thử lại ; L2:Bỏ chữ số 0 trong thương
+TH_04_SO_NHAN_10_100_1K | Phép nhân, phép chia | Thực hiện được phép nhân với 10; 100; 1000;... | L1:Thêm sai số chữ số 0
+TH_04_SO_CHIA_10_100_1K | Phép nhân, phép chia | Thực hiện được phép chia cho 10; 100; 1000;... | L1:Bớt sai số chữ số 0
+TH_04_SO_TINHCHAT_NHAN_GH_KH | Phép nhân, phép chia | Vận dụng được tính chất giao hoán, tính chất kết hợp của phép nhân và mối quan hệ giữa phép nhân với phép chia trong thực hành tính toán. | L1:Áp tính chất giao hoán cho phép chia ; L2:Nhóm các thừa số không tạo ra số tròn
+TH_04_SO_TINH_HOPLI | Tính nhẩm | Vận dụng được tính chất của phép tính để tính nhẩm và tính bằng cách thuận tiện nhất. | L1:Đổi chỗ cả số trừ, số chia ; L2:Nhóm số nhưng không tính nhanh hơn
+TH_04_SO_UOCLUONG_TINH | Tính nhẩm | Ước lượng được trong những tính toán đơn giản (ví dụ: chia 572 cho 21 thì được thương không thể là 30). | L1:Làm tròn quá xa nên kết quả ước lượng lệch nhiều
+TH_04_SO_BTCHU_TINH | Biểu thức số và biểu thức chữ | Làm quen với biểu thức chứa một, hai, ba chữ và tính được giá trị của biểu thức chứa một, hai, hoặc ba chữ (trường hợp đơn giản). | L1:Hiểu 3 × a là ghép chữ số (a = 5 thì 3 × a = 35) ; L2:Thay số đúng nhưng tính sai thứ tự
+TH_04_SO_PHAN_PHOI_NHAN_CONG | Biểu thức số và biểu thức chữ | Vận dụng được tính chất phân phối của phép nhân đối với phép cộng trong tính giá trị của biểu thức. | L1:Chỉ nhân với số hạng đầu: 3 × (4 + 5) = 12 + 5
+TH_04_SO_BAITOAN_TBC | Giải quyết vấn đề | Giải quyết được bài toán có đến hai hoặc ba bước tính liên quan đến tìm số trung bình cộng của hai số. | L1:Cộng xong quên chia ; L2:Chia cho sai số lượng
+TH_04_SO_BAITOAN_TONG_HIEU | Giải quyết vấn đề | Giải quyết được bài toán có đến hai hoặc ba bước tính liên quan đến tìm hai số khi biết tổng và hiệu của hai số đó. | L1:Lấy tổng chia 2 rồi dừng ; L2:Tìm số lớn bằng cách trừ hiệu thay vì cộng hiệu
+TH_04_SO_BAITOAN_RUTVEDONVI | Giải quyết vấn đề | Giải quyết được bài toán có đến hai hoặc ba bước tính liên quan đến rút về đơn vị. | L1:Bỏ bước tìm giá trị một đơn vị ; L2:Nhân thay vì chia ở bước rút về đơn vị
+TH_04_SO_CONG_NHIEU_CS | Phép cộng, phép trừ | Thực hiện được phép cộng các số tự nhiên có nhiều chữ số (có nhớ không quá ba lượt và không liên tiếp). | L1:Đặt tính lệch hàng ; L2:Quên nhớ khi có ba lượt nhớ
+TH_04_SO_TRU_NHIEU_CS | Phép cộng, phép trừ | Thực hiện được phép trừ các số tự nhiên có nhiều chữ số (có nhớ không quá ba lượt và không liên tiếp). | L1:Mượn qua chữ số 0 sai ; L2:Lấy chữ số lớn trừ chữ số bé
+TH_04_SO_PS_KHAINIEM | Khái niệm ban đầu về phân số | Nhận biết được khái niệm ban đầu về phân số, tử số, mẫu số. | L1:Nhầm tử số với mẫu số ; L2:Chia hình không đều vẫn viết phân số
+TH_04_SO_PS_DOCVIET | Khái niệm ban đầu về phân số | Đọc, viết được các phân số. | L1:Đọc 3/5 thành "năm phần ba" ; L2:Viết ngược tử và mẫu
+TH_04_SO_PS_TINHCHAT | Tính chất cơ bản của phân số | Nhận biết được tính chất cơ bản của phân số. | L1:Nhân tử mà không nhân mẫu ; L2:Cộng cùng một số vào tử và mẫu
+TH_04_SO_PS_RUTGON_L4 | Tính chất cơ bản của phân số | Thực hiện được việc rút gọn phân số trong những trường hợp đơn giản. | L1:Chia tử và mẫu cho hai số khác nhau ; L2:Dừng khi chưa tối giản
+TH_04_SO_PS_QUYDONG_L4 | Tính chất cơ bản của phân số | Thực hiện được việc quy đồng mẫu số hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại. | L1:Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số ; L2:Nhân tử với số khác số đã nhân mẫu
+TH_04_SO_BAITOAN_PS | Các phép tính với phân số | Giải quyết được một số vấn đề gắn với việc giải các bài toán (có đến hai hoặc ba bước tính) liên quan đến 4 phép tính với phân số (ví dụ: bài toán liên quan đến | L1:Tìm phân số của một số bằng phép chia ; L2:Cộng phân số với số tự nhiên bằng cách cộng vào tử và mẫu
+TH_04_SO_PS_CONG_CUNGMAU | Các phép tính với phân số | Thực hiện được phép cộng hai phân số có cùng mẫu số. | L1:Cộng tử với tử, mẫu với mẫu
+TH_04_SO_PS_TRU_CUNGMAU | Các phép tính với phân số | Thực hiện được phép trừ hai phân số có cùng mẫu số. | L1:Trừ cả mẫu số với nhau
+TH_04_SO_PS_CONG_KHACMAU | Các phép tính với phân số | Thực hiện được phép cộng hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại. | L1:Cộng tử với tử, mẫu với mẫu ; L2:Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số
+TH_04_SO_PS_TRU_KHACMAU | Các phép tính với phân số | Thực hiện được phép trừ hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại. | L1:Trừ tử với tử, mẫu với mẫu ; L2:Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số
+TH_04_SO_PS_SOSANH_CUNGMAU | So sánh phân số | So sánh và sắp xếp được thứ tự các phân số có cùng mẫu số. | L1:Nhìn mẫu số thay vì tử số
+TH_04_SO_PS_SOSANH_KHACMAU | So sánh phân số | So sánh và sắp xếp được thứ tự các phân số trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại. | L1:Cho phân số có mẫu lớn hơn là lớn hơn ; L2:So sánh tử số khi chưa quy đồng
+TH_04_SO_PS_MIN_MAX_CUNGMAU | So sánh phân số | Xác định được phân số lớn nhất, bé nhất (trong một nhóm có không quá 4 phân số) có cùng mẫu số. | L1:Chọn theo mẫu số
+TH_04_SO_PS_MIN_MAX_KHACMAU | So sánh phân số | Xác định được phân số lớn nhất, bé nhất (trong một nhóm có không quá 4 phân số) trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại. | L1:Chọn theo tử số khi chưa quy đồng
+TH_04_SO_PS_NHAN | Các phép tính với phân số | Thực hiện được phép nhân hai phân số. | L1:Quy đồng rồi nhân tử, giữ nguyên mẫu ; L2:Nhân chéo tử với mẫu
+TH_04_SO_PS_CHIA | Các phép tính với phân số | Thực hiện được phép chia hai phân số. | L1:Đảo ngược phân số bị chia thay vì phân số chia ; L2:Quên đảo ngược, nhân thẳng
+TH_04_HH_DL_GOC_NHON_TU_BET | Quan sát, nhận biết hình phẳng | Nhận biết được góc nhọn, góc tù, góc bẹt. | L1:Cho góc có cạnh dài hơn là góc lớn hơn ; L2:Không coi góc bẹt là một góc
+TH_04_HH_DL_VE_LAPGHEP_L4 | Thực hành đo, vẽ, lắp ghép | Thực hiện được việc đo, vẽ, lắp ghép, tạo lập một số hình phẳng và hình khối đã học. | L1:Ghép hình chồng mép hoặc để hở ; L2:Đo vẽ lệch đơn vị
+TH_04_HH_DL_BAITOAN_HH_L4 | Thực hành đo, vẽ, lắp ghép | Giải quyết được một số vấn đề liên quan đến đo góc, vẽ hình, lắp ghép, tạo lập hình gắn với một số hình phẳng và hình khối đã học. | L1:Nhận dạng hình theo dáng thay vì theo đặc điểm cạnh và góc
+TH_04_HH_DL_KL_YEN_TA_TAN | Biểu tượng đại lượng và đơn vị đo | Nhận biết được các đơn vị đo khối lượng: yến, tạ, tấn và quan hệ giữa các đơn vị đó với kg. | L1:Đổi 1 tạ = 10 kg ; L2:Đổi 1 tấn = 100 kg
+TH_04_HH_DL_DT_DM2_M2_MM2 | Biểu tượng đại lượng và đơn vị đo | Nhận biết được các đơn vị đo diện tích: dm2 (đề-xi-mét vuông), m2 (mét vuông), mm2 (mi-li-mét vuông) và quan hệ giữa các đơn vị đó. | L1:Đổi 1 dm² = 10 cm²
+TH_04_HH_DL_TG_GIAY_THEKI | Biểu tượng đại lượng và đơn vị đo | Nhận biết được các đơn vị đo thời gian: giây, thế kỉ và quan hệ giữa các đơn vị đo thời gian đã học. | L1:Cho năm 2026 thuộc thế kỉ XX ; L2:Đổi 1 phút = 100 giây
+TH_04_HH_DL_DOGOC_DO | Biểu tượng đại lượng và đơn vị đo | Nhận biết được đơn vị đo góc: độ (°). | L1:Cho số đo góc phụ thuộc độ dài cạnh
+TH_04_HH_DL_DUNGCU_L4 | Thực hành đo đại lượng | Sử dụng được một số dụng cụ thông dụng để thực hành cân, đo, đong, đếm, xem thời gian với các đơn vị đo đã học. | L1:Đọc sai vạch chia khi mỗi vạch không là 1 đơn vị
+TH_04_HH_DL_THUOC_DOGOC | Thực hành đo đại lượng | Sử dụng được thước đo góc để đo các góc: 60°; 90°; 120°; 180°. | L1:Đọc nhầm vòng số (60° thành 120°) ; L2:Không đặt tâm thước trùng đỉnh góc
+TH_04_HH_DL_DOIDONVI_DODAI_L4 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với các số đo độ dài (mm, cm, dm, m, km). | L1:Đổi sai số chữ số 0 ; L2:Đổi sai chiều, nhân thay vì chia
+TH_04_HH_DL_DOIDONVI_DT_L4 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với các số đo diện tích (mm2, cm2, dm2, m2). | L1:Đổi diện tích như độ dài (gấp 10 thay vì gấp 100)
+TH_04_HH_DL_DOIDONVI_KL_L4 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với các số đo khối lượng (g, kg, yến, tạ, tấn). | L1:Đổi sai bậc giữa yến, tạ, tấn
+TH_04_HH_DL_DOIDONVI_DUNGTICH_L4 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với các số đo dung tích (ml, l). | L1:Cộng l với ml mà không đổi
+TH_04_HH_DL_DOIDONVI_TG_L4 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với các số đo thời gian (giây, phút, giờ, ngày, tuần lễ, tháng, năm, thế kỉ). | L1:Đổi giờ, phút, giây theo hệ 10
+TH_04_HH_DL_DOIDONVI_TIEN_L4 | Tính toán với số đo đại lượng | Thực hiện được việc chuyển đổi và tính toán với tiền Việt Nam đã học. | L1:Tính tiền trả lại sai ; L2:Quên đơn vị đồng
+TH_04_HH_DL_UOCLUONG_L4 | Tính toán với số đo đại lượng | Thực hiện được việc ước lượng các kết quả đo lường trong một số trường hợp đơn giản (ví dụ: con bò cân nặng khoảng 3 tạ,...). | L1:Chọn sai đơn vị nên ước lượng xa thực tế
+TH_04_HH_DL_BAITOAN_DOLUONG_L4 | Tính toán với số đo đại lượng | Giải quyết được một số vấn đề thực tiễn liên quan đến đo độ dài, diện tích, khối lượng, dung tích, thời gian, tiền Việt Nam. | L1:Không đổi về cùng đơn vị trước khi tính ; L2:Quên đơn vị trong đáp số
+TH_04_HH_DL_VUONGGOC | NHẬN BIẾT HAI ĐƯỜNG THẲNG VUÔNG GÓC | Nhận biết được hai đường thẳng vuông góc, hai đường thẳng song song. | L1:Cho hai đường cắt nhau là vuông góc ; L2:Không nhận khi hình xoay nghiêng
+TH_04_HH_DL_SONGSONG | HAI ĐƯỜNG THẲNG SONG SONG | Nhận biết được hai đường thẳng vuông góc, hai đường thẳng song song. | L1:Cho hai đoạn ngắn không cắt nhau là song song ; L2:Nhầm song song với vuông góc
+TH_04_HH_DL_VE_VUONGGOC | Thực hành đo, vẽ, lắp ghép hai đường thẳng vuông góc | Thực hiện được việc vẽ đường thẳng vuông góc, đường thẳng song song bằng thước thẳng và êke. | L1:Đặt êke lệch đường thẳng cho trước
+TH_04_HH_DL_VE_SONGSONG | Thực hành đo, vẽ, lắp ghép hai đường thẳng song song | Thực hiện được việc vẽ đường thẳng vuông góc, đường thẳng song song bằng thước thẳng và êke. | L1:Vẽ bằng mắt, không dùng êke
+TH_04_HH_DL_HINHBINHHANH | Quan sát, nhận biết hình hình bình hành | Nhận biết được hình bình hành, hình thoi. | L1:Không coi hình chữ nhật là hình bình hành ; L2:Nhận hình theo dáng nghiêng
+TH_04_HH_DL_HINHTHOI | Quan sát, nhận biết hình thoi | Nhận biết được hình bình hành, hình thoi. | L1:Không coi hình vuông là hình thoi ; L2:Nhầm hình thoi với hình bình hành
+TH_04_TK_XS_DAYSL_NHANBIET | Thu thập, phân loại, sắp xếp số liệu | Nhận biết được về dãy số liệu thống kê. | L1:Bỏ sót số liệu trong dãy
+TH_04_TK_XS_DAYSL_SAPXEP | Thu thập, phân loại, sắp xếp số liệu | Nhận biết được cách sắp xếp dãy số liệu thống kê theo các tiêu chí cho trước. | L1:Sắp theo sai tiêu chí ; L2:Sắp ngược chiều
+TH_04_TK_XS_BDCOT_DOC | Đọc, mô tả biểu đồ cột | Đọc và mô tả được các số liệu ở dạng biểu đồ cột. | L1:Đọc chiều cao cột sai khi mỗi vạch không là 1 đơn vị
+TH_04_TK_XS_BDCOT_SAPXEP | Đọc, mô tả biểu đồ cột | Sắp xếp được số liệu vào biểu đồ cột (không yêu cầu học sinh vẽ biểu đồ). | L1:Gán số liệu nhầm cột
+TH_04_TK_XS_BDCOT_NHANXET | Hình thành, giải quyết vấn đề từ biểu đồ cột | Nêu được một số nhận xét đơn giản từ biểu đồ cột. | L1:Nhận xét không dựa vào số liệu
+TH_04_TK_XS_BDCOT_TRUNGBINH | Hình thành, giải quyết vấn đề từ biểu đồ cột | Tính được giá trị trung bình của các số liệu trong bảng hay biểu đồ cột. | L1:Cộng xong quên chia cho số cột
+TH_04_TK_XS_BDCOT_QUYLUAT | Hình thành, giải quyết vấn đề từ biểu đồ cột | Làm quen với việc phát hiện vấn đề hoặc quy luật đơn giản dựa trên quan sát các số liệu từ biểu đồ cột. | L1:Kết luận quy luật từ một cột
+TH_04_TK_XS_BDCOT_GIAIVD | Hình thành, giải quyết vấn đề từ biểu đồ cột | Giải quyết được những vấn đề đơn giản liên quan đến các số liệu thu được từ biểu đồ cột. | L1:Lấy số liệu ở sai cột
+TH_04_TK_XS_XS_KIEMDEM | Kiểm đếm số lần xảy ra của sự kiện | Kiểm đếm được số lần lặp lại của một khả năng xảy ra (nhiều lần) của một sự kiện khi thực hiện (nhiều lần) thí nghiệm, trò chơi đơn giản (ví dụ: trong một vài t | L1:Ghi sót hoặc ghi trùng lần xảy ra
+TH_04_SO_BAITOAN_3BUOCTINH | Giải bài toán có 3 bước tính |  | L1:Dừng ở kết quả trung gian ; L2:Chọn phép tính theo từ khoá
+TH_04_HH_DL_TINHTOAN_TIEN_L4 | TÍNH TOÁN VỚI TIỀN VN |  | L1:Tính tiền trả lại sai ; L2:Quên đơn vị đồng

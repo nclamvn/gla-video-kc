@@ -1,0 +1,255 @@
+{
+ "video_id": "TH_02_SO_CONG1000_CN__KN",
+ "kc": "TH_02_SO_CONG1000_CN",
+ "lop": 2,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "quy_trinh_tinh",
+ "tieu_de": "Cộng có nhớ",
+ "chip": "Cộng có nhớ",
+ "ten_tep": "quy_trinh_tinh",
+ "yccd": "Thực hiện được phép cộng (có nhớ không quá một lượt) các số trong phạm vi 1000.",
+ "muc_tieu": "Sau video, học sinh đặt tính và cộng đúng hai số trong phạm vi 1000 có nhớ một lượt.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "bai_toan",
+   "loi_doc": "Thư viện có hai trăm bốn mươi bảy quyển truyện, mua thêm một trăm ba mươi lăm quyển. Có tất cả bao nhiêu quyển?",
+   "hinh": "Mai bên giá sách; phép tính hiện trên thẻ.",
+   "chu": "247 + 135 = ?",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "247 + 135 = ?",
+     "kieu": "bang",
+     "o": [
+      110,
+      380,
+      1340,
+      200
+     ],
+     "luc": 0,
+     "co": 90
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "mo_hinh",
+   "loi_doc": "Xếp hai số bằng tấm trăm, thanh chục và khối lẻ. Gộp hàng đơn vị: bảy khối với năm khối được mười hai khối.",
+   "hinh": "Khối trăm–chục–đơn vị của 247, nhóm 135 hiện màu cam nhạt rồi nhập.",
+   "chu": "Gộp từng hàng",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "khoi_dv",
+     "tram": 2,
+     "chuc": 4,
+     "dv": 7,
+     "them": {
+      "tram": 1,
+      "chuc": 3,
+      "dv": 5
+     },
+     "luc_them": "@gộp hàng đơn vị",
+     "highlight": "dv",
+     "o": [
+      110,
+      170,
+      1340,
+      760
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "tung_buoc",
+   "loi_doc": "Mười khối lẻ đổi thành một thanh chục. Trên phép tính: bảy cộng năm bằng mười hai, viết hai, nhớ một.",
+   "hinh": "10 khối bay sang cột chục thành 1 thanh; bên phải đặt tính, cột đơn vị viết 2, số nhớ 1 hiện trên cột chục.",
+   "chu": "Đủ mười, nhớ một",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "khoi_dv",
+     "tram": 3,
+     "chuc": 7,
+     "dv": 12,
+     "doi_hang": {
+      "tu": "dv"
+     },
+     "luc_doi_hang": 0.3,
+     "doi_label": false,
+     "o": [
+      90,
+      170,
+      860,
+      760
+     ]
+    },
+    {
+     "loai": "dat_tinh",
+     "a": 247,
+     "b": 135,
+     "op": "+",
+     "o": [
+      980,
+      200,
+      540,
+      640
+     ],
+     "luc": "@trên phép tính",
+     "luc_b1": "@bằng mười hai",
+     "luc_b2": 999,
+     "luc_b3": 999
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "tung_buoc",
+   "loi_doc": "Hàng chục: bốn cộng ba bằng bảy, thêm một là tám, viết tám. Hàng trăm: hai cộng một bằng ba. Ta được ba trăm tám mươi hai.",
+   "hinh": "Đặt tính tiếp từng cột, câu nhẩm hiện bên phải.",
+   "chu": "247 + 135 = 382",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "dat_tinh",
+     "a": 247,
+     "b": 135,
+     "op": "+",
+     "notes": true,
+     "o": [
+      110,
+      170,
+      1340,
+      760
+     ],
+     "luc_b1": -5,
+     "luc_b2": "@hàng chục",
+     "luc_b3": "@hàng trăm",
+     "luc_check": "@ta được"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Thử lại bằng phép trừ thấy đúng. Nhớ nhé: cộng từ phải sang trái, đủ mười thì nhớ một sang hàng bên trái.",
+   "hinh": "Thẻ chốt; Mai giơ ngón cái.",
+   "chu": "Đủ mười thì nhớ một sang hàng bên trái",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Đủ mười thì nhớ một sang hàng bên trái",
+     "kieu": "chot",
+     "o": [
+      110,
+      330,
+      1340,
+      200
+     ],
+     "luc": 0
+    },
+    {
+     "loai": "chu",
+     "s": "382 − 135 = 247",
+     "kieu": "dung",
+     "o": [
+      110,
+      620,
+      1340,
+      160
+     ],
+     "luc": 0.2
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "like",
+     "bieu_cam": "cuoi",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: bốn trăm hai mươi sáu cộng một trăm năm mươi tám bằng bao nhiêu?",
+   "hinh": "Thẻ câu hỏi với phép tính; đồng hồ cát, đếm 3-2-1.",
+   "chu": "426 + 158 = ?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "cau_hoi",
+     "s": "426 + 158 = ?",
+     "o": [
+      500,
+      300,
+      900,
+      420
+     ]
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": "nv_trai",
+     "co": 1.0,
+     "luc": 0,
+     "quay": false
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Bốn trăm hai mươi sáu cộng một trăm năm mươi tám bằng bao nhiêu?",
+  "lang_s": 3,
+  "dap_an": "584",
+  "giai": "Năm trăm tám mươi tư. Sáu cộng tám bằng mười bốn, viết bốn nhớ một; hai cộng năm thêm một là tám; bốn cộng một là năm.",
+  "phuong_an": [
+   {
+    "text": "584",
+    "ma_loi": null
+   },
+   {
+    "text": "574",
+    "ma_loi": "L1"
+   },
+   {
+    "text": "5714",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Đủ mười thì nhớ một sang hàng bên trái",
+ "ghi_chu": "Kịch bản mẫu nhánh C2 để thử bộ hình vẽ của khuôn; chưa qua duyệt."
+}

@@ -1,0 +1,348 @@
+{
+ "video_id": "TH_04_SO_PS_TINHCHAT__KN",
+ "kc": "TH_04_SO_PS_TINHCHAT",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "khai_niem_so",
+ "tieu_de": "Hai phân số bằng nhau",
+ "yccd": "Nhận biết được tính chất cơ bản của phân số.",
+ "muc_tieu": "Học sinh tạo được phân số bằng phân số đã cho bằng cách nhân hoặc chia cả tử số và mẫu số với cùng một số.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Mai và Tũn có hai thanh kẹo lạc dài bằng nhau. Mai bẻ thanh của mình thành hai phần, ăn một phần. Tũn bẻ thành bốn phần, ăn hai phần.",
+   "hinh": "Hai thanh kẹo xếp trên dưới, dài bằng nhau. Thanh của Mai chia 2, 1 phần bị ăn; thanh của Tũn chia 4, 2 phần bị ăn.",
+   "chu": "Mai: 1/2 · Tũn: 2/4",
+   "vat": {
+    "mai_phan": 2,
+    "mai_an": 1,
+    "tun_phan": 4,
+    "tun_an": 2
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thanh",
+     "n": 2,
+     "to": 1,
+     "o": [
+      330,
+      190,
+      1100,
+      260
+     ],
+     "luc": "@mai bẻ",
+     "luc_to": "@ăn một phần",
+     "nhan": "Mai",
+     "nhan_trai": true
+    },
+    {
+     "loai": "thanh",
+     "n": 4,
+     "to": 2,
+     "o": [
+      330,
+      450,
+      1100,
+      260
+     ],
+     "luc": "@tũn bẻ",
+     "luc_to": "@ăn hai phần",
+     "nhan": "Tũn",
+     "nhan_trai": true
+    },
+    {
+     "loai": "bt",
+     "s": "Mai: 1/2 · Tũn: 2/4",
+     "o": "duoi_cao",
+     "luc": "@ăn hai phần",
+     "co": 72
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "vat_that",
+   "loi_doc": "Đặt hai thanh sát nhau: phần đã ăn dài bằng nhau. Vậy một phần hai bằng hai phần tư.",
+   "hinh": "Đường dóng dọc chạy qua mép phần đã ăn của hai thanh, trùng khít. Dấu bằng hiện giữa 1/2 và 2/4.",
+   "chu": "1/2 = 2/4",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thanh",
+     "n": 2,
+     "to": 1,
+     "o": [
+      330,
+      190,
+      1100,
+      260
+     ],
+     "luc": 0.1,
+     "nhan": "1/2",
+     "nhan_trai": true
+    },
+    {
+     "loai": "thanh",
+     "n": 4,
+     "to": 2,
+     "o": [
+      330,
+      450,
+      1100,
+      260
+     ],
+     "luc": 0.1,
+     "nhan": "2/4",
+     "nhan_trai": true
+    },
+    {
+     "loai": "dong",
+     "x": 880.0,
+     "y0": 220,
+     "y1": 700,
+     "o": "giua",
+     "luc": "@phần đã ăn",
+     "mau": "xanh"
+    },
+    {
+     "loai": "bt",
+     "s": "1/2 = 2/4",
+     "o": "duoi_cao",
+     "luc": "@vậy một phần hai",
+     "co": 78,
+     "dung": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "ten_ki_hieu",
+   "loi_doc": "Từ một phần hai sang hai phần tư, mỗi phần được bẻ đôi. Số phần cả thanh gấp hai, số phần đã ăn cũng gấp hai. Ta nhân cả tử số và mẫu số với hai.",
+   "hinh": "Thanh của Mai có nét cắt đôi từng phần. Bên cạnh: 1/2, mũi tên \"×2\" ở cả tử và mẫu, ra 2/4.",
+   "chu": "Nhân cả tử và mẫu với 2",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "thanh",
+     "n": 2,
+     "to": 1,
+     "o": [
+      160,
+      220,
+      820,
+      300
+     ],
+     "luc": 0.1,
+     "cat": 2,
+     "luc_cat": "@mỗi phần được bẻ đôi"
+    },
+    {
+     "loai": "bt",
+     "s": "1/2 = 2/4",
+     "o": [
+      1000,
+      200,
+      560,
+      480
+     ],
+     "luc": 0.3,
+     "co": 120,
+     "nhan": "x2",
+     "luc_nhan": "@ta nhân"
+    },
+    {
+     "loai": "chu",
+     "s": "Nhân cả tử và mẫu với 2",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@ta nhân"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "doi_bieu_dien",
+   "loi_doc": "Gom từng cặp phần lại thì ngược lại: chia cả tử số và mẫu số cho hai, về một phần hai. Nếu chỉ nhân tử số mà quên mẫu số, phần kẹo sẽ dài ra, không còn bằng nữa.",
+   "hinh": "Thanh của Tũn gom cặp thành 2 phần. Rồi phản ví dụ: 2/2 là cả thanh, dài hơn hẳn 1/2, có dấu hỏi.",
+   "chu": "Chỉ nhân tử: phần kẹo thay đổi",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "2/4 = 1/2",
+     "o": [
+      160,
+      170,
+      760,
+      400
+     ],
+     "luc": "@gom từng cặp",
+     "co": 110,
+     "nhan": ":2",
+     "luc_nhan": "@cho hai"
+    },
+    {
+     "loai": "thanh",
+     "n": 2,
+     "to": 1,
+     "o": [
+      1000,
+      200,
+      600,
+      230
+     ],
+     "luc": "@nếu chỉ nhân",
+     "nhan": "1/2",
+     "nhan_trai": true
+    },
+    {
+     "loai": "thanh",
+     "n": 2,
+     "to": 2,
+     "o": [
+      1000,
+      440,
+      600,
+      230
+     ],
+     "luc": "@phần kẹo sẽ dài ra",
+     "nhan": "2/2",
+     "nhan_trai": true,
+     "mau": "tim",
+     "mau_nhan": "tim"
+    },
+    {
+     "loai": "hoi",
+     "o": [
+      1620,
+      300,
+      160,
+      160
+     ],
+     "luc": "@không còn bằng",
+     "co": 0.5
+    },
+    {
+     "loai": "chu",
+     "s": "Chỉ nhân tử: phần kẹo thay đổi",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@nếu chỉ nhân"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Nhân hoặc chia cả tử số và mẫu số với cùng một số khác không, ta được một phân số bằng phân số cũ.",
+   "hinh": "Thẻ: cùng ×, cùng :, mũi tên cả trên lẫn dưới.",
+   "chu": "Cả tử và mẫu: cùng nhân, cùng chia",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "1/2 = 2/4",
+     "o": "giua_t",
+     "luc": 0.2,
+     "co": 130,
+     "nhan": "x2",
+     "luc_nhan": 0.8
+    },
+    {
+     "loai": "chu",
+     "s": "Cả tử và mẫu: cùng nhân, cùng chia",
+     "kieu": "chot",
+     "o": "duoi_cao",
+     "luc": "@ta được"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "like",
+     "bieu_cam": "cuoi",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: nhân cả tử số và mẫu số của hai phần ba với hai, ta được phân số nào?",
+   "hinh": "Thẻ 2/3 với hai mũi tên ×2 còn trống kết quả. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "2/3 thành ?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Cả tử và mẫu: cùng nhân, cùng chia",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": "dau"
+    },
+    {
+     "loai": "cau_hoi",
+     "s": "2/3 = ?/?",
+     "chu": null,
+     "o": "hoi",
+     "luc": "@đố con",
+     "nhan": "x2"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 2
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Nhân cả tử số và mẫu số của hai phần ba với hai, được phân số nào?",
+  "lang_s": 3,
+  "dap_an": "4/6",
+  "giai": "Bốn phần sáu. Hai nhân hai bằng bốn, ba nhân hai bằng sáu. Bốn phần sáu bằng hai phần ba.",
+  "phuong_an": [
+   {
+    "text": "4/6",
+    "ma_loi": null
+   },
+   {
+    "text": "4/3",
+    "ma_loi": "L1"
+   },
+   {
+    "text": "4/5",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Cả tử và mẫu: cùng nhân, cùng chia"
+}

@@ -1,0 +1,160 @@
+{
+ "_doc": "SOT bộ nhân vật (v2 chibi) 'Quả bưởi nặng nhất'. Mọi số đo theo đơn vị cục bộ, gốc ở giữa hai bàn chân, trục y hướng xuống. H = chiều cao đầu (đỉnh đầu tới cằm, không tính tóc dựng). Quy tắc rút từ tham chiếu: model sheet VioEdu (Pi, Mun, Chip), tranh học sinh khăn quàng đỏ, bà cụ tóc búi kính tròn, người bán hàng áo cánh nón lá. | v2 chỉnh, chốt 3/12/2026 20:55: thân và chân ngắn ~13%, tay buông chếch ra (chars3.py; bản gốc chars3_v2_goc.py).",
+ "rules": {
+  "R1_tile_dau_than": "Chibi: trẻ 2,8-3 đầu; người lớn 3,6-3,9 đầu. Đầu tròn bầu, thân ngắn, chân tay mập ngắn.",
+  "R2_mat": "Mắt to đặt ở 60-62% chiều cao đầu tính từ đỉnh; tròng nâu đen có 2 chấm sáng; mũi một chấm nhỏ; má hồng đậm dưới mắt; miệng nhỏ.",
+  "R3_net": "Viền nâu đậm #3B2A2A, dày 4,5 đơn vị (trẻ) và 4 (người lớn); nét chi tiết bên trong dày 2,5. Không dùng viền tím.",
+  "R4_to_mau": "Màu phẳng + một lớp bóng cứng (đậm hơn 14%) ở phía phải-dưới, ánh sáng từ trên-trái; tóc có một vệt sáng.",
+  "R5_tay": "Tay mọi nhân vật là một đoạn thẳng thon dần, không khuỷu; bàn tay tròn. Tay áo: trẻ em cộc, bà dài tới cổ tay, cô Lan xắn quá nửa.",
+  "R6_silhouette": "Mỗi nhân vật nhận ra được khi tô đen: Mai đuôi ngựa nơ đỏ; Tũn tóc dựng có chỏm; bà búi tóc cao và kính tròn; cô Lan nón lá.",
+  "R7_trang_phuc": "Đúng Việt Nam: đồng phục tiểu học + khăn quàng đỏ; áo phông kẻ, dép quai hậu; áo cánh cài khuy giữa, quần lụa đen; nón lá đội trên đầu, thấy rõ mặt.",
+  "R8_bieu_cam": [
+   "vui",
+   "cuoi",
+   "ngac_nhien",
+   "bankhoan",
+   "venh",
+   "met"
+  ],
+  "R9_chieu_cao_tuong_doi": {
+   "lan": 1.0,
+   "ba": 0.92,
+   "mai": 0.8,
+   "tun": 0.72
+  }
+ },
+ "palette": {
+  "line": "#3B2A2A",
+  "skin": "#FFDCC2",
+  "skin_shade": "#F2BE9E",
+  "blush": "#FF8F8F",
+  "eye": "#3A2418",
+  "eye_low": "#7A4A2E",
+  "mouth": "#B5434F",
+  "tongue": "#F07A86"
+ },
+ "characters": {
+  "mai": {
+   "ten": "Mai",
+   "tuoi": 10,
+   "lop": 5,
+   "vai": "người giải thích, bình tĩnh",
+   "H": 100,
+   "cao_H": 3.0,
+   "dau_rong": 1.06,
+   "toc": {
+    "mau": "#2A1C1C",
+    "bong": "#1A1010",
+    "sang": "#5A4040",
+    "kieu": "mái lệch + đuôi ngựa cao bên phải, nơ đỏ"
+   },
+   "ao": {
+    "mau": "#FBFBFD",
+    "bong": "#D9DBE8",
+    "kieu": "sơ mi trắng cộc tay cổ đức"
+   },
+   "vay": {
+    "mau": "#27335E",
+    "bong": "#1C2547",
+    "kieu": "váy xếp ly xanh tím than"
+   },
+   "khan": {
+    "mau": "#E02424",
+    "bong": "#B01A1A"
+   },
+   "tat": "#FFFFFF",
+   "giay": "#6B3E26",
+   "giong": "Minh Hằng H36PJihufFkyZAtx2qdv"
+  },
+  "tun": {
+   "ten": "Tũn",
+   "tuoi": 7,
+   "lop": 2,
+   "vai": "người đoán sai, hay hỏi, hài",
+   "H": 100,
+   "cao_H": 2.8,
+   "dau_rong": 1.08,
+   "toc": {
+    "mau": "#2A1C1C",
+    "bong": "#1A1010",
+    "sang": "#5A4040",
+    "kieu": "tóc ngắn dựng, một chỏm trên đỉnh"
+   },
+   "ao": {
+    "mau": "#9ED3F7",
+    "soc": "#3D7BD6",
+    "bong": "#7DB6E3",
+    "kieu": "áo phông kẻ ngang"
+   },
+   "quan": {
+    "mau": "#C9A26A",
+    "bong": "#A9844F",
+    "kieu": "quần soóc kaki"
+   },
+   "dep": "#4A4A55",
+   "giong": "Freya rXOGzMiqbmjugMpzKMEx"
+  },
+  "ba": {
+   "ten": "Bà nội",
+   "tuoi": 65,
+   "vai": "đặt việc, chốt câu đùa",
+   "H": 90,
+   "cao_H": 3.6,
+   "dau_rong": 1.0,
+   "cong_lung": 10,
+   "toc": {
+    "mau": "#E3E0DC",
+    "bong": "#BDB7B0",
+    "sang": "#FFFFFF",
+    "kieu": "tóc bạc rẽ ngôi giữa, búi cao"
+   },
+   "kinh": "#8A5A3C",
+   "ao": {
+    "mau": "#C9A27E",
+    "bong": "#A8835F",
+    "khuy": "#F3E7D3",
+    "kieu": "áo cánh nâu cổ tròn cài khuy giữa"
+   },
+   "quan": {
+    "mau": "#2A2628",
+    "bong": "#1A1718"
+   },
+   "dep": "#7A2E2E",
+   "lan_may": "#E2BE7A",
+   "giong": "Nhuan Nguyen rHgEo7QBIJi3LUb7TuFF (tạm)"
+  },
+  "lan": {
+   "ten": "Cô Lan",
+   "tuoi": 38,
+   "vai": "người bán hoa quả, cân và đọc số",
+   "H": 88,
+   "cao_H": 3.9,
+   "dau_rong": 0.98,
+   "toc": {
+    "mau": "#1E1515",
+    "bong": "#120C0C",
+    "sang": "#4A3838",
+    "kieu": "tóc đen búi thấp sau gáy"
+   },
+   "non": {
+    "mau": "#EBD7A0",
+    "bong": "#CDB577",
+    "quai": "#E02424"
+   },
+   "ao": {
+    "mau": "#B8344A",
+    "bong": "#92263A",
+    "khuy": "#F3D9DE",
+    "kieu": "áo cánh đỏ mận cổ đứng"
+   },
+   "quan": {
+    "mau": "#2A2628",
+    "bong": "#1A1718"
+   },
+   "dep": "#2A2628",
+   "giong": "Huyen foH7s9fX31wFFH2yqrFa"
+  }
+ },
+ "bo_ve": "chars3.py",
+ "phien_ban": "v2b"
+}

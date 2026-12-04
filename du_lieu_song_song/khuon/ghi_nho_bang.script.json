@@ -1,0 +1,347 @@
+{
+ "video_id": "TH_02_SO_BANGNHAN_5__KN",
+ "kc": "TH_02_SO_BANGNHAN_5",
+ "lop": 2,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "ghi_nho_bang",
+ "tieu_de": "Bảng nhân 5",
+ "chip": "Bảng nhân 5",
+ "ten_tep": "ghi_nho_bang",
+ "yccd": "Vận dụng được bảng nhân 5 trong thực hành tính.",
+ "muc_tieu": "Sau video, học sinh đọc thuộc và dùng được bảng nhân 5 để tính nhanh.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "quy_luat",
+   "loi_doc": "Mỗi bàn tay có năm ngón. Đếm thêm năm: năm, mười, mười lăm, hai mươi.",
+   "hinh": "Bốn bàn tay hiện lần lượt, dưới mỗi tay tổng dồn 5, 10, 15, 20.",
+   "chu": "Đếm thêm 5",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bang_nhan",
+     "kieu": "nhom",
+     "so_nhom": 4,
+     "moi_nhom": 5,
+     "icon": "tay",
+     "dem": true,
+     "step_s": 1.0,
+     "luc_ve": 0.3,
+     "o": [
+      150,
+      180,
+      1250,
+      520
+     ]
+    },
+    {
+     "loai": "tia_so",
+     "start": 0,
+     "end": 25,
+     "step": 5,
+     "o": [
+      180,
+      700,
+      1220,
+      220
+     ],
+     "luc": "@đếm thêm năm",
+     "hops": [
+      {
+       "from": 0,
+       "to": 5,
+       "at": 0.3
+      },
+      {
+       "from": 5,
+       "to": 10,
+       "at": 1.2
+      },
+      {
+       "from": 10,
+       "to": 15,
+       "at": 2.1
+      },
+      {
+       "from": 15,
+       "to": 20,
+       "at": 3.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "dung_bang",
+   "loi_doc": "Năm được lấy ba lần, ta viết năm nhân ba bằng mười lăm. Ba nhóm, mỗi nhóm năm chấm, tất cả mười lăm chấm.",
+   "hinh": "Ba nhóm chấm (5 mỗi nhóm), phép nhân hiện trên thẻ.",
+   "chu": "5 × 3 = 15",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bang_nhan",
+     "kieu": "nhom",
+     "so_nhom": 3,
+     "moi_nhom": 5,
+     "icon": "cham",
+     "dem": true,
+     "o": [
+      160,
+      250,
+      820,
+      640
+     ]
+    },
+    {
+     "loai": "chu",
+     "s": "5 × 3 = 15",
+     "kieu": "bang",
+     "o": [
+      1000,
+      430,
+      460,
+      200
+     ],
+     "luc": "@năm nhân ba",
+     "co": 72
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "meo",
+   "loi_doc": "Mẹo nhớ: tích của bảng năm luôn có tận cùng là không hoặc năm. Nhân với số chẵn thì tận cùng là không.",
+   "hinh": "Bảng nhân 5 đủ 10 thẻ; các thẻ nhân số chẵn sáng cam.",
+   "chu": "Tận cùng là 0 hoặc 5",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bang_nhan",
+     "n": 5,
+     "lat": {
+      "step_s": 0.25
+     },
+     "luc_lat": 0.2,
+     "o": [
+      150,
+      180,
+      1200,
+      760
+     ]
+    },
+    {
+     "loai": "bang_nhan",
+     "n": 5,
+     "hl": [
+      2,
+      4,
+      6,
+      8,
+      10
+     ],
+     "o": [
+      150,
+      180,
+      1200,
+      760
+     ],
+     "luc": "@số chẵn"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "luyen",
+   "loi_doc": "Luyện nhanh nào: năm nhân sáu bằng ba mươi. Năm nhân bảy là ba mươi thêm năm, bằng ba mươi lăm.",
+   "hinh": "Thẻ 5 × 7 úp, lật ra 35; mũi tên \"thêm 5\" từ 30.",
+   "chu": "5 × 7 = 30 + 5 = 35",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bang_nhan",
+     "n": 5,
+     "tu_so": 5,
+     "den_so": 8,
+     "hai_cot": false,
+     "lat": {
+      "step_s": 0
+     },
+     "luc_lat": 99,
+     "o": [
+      300,
+      170,
+      820,
+      580
+     ],
+     "hl": [
+      6,
+      7
+     ]
+    },
+    {
+     "loai": "bang_nhan",
+     "n": 5,
+     "tu_so": 5,
+     "den_so": 8,
+     "hai_cot": false,
+     "an": [
+      5,
+      7,
+      8
+     ],
+     "hl": [
+      6
+     ],
+     "o": [
+      300,
+      170,
+      820,
+      580
+     ],
+     "luc": "@năm nhân sáu"
+    },
+    {
+     "loai": "bang_nhan",
+     "n": 5,
+     "tu_so": 5,
+     "den_so": 8,
+     "hai_cot": false,
+     "an": [
+      5,
+      8
+     ],
+     "hl": [
+      6,
+      7
+     ],
+     "o": [
+      300,
+      170,
+      820,
+      580
+     ],
+     "luc": "@bằng ba mươi lăm"
+    },
+    {
+     "loai": "tia_so",
+     "start": 25,
+     "end": 40,
+     "step": 5,
+     "o": [
+      300,
+      760,
+      820,
+      190
+     ],
+     "luc": "@thêm năm",
+     "hops": [
+      {
+       "from": 30,
+       "to": 35,
+       "label": "+5",
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Nhớ nhé: bảng nhân năm là đếm thêm năm, tích tận cùng là không hoặc năm.",
+   "hinh": "Thẻ chốt; Tũn hoan hô.",
+   "chu": "Đếm thêm 5, tận cùng là 0 hoặc 5",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Đếm thêm 5, tận cùng là 0 hoặc 5",
+     "kieu": "chot",
+     "o": [
+      110,
+      380,
+      1340,
+      200
+     ],
+     "luc": 0
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "hoan_ho",
+     "bieu_cam": "cuoi",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: năm nhân tám bằng bao nhiêu?",
+   "hinh": "Thẻ câu hỏi 5 × 8 = ?; đồng hồ cát, đếm 3-2-1.",
+   "chu": "5 × 8 = ?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "cau_hoi",
+     "s": "5 × 8 = ?",
+     "o": [
+      500,
+      300,
+      900,
+      420
+     ]
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": "nv_trai",
+     "co": 1.0,
+     "luc": 0,
+     "quay": false
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Năm nhân tám bằng bao nhiêu?",
+  "lang_s": 3,
+  "dap_an": "40",
+  "giai": "Bốn mươi. Năm nhân tám là tám lần năm; đếm thêm năm đến lần thứ tám được bốn mươi, tận cùng là không.",
+  "phuong_an": [
+   {
+    "text": "40",
+    "ma_loi": null
+   },
+   {
+    "text": "13",
+    "ma_loi": "L1"
+   },
+   {
+    "text": "35",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Đếm thêm 5, tận cùng là 0 hoặc 5",
+ "ghi_chu": "Kịch bản mẫu nhánh C2 để thử bộ hình vẽ của khuôn; chưa qua duyệt."
+}

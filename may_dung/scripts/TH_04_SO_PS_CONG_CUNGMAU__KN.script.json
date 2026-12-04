@@ -1,0 +1,303 @@
+{
+ "video_id": "TH_04_SO_PS_CONG_CUNGMAU__KN",
+ "kc": "TH_04_SO_PS_CONG_CUNGMAU",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "quy_trinh_tinh",
+ "tieu_de": "Cộng hai phân số cùng mẫu số",
+ "yccd": "Thực hiện được phép cộng hai phân số có cùng mẫu số.",
+ "muc_tieu": "Học sinh cộng được hai phân số cùng mẫu số bằng cách cộng tử số, giữ nguyên mẫu số.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Bà nội cắt bánh chưng thành tám phần bằng nhau. Buổi sáng cả nhà ăn ba phần, buổi trưa ăn hai phần. Cả ngày ăn bao nhiêu phần chiếc bánh?",
+   "hinh": "Bánh 8 phần đều. Bữa sáng 3 phần được lấy đi, bữa trưa thêm 2 phần. Bà nội, Mai, Tũn quanh mâm.",
+   "chu": "Sáng 3/8 · Trưa 2/8",
+   "vat": {
+    "phan": 8,
+    "sang": 3,
+    "trua": 2
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "vuong",
+     "n": 8,
+     "to": 3,
+     "o": "trai_t",
+     "luc": 0.2,
+     "co": 0.9,
+     "luc_to": "@buổi sáng",
+     "to2": 2,
+     "luc_to2": "@buổi trưa"
+    },
+    {
+     "loai": "bt",
+     "s": "Sáng 3/8 · Trưa 2/8",
+     "o": [
+      900,
+      300,
+      620,
+      360
+     ],
+     "luc": "@buổi sáng",
+     "co": 95,
+     "the": true,
+     "hien": "lan_luot",
+     "luc_het": "@buổi trưa"
+    },
+    {
+     "loai": "nv",
+     "ai": "ba",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "mo_hinh",
+   "loi_doc": "Tô màu ba phần buổi sáng, thêm hai phần buổi trưa: tất cả năm phần. Chiếc bánh vẫn chia tám phần như cũ.",
+   "hinh": "Bánh 8 phần: 3 phần sáng màu cam, 2 phần sáng màu vàng nhạt, đếm 1–5.",
+   "chu": "3 phần + 2 phần = 5 phần, vẫn chia 8",
+   "vat": {
+    "phan": 8,
+    "to_mau": 5
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "vuong",
+     "n": 8,
+     "to": 3,
+     "o": "giua_t",
+     "luc": 0.1,
+     "luc_to": 0.1,
+     "to2": 2,
+     "luc_to2": "@thêm hai phần",
+     "dem": 5,
+     "luc_dem": "@tất cả",
+     "nhip_dem": 0.3
+    },
+    {
+     "loai": "chu",
+     "s": "3 phần + 2 phần = 5 phần, vẫn chia 8",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@tất cả"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "tung_buoc",
+   "loi_doc": "Viết phép tính: ba phần tám cộng hai phần tám bằng năm phần tám. Cộng hai tử số, giữ nguyên mẫu số.",
+   "hinh": "Phép tính 3/8 + 2/8 = 5/8 hiện từng phần; tử số 3 và 2 trượt lại thành 5; mẫu 8 đứng yên.",
+   "chu": "3/8 + 2/8 = 5/8",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "3/8 + 2/8 = 5/8",
+     "o": "giua_t",
+     "luc": "@ba phần tám",
+     "co": 140,
+     "the": true,
+     "hien": "lan_luot",
+     "luc_het": "@năm phần tám",
+     "dung": true,
+     "nm": "tu_cam",
+     "luc_nm": "@cộng hai tử số"
+    },
+    {
+     "loai": "chu",
+     "s": "Cộng tử số, giữ nguyên mẫu số",
+     "kieu": "dung",
+     "o": "duoi_cao",
+     "luc": "@cộng hai tử số"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "thu_lai",
+   "loi_doc": "Vì sao giữ mẫu số? Mẫu số cho biết bánh chia mấy phần. Ăn thêm bánh không làm chiếc bánh có thêm phần nào.",
+   "hinh": "Bánh vẫn đủ 8 vạch chia, nhãn \"8 phần\" không đổi.",
+   "chu": "Mẫu số giữ nguyên",
+   "vat": {
+    "phan": 8
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "vuong",
+     "n": 8,
+     "to": 5,
+     "o": "giua_t",
+     "luc": 0.1,
+     "nhan": "8 phần",
+     "dem": 8,
+     "luc_dem": "@chia mấy phần",
+     "nhip_dem": 0.22
+    },
+    {
+     "loai": "chu",
+     "s": "Mẫu số giữ nguyên",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@ăn thêm"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1,
+     "doi": [
+      [
+       "@mẫu số cho biết",
+       "dung",
+       "vui"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Cộng hai phân số cùng mẫu số: cộng tử số, giữ nguyên mẫu số.",
+   "hinh": "Thẻ tóm tắt: \"+\" ở tử, khóa nhỏ ở mẫu.",
+   "chu": "Cộng tử số, giữ nguyên mẫu số",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "3/8 + 2/8 = 5/8",
+     "o": "giua_t",
+     "luc": 0.2,
+     "co": 130,
+     "nm": "tu_cam",
+     "luc_nm": "@cộng tử số"
+    },
+    {
+     "loai": "chu",
+     "s": "Cộng tử số, giữ nguyên mẫu số",
+     "kieu": "chot",
+     "o": "duoi_cao",
+     "luc": "@cộng tử số"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "like",
+     "bieu_cam": "cuoi",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: hai phần bảy cộng ba phần bảy bằng bao nhiêu?",
+   "hinh": "Thẻ 2/7 + 3/7 = ?. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "2/7 + 3/7 = ?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Cộng tử số, giữ nguyên mẫu số",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": "dau"
+    },
+    {
+     "loai": "cau_hoi",
+     "s": "2/7 + 3/7 = ?",
+     "chu": null,
+     "o": "hoi",
+     "luc": "@đố con"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 2
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Hai phần bảy cộng ba phần bảy bằng bao nhiêu?",
+  "lang_s": 3,
+  "dap_an": "5/7",
+  "giai": "Năm phần bảy. Cộng tử số: hai cộng ba bằng năm; giữ nguyên mẫu số bảy.",
+  "phuong_an": [
+   {
+    "text": "5/7",
+    "ma_loi": null
+   },
+   {
+    "text": "5/14",
+    "ma_loi": "L1"
+   }
+  ]
+ },
+ "chot": "Cộng tử số, giữ nguyên mẫu số"
+}

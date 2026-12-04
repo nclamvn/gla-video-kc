@@ -1,0 +1,54 @@
+{
+ "rows": [
+  {
+   "lop": "Lớp 1",
+   "kc_la": 29,
+   "loi_hay_gap": 51,
+   "so_hoc": 16,
+   "hinh_hoc_do_luong": 13,
+   "thong_ke": 0
+  },
+  {
+   "lop": "Lớp 2",
+   "kc_la": 52,
+   "loi_hay_gap": 90,
+   "so_hoc": 27,
+   "hinh_hoc_do_luong": 21,
+   "thong_ke": 4
+  },
+  {
+   "lop": "Lớp 3",
+   "kc_la": 71,
+   "loi_hay_gap": 117,
+   "so_hoc": 38,
+   "hinh_hoc_do_luong": 29,
+   "thong_ke": 4
+  },
+  {
+   "lop": "Lớp 4",
+   "kc_la": 73,
+   "loi_hay_gap": 118,
+   "so_hoc": 40,
+   "hinh_hoc_do_luong": 24,
+   "thong_ke": 9
+  },
+  {
+   "lop": "Lớp 5",
+   "kc_la": 58,
+   "loi_hay_gap": 90,
+   "so_hoc": 31,
+   "hinh_hoc_do_luong": 18,
+   "thong_ke": 9
+  }
+ ],
+ "meta": [
+  {
+   "label": "Nguồn",
+   "value": "Danh mục KC Toán lớp 1–5 của Uyên (283 KC lá), làm giàu ở M1.1 (lỗi hay gặp là nháp AI, chờ giáo viên duyệt)"
+  },
+  {
+   "label": "Ngày",
+   "value": "2026-12-03"
+  }
+ ]
+}

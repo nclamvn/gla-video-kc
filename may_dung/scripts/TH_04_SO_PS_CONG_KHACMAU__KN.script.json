@@ -1,0 +1,310 @@
+{
+ "video_id": "TH_04_SO_PS_CONG_KHACMAU__KN",
+ "kc": "TH_04_SO_PS_CONG_KHACMAU",
+ "lop": 4,
+ "loai": "khai_niem",
+ "ma_loi": null,
+ "ten_loi": null,
+ "khuon": "quy_trinh_tinh",
+ "tieu_de": "Cộng hai phân số khác mẫu số",
+ "yccd": "Thực hiện được phép cộng hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại.",
+ "muc_tieu": "Học sinh cộng được hai phân số khi một mẫu số chia hết cho mẫu số kia: quy đồng rồi cộng tử số.",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "tinh_huong",
+   "loi_doc": "Vườn rau chia tám luống bằng nhau. Mai tưới một phần tư vườn, Tũn tưới ba phần tám vườn. Hai bạn tưới tất cả bao nhiêu phần vườn?",
+   "hinh": "Vườn 8 luống. Mai tưới 2 luống, Tũn tưới 3 luống bằng ô doa. Thẻ 1/4 và 3/8.",
+   "chu": "Mai: 1/4 · Tũn: 3/8",
+   "vat": {
+    "luong": 8,
+    "mai": 2,
+    "tun": 3
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "vuon",
+     "n": 8,
+     "to": 2,
+     "o": "giua_t",
+     "luc": 0.2,
+     "luc_to": "@mai tưới",
+     "mau": "xanh",
+     "to2": 3,
+     "mau2": "cam",
+     "luc_to2": "@tũn tưới"
+    },
+    {
+     "loai": "bt",
+     "s": "Mai: 1/4 · Tũn: 3/8",
+     "o": "duoi_cao",
+     "luc": "@mai tưới",
+     "co": 78,
+     "hien": "lan_luot",
+     "luc_het": "@tũn tưới"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv_trai",
+     "co": 1.1,
+     "luc": 0,
+     "quay": false,
+     "seed": 1
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.1,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nhip": "mo_hinh",
+   "loi_doc": "Phần tư to, phần tám nhỏ, chưa cộng ngay được. Chia mỗi phần tư thành hai, vườn thành tám phần bằng nhau. Phần của Mai thành hai phần tám.",
+   "hinh": "Vườn vẽ thành 4 phần to, rồi mỗi phần có nét chia đôi thành 8 luống. Phần của Mai sáng 2 luống.",
+   "chu": "1/4 = 2/8",
+   "vat": {
+    "luong": 8,
+    "to_mau": 2
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "vuon",
+     "n": 4,
+     "to": 1,
+     "o": "giua_t",
+     "luc": 0.1,
+     "mau": "xanh",
+     "cat": 2,
+     "luc_cat": "@chia mỗi phần tư"
+    },
+    {
+     "loai": "bt",
+     "s": "1/4 = 2/8",
+     "o": "duoi_cao",
+     "luc": "@phần của mai",
+     "co": 78,
+     "dung": true
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nhip": "tung_buoc",
+   "loi_doc": "Giờ cùng mẫu số tám: hai phần tám cộng ba phần tám bằng năm phần tám.",
+   "hinh": "Phép tính 1/4 + 3/8 → 2/8 + 3/8 = 5/8 hiện từng bước.",
+   "chu": "2/8 + 3/8 = 5/8",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "bt",
+     "s": "1/4 + 3/8",
+     "o": "giua_t",
+     "luc": 0.1,
+     "co": 125,
+     "the": true,
+     "thay": [
+      [
+       "@hai phần tám cộng",
+       "2/8 + 3/8 = 5/8"
+      ]
+     ],
+     "dung": true
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "chi",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nhip": "thu_lai",
+   "loi_doc": "Thử lại trên vườn: đếm các luống đã tưới, đúng năm luống trong tám luống.",
+   "hinh": "Các luống đã tưới đếm 1–5, nhãn \"5 trong 8\".",
+   "chu": "Đếm lại: 5 luống trong 8",
+   "vat": {
+    "luong": 8,
+    "to_mau": 5
+   },
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "vuon",
+     "n": 8,
+     "to": 2,
+     "o": "giua_t",
+     "luc": 0.1,
+     "mau": "xanh",
+     "to2": 3,
+     "mau2": "cam",
+     "dem": 5,
+     "luc_dem": "@đếm các luống",
+     "nhip_dem": 0.4
+    },
+    {
+     "loai": "chu",
+     "s": "5 luống trong 8",
+     "kieu": "bang",
+     "o": "duoi_cao",
+     "luc": "@đúng năm luống"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "dung",
+     "bieu_cam": "vui",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1,
+     "doi": [
+      [
+       "@đúng năm luống",
+       "like",
+       "cuoi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nhip": "chot",
+   "loi_doc": "Cộng hai phân số khác mẫu số: quy đồng trước, rồi cộng tử số, giữ mẫu số chung.",
+   "hinh": "Thẻ tóm tắt hai bước: \"quy đồng\" → \"cộng tử, giữ mẫu\".",
+   "chu": "Quy đồng trước, cộng tử sau",
+   "vat": {},
+   "lang_s": 0,
+   "dung": [
+    {
+     "loai": "buoc",
+     "cac_buoc": [
+      "quy đồng",
+      "cộng tử, giữ mẫu"
+     ],
+     "o": "giua_rong",
+     "luc": "@quy đồng trước",
+     "nhip": 1.4
+    },
+    {
+     "loai": "chu",
+     "s": "Quy đồng trước, cộng tử sau",
+     "kieu": "chot",
+     "o": "duoi_cao",
+     "luc": "@giữ mẫu số chung"
+    },
+    {
+     "loai": "nv",
+     "ai": "mai",
+     "tu_the": "like",
+     "bieu_cam": "cuoi",
+     "o": "nv",
+     "co": 1.2,
+     "luc": 0,
+     "quay": true,
+     "seed": 1
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nhip": "cau_hoi",
+   "loi_doc": "Đố con: một phần hai cộng một phần tư bằng bao nhiêu?",
+   "hinh": "Thẻ 1/2 + 1/4 = ?. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "1/2 + 1/4 = ?",
+   "vat": {},
+   "lang_s": 3,
+   "dung": [
+    {
+     "loai": "chu",
+     "s": "Quy đồng trước, cộng tử sau",
+     "kieu": "chot",
+     "o": "tren",
+     "luc": "dau"
+    },
+    {
+     "loai": "cau_hoi",
+     "s": "1/2 + 1/4 = ?",
+     "chu": null,
+     "o": "hoi",
+     "luc": "@đố con"
+    },
+    {
+     "loai": "nv",
+     "ai": "tun",
+     "tu_the": "nghi",
+     "bieu_cam": "bankhoan",
+     "o": [
+      1560,
+      300,
+      400,
+      665
+     ],
+     "co": 1.15,
+     "luc": 0,
+     "quay": true,
+     "seed": 2
+    }
+   ]
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Một phần hai cộng một phần tư bằng bao nhiêu?",
+  "lang_s": 3,
+  "dap_an": "3/4",
+  "giai": "Ba phần tư. Một phần hai bằng hai phần tư; hai phần tư cộng một phần tư bằng ba phần tư.",
+  "phuong_an": [
+   {
+    "text": "3/4",
+    "ma_loi": null
+   },
+   {
+    "text": "2/6",
+    "ma_loi": "L1"
+   },
+   {
+    "text": "2/4",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Quy đồng trước, cộng tử sau"
+}

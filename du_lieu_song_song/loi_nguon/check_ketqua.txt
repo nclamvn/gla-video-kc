@@ -1,0 +1,15 @@
+Tổng dòng lỗi: 466 (lỗi khác nhau: 391) · KC: 283 · nguồn: 30 · đề xuất thêm: 13
+Theo trạng thái: {'nguon_gan': 153, 'co_nguon': 117, 'chua_co_nguon': 196}
+Lớp | co_nguon | nguon_gan | chua_co_nguon | tổng
+1 | 15 | 16 | 20 | 51
+2 | 22 | 30 | 38 | 90
+3 | 28 | 39 | 50 | 117
+4 | 31 | 39 | 48 | 118
+5 | 21 | 29 | 40 | 90
+Theo mạch:
+  Hình học và đo lường: {'chua_co_nguon': 60, 'co_nguon': 38, 'nguon_gan': 73}
+  Số và phép tính: {'nguon_gan': 71, 'co_nguon': 73, 'chua_co_nguon': 119}
+  Thống kê và xác suất: {'nguon_gan': 9, 'chua_co_nguon': 17, 'co_nguon': 6}
+Dòng có nguồn Việt Nam: 98
+Nguồn theo tầng: {'A': 20, 'B': 7, 'C': 3}
+KẾT QUẢ: ĐẠT

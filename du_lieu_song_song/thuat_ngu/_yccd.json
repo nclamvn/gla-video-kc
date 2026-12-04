@@ -1,0 +1,2130 @@
+[
+{
+"id": "TH_01_SO_DEMVIET",
+"ten": "Đếm, đọc, viết các số trong phạm vi 100",
+"lop": 1,
+"yccd": "Đếm, đọc, viết được các số trong phạm vi 10; trong phạm vi 20; trong phạm vi 100.",
+"tukhoa": "viết số, đếm, đọc số"
+},
+{
+"id": "TH_01_SO_CHUC_DONVI",
+"ten": "Đếm, đọc, viết các số trong phạm vi 100",
+"lop": 1,
+"yccd": "Nhận biết được chục và đơn vị, số tròn chục.",
+"tukhoa": "chục, số tròn chục, đơn vị"
+},
+{
+"id": "TH_01_SO_SOSANH100",
+"ten": "So sánh các số trong phạm vi 100",
+"lop": 1,
+"yccd": "Nhận biết được cách so sánh, xếp thứ tự các số trong phạm vi 100 (ở các nhóm có không quá 4 số).",
+"tukhoa": "bé hơn, lớn hơn, so sánh, xếp thứ tự"
+},
+{
+"id": "TH_01_SO_DEMVIET_10",
+"ten": "Đếm, đọc, viết các số trong phạm vi 100",
+"lop": 1,
+"yccd": "Đếm, đọc, viết được các số trong phạm vi 10.",
+"tukhoa": "viết số, đếm, đọc số"
+},
+{
+"id": "TH_01_SO_DEMVIET_20",
+"ten": "Đếm, đọc, viết các số trong phạm vi 100",
+"lop": 1,
+"yccd": "Đếm, đọc, viết được các số trong phạm vi 20.",
+"tukhoa": "viết số, đếm, đọc số"
+},
+{
+"id": "TH_01_SO_DEMVIET_100",
+"ten": "Đếm, đọc, viết các số trong phạm vi 100",
+"lop": 1,
+"yccd": "Đếm, đọc, viết được các số trong phạm vi 100.",
+"tukhoa": "viết số, đếm, đọc số"
+},
+{
+"id": "TH_01_SO_SOSANH_10",
+"ten": "So sánh các số trong phạm vi 100",
+"lop": 1,
+"yccd": "Nhận biết được cách so sánh, xếp thứ tự các số trong phạm vi 10 (ở các nhóm có không quá 4 số).",
+"tukhoa": "bé hơn, lớn hơn, so sánh, xếp thứ tự"
+},
+{
+"id": "TH_01_SO_SOSANH_100",
+"ten": "So sánh các số trong phạm vi 100",
+"lop": 1,
+"yccd": "Nhận biết được cách so sánh, xếp thứ tự các số trong phạm vi 100 (ở các nhóm có không quá 4 số).",
+"tukhoa": "bé hơn, lớn hơn, so sánh, xếp thứ tự"
+},
+{
+"id": "TH_01_SO_CONGTRU_YNGHIA",
+"ten": "Phép cộng, phép trừ",
+"lop": 1,
+"yccd": "Nhận biết được ý nghĩa của phép cộng, phép trừ.",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_01_SO_CONGTRU100_KOMUO",
+"ten": "Phép cộng, phép trừ",
+"lop": 1,
+"yccd": "Thực hiện được phép cộng, phép trừ (không nhớ) các số trong phạm vi 100.",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_01_SO_CONGTRU_2DAU",
+"ten": "Phép cộng, phép trừ",
+"lop": 1,
+"yccd": "Làm quen với việc thực hiện tính toán trong trường hợp có hai dấu phép tính cộng, trừ (theo thứ tự từ trái sang phải).",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_01_SO_NHAMCT10",
+"ten": "Tính nhẩm",
+"lop": 1,
+"yccd": "Thực hiện được việc cộng, trừ nhẩm trong phạm vi 10.",
+"tukhoa": "nhẩm, tính nhẩm"
+},
+{
+"id": "TH_01_SO_NHAMCT_TRONCHUC",
+"ten": "Tính nhẩm",
+"lop": 1,
+"yccd": "Thực hiện được việc cộng, trừ nhẩm các số tròn chục.",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn"
+},
+{
+"id": "TH_01_SO_BAITOAN_YN",
+"ten": "Giải quyết vấn đề liên quan đến cộng, trừ",
+"lop": 1,
+"yccd": "Nhận biết được ý nghĩa thực tiễn của phép tính (cộng, trừ) thông qua tranh ảnh, hình vẽ hoặc tình huống thực tiễn.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_01_SO_BAITOANLOIVAN",
+"ten": "Giải quyết vấn đề liên quan đến cộng, trừ",
+"lop": 1,
+"yccd": "Nhận biết và viết được phép tính (cộng, trừ) phù hợp với câu trả lời của bài toán có lời văn và tính được kết quả đúng.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_01_SO_CONG100_KN",
+"ten": "Phép cộng, phép trừ",
+"lop": 1,
+"yccd": "Thực hiện được phép cộng (không nhớ) các số trong phạm vi 100.",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_01_SO_TRU100_KN",
+"ten": "Phép cộng, phép trừ",
+"lop": 1,
+"yccd": "Thực hiện được phép trừ (không nhớ) các số trong phạm vi 100.",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_01_SO_NHAMCONG10",
+"ten": "Tính nhẩm",
+"lop": 1,
+"yccd": "Thực hiện được việc cộng nhẩm trong phạm vi 10.",
+"tukhoa": "nhẩm, tính nhẩm"
+},
+{
+"id": "TH_01_SO_NHAMTRU10",
+"ten": "Tính nhẩm",
+"lop": 1,
+"yccd": "Thực hiện được việc trừ nhẩm trong phạm vi 10.",
+"tukhoa": "nhẩm, tính nhẩm"
+},
+{
+"id": "TH_01_SO_NHAMCONG_TRONCHUC",
+"ten": "Tính nhẩm",
+"lop": 1,
+"yccd": "Thực hiện được việc cộng nhẩm các số tròn chục.",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn"
+},
+{
+"id": "TH_01_SO_NHAMTRU_TRONCHUC",
+"ten": "Tính nhẩm",
+"lop": 1,
+"yccd": "Thực hiện được việc trừ nhẩm các số tròn chục.",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn"
+},
+{
+"id": "TH_01_HH_DL_VITRI_KHONGGIAN",
+"ten": "Quan sát, nhận biết hình dạng hình phẳng và hình khối",
+"lop": 1,
+"yccd": "Nhận biết được vị trí, định hướng trong không gian: trên - dưới, phải - trái, trước - sau, ở giữa.",
+"tukhoa": "trên dưới phải trái, vị trí"
+},
+{
+"id": "TH_01_HH_DL_HINHPHANG_COBAN",
+"ten": "Quan sát, nhận biết hình dạng hình phẳng và hình khối",
+"lop": 1,
+"yccd": "Nhận dạng được hình vuông, hình tròn, hình tam giác, hình chữ nhật thông qua việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật.",
+"tukhoa": null
+},
+{
+"id": "TH_01_HH_DL_HINHKHOI_COBAN",
+"ten": "Quan sát, nhận biết hình dạng hình phẳng và hình khối",
+"lop": 1,
+"yccd": "Nhận dạng được khối lập phương, khối hộp chữ nhật thông qua việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật.",
+"tukhoa": "hình hộp chữ nhật, hình khối, khối cầu, khối lập phương, khối trụ"
+},
+{
+"id": "TH_01_HH_DL_LAPGHEP",
+"ten": "Thực hành lắp ghép, xếp hình",
+"lop": 1,
+"yccd": "Nhận biết và thực hiện được việc lắp ghép, xếp hình gắn với sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật.",
+"tukhoa": null
+},
+{
+"id": "TH_01_HH_DL_DAINGAN",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 1,
+"yccd": "Nhận biết được về 'dài hơn', 'ngắn hơn'.",
+"tukhoa": null
+},
+{
+"id": "TH_01_HH_DL_DODAI_CM",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 1,
+"yccd": "Nhận biết được đơn vị đo độ dài: cm (xăng-ti-mét); đọc và viết được số đo độ dài trong phạm vi 100cm.",
+"tukhoa": "đo độ dài, độ dài"
+},
+{
+"id": "TH_01_HH_DL_TUANLE",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 1,
+"yccd": "Nhận biết được mỗi tuần lễ có 7 ngày và tên gọi, thứ tự các ngày trong tuần lễ.",
+"tukhoa": null
+},
+{
+"id": "TH_01_HH_DL_GIODUNG",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 1,
+"yccd": "Nhận biết được giờ đúng trên đồng hồ.",
+"tukhoa": "giờ, phút, thời gian, đồng hồ"
+},
+{
+"id": "TH_01_HH_DL_DODAI_TUQUOC",
+"ten": "Thực hành đo đại lượng",
+"lop": 1,
+"yccd": "Thực hiện được việc đo và ước lượng độ dài theo đơn vị đo tự quy ước (gang tay, bước chân,...).",
+"tukhoa": "đo độ dài, độ dài"
+},
+{
+"id": "TH_01_HH_DL_DODAI_THUOC_CM",
+"ten": "Thực hành đo đại lượng",
+"lop": 1,
+"yccd": "Thực hiện được việc đo độ dài bằng thước thẳng với đơn vị đo là cm.",
+"tukhoa": "đo độ dài, độ dài"
+},
+{
+"id": "TH_01_HH_DL_DOC_GIODUNG",
+"ten": "Thực hành đo đại lượng",
+"lop": 1,
+"yccd": "Thực hiện được việc đọc giờ đúng trên đồng hồ.",
+"tukhoa": "giờ, phút, thời gian, đồng hồ"
+},
+{
+"id": "TH_01_HH_DL_XEMLICH_NGAY",
+"ten": "Thực hành đo đại lượng",
+"lop": 1,
+"yccd": "Xác định được thứ, ngày trong tuần khi xem lịch (loại lịch tờ hàng ngày).",
+"tukhoa": "lịch, ngày, tháng, tuần"
+},
+{
+"id": "TH_01_HH_DL_BAITOAN_DOLUONG",
+"ten": "Thực hành đo đại lượng",
+"lop": 1,
+"yccd": "Giải quyết được một số vấn đề thực tiễn đơn giản liên quan đến đo độ dài, đọc giờ đúng và xem lịch (loại lịch tờ hằng ngày).",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_02_SO_DEMVIET1000",
+"ten": "Đếm, đọc, viết được các số trong phạm vi 1000.",
+"lop": 2,
+"yccd": "Đếm, đọc, viết được các số trong phạm vi 1000.",
+"tukhoa": "viết số, đếm, đọc số"
+},
+{
+"id": "TH_02_SO_TRONTRAM",
+"ten": "Nhận biết được số tròn trăm.",
+"lop": 2,
+"yccd": "Nhận biết được số tròn trăm.",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, tâm, đường kính, đường tròn"
+},
+{
+"id": "TH_02_SO_LIENTRUOC_SAU",
+"ten": "Nhận biết được số liền trước, số liền sau của một số.",
+"lop": 2,
+"yccd": "Nhận biết được số liền trước, số liền sau của một số.",
+"tukhoa": null
+},
+{
+"id": "TH_02_SO_VIETSO_TONG",
+"ten": "Thực hiện được việc viết số thành tổng của trăm, chục, đơn vị.",
+"lop": 2,
+"yccd": "Thực hiện được việc viết số thành tổng của trăm, chục, đơn vị.",
+"tukhoa": "phần trăm, tỉ lệ, tỉ số"
+},
+{
+"id": "TH_02_SO_TIASO",
+"ten": "Nhận biết được tia số và viết được số thích hợp trên tia số.",
+"lop": 2,
+"yccd": "Nhận biết được tia số và viết được số thích hợp trên tia số.",
+"tukhoa": "tia số"
+},
+{
+"id": "TH_02_SO_SOSANH1000",
+"ten": "Nhận biết được cách so sánh hai số trong phạm vi 1000.",
+"lop": 2,
+"yccd": "Nhận biết được cách so sánh hai số trong phạm vi 1000.",
+"tukhoa": "bé hơn, lớn hơn, so sánh, xếp thứ tự"
+},
+{
+"id": "TH_02_SO_LONHON_BENHAT",
+"ten": "Xác định được số lớn nhất hoặc số bé nhất trong một nhóm có không quá 4 số (trong phạm vi 1000).",
+"lop": 2,
+"yccd": "Xác định được số lớn nhất hoặc số bé nhất trong một nhóm có không quá 4 số (trong phạm vi 1000).",
+"tukhoa": null
+},
+{
+"id": "TH_02_SO_SAPXEP1000",
+"ten": "So sánh các số",
+"lop": 2,
+"yccd": "Thực hiện được việc sắp xếp các số theo thứ tự (từ bé đến lớn hoặc ngược lại) trong một nhóm có không quá 4 số (trong phạm vi 1000).",
+"tukhoa": null
+},
+{
+"id": "TH_02_SO_UOCLUONG_DOVAT",
+"ten": "Ước lượng số đồ vật",
+"lop": 2,
+"yccd": "Làm quen với việc ước lượng số đồ vật theo các nhóm 1 chục.",
+"tukhoa": "ước lượng"
+},
+{
+"id": "TH_02_SO_CONGTRU_THANHPHAN",
+"ten": "Nhận biết được các thành phần của phép cộng, phép trừ.",
+"lop": 2,
+"yccd": "Nhận biết được các thành phần của phép cộng, phép trừ.",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_02_SO_CONGTRU1000",
+"ten": "phép cộng, phép trừ (không nhớ, có nhớ không quá một lượt) các số trong phạm vi 1000",
+"lop": 2,
+"yccd": "Thực hiện được phép cộng, phép trừ (không nhớ, có nhớ không quá một lượt) các số trong phạm vi 1000.",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_02_SO_CONGTRU_2DAU_1000",
+"ten": "Phép cộng, phép trừ",
+"lop": 2,
+"yccd": "Thực hiện được việc tính toán trong trường hợp có hai dấu phép tính cộng, trừ (theo thứ tự từ trái sang phải).",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_02_SO_NHANCHIA_YNGHIA",
+"ten": "Nhận biết được ý nghĩa của phép nhân, phép chia.",
+"lop": 2,
+"yccd": "Nhận biết được ý nghĩa của phép nhân, phép chia.",
+"tukhoa": "chia, nhân, phép chia, phép nhân"
+},
+{
+"id": "TH_02_SO_NHANCHIA_THANHPHAN",
+"ten": "Nhận biết được các thành phần của phép nhân, phép chia.",
+"lop": 2,
+"yccd": "Nhận biết được các thành phần của phép nhân, phép chia.",
+"tukhoa": "chia, nhân, phép chia, phép nhân"
+},
+{
+"id": "TH_02_SO_NHAMCT20",
+"ten": "Thực hiện được việc cộng, trừ nhẩm trong phạm vi 20.",
+"lop": 2,
+"yccd": "Thực hiện được việc cộng, trừ nhẩm trong phạm vi 20.",
+"tukhoa": "nhẩm, tính nhẩm"
+},
+{
+"id": "TH_02_SO_NHAMCT_TRONCHUC_TRAM",
+"ten": "Thực hiện được việc cộng, trừ nhẩm các số tròn chục, tròn trăm trong phạm vi 1000.",
+"lop": 2,
+"yccd": "Thực hiện được việc cộng, trừ nhẩm các số tròn chục, tròn trăm trong phạm vi 1000.",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn"
+},
+{
+"id": "TH_02_SO_YNTHUC_PT",
+"ten": "Giải quyết vấn đề liên quan đến các phép tính",
+"lop": 2,
+"yccd": "Nhận biết ý nghĩa thực tiễn của phép tính (cộng, trừ, nhân, chia) thông qua tranh ảnh, hình vẽ hoặc tình huống thực tiễn.",
+"tukhoa": null
+},
+{
+"id": "TH_02_SO_BAITOAN_1BUOC",
+"ten": "Giải quyết vấn đề liên quan đến các phép tính",
+"lop": 2,
+"yccd": "Giải quyết được một số vấn đề gắn với việc giải các bài toán có một bước tính (trong phạm vi các số và phép tính đã học) liên quan đến ý nghĩa thực tế của phép tính (ví dụ: bài toán về thêm, bớt một số đơn vị; bài toán về nhiều hơn, ít hơn một số đơn vị).",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_02_SO_BANGNHAN_2",
+"ten": "Vận dụng được bảng nhân 2 trong thực hành tính.",
+"lop": 2,
+"yccd": "Vận dụng được bảng nhân 2 trong thực hành tính.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_02_SO_BANGNHAN_5",
+"ten": "Vận dụng được bảng nhân 5 trong thực hành tính.",
+"lop": 2,
+"yccd": "Vận dụng được bảng nhân 5 trong thực hành tính.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_02_SO_BANGCHIA_2",
+"ten": "Vận dụng được bảng chia 2 trong thực hành tính.",
+"lop": 2,
+"yccd": "Vận dụng được bảng chia 2 trong thực hành tính.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_02_SO_BANGCHIA_5",
+"ten": "Vận dụng được bảng chia 5 trong thực hành tính.",
+"lop": 2,
+"yccd": "Vận dụng được bảng chia 5 trong thực hành tính.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_02_SO_CONG1000_KN",
+"ten": "Phép cộng (không nhớ) các số trong phạm vi 1000",
+"lop": 2,
+"yccd": "Thực hiện được phép cộng (không nhớ) các số trong phạm vi 1000.",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_02_SO_TRU1000_KN",
+"ten": "Phép trừ (không nhớ) các số trong phạm vi 1000",
+"lop": 2,
+"yccd": "Thực hiện được phép trừ (không nhớ) các số trong phạm vi 1000.",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_02_SO_CONG1000_CN",
+"ten": "Phép cộng (có nhớ không quá một lượt) các số trong phạm vi 1000",
+"lop": 2,
+"yccd": "Thực hiện được phép cộng (có nhớ không quá một lượt) các số trong phạm vi 1000.",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_02_SO_TRU1000_CN",
+"ten": "Phép trừ (có nhớ không quá một lượt) các số trong phạm vi 1000",
+"lop": 2,
+"yccd": "Thực hiện được phép trừ (có nhớ không quá một lượt) các số trong phạm vi 1000.",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_02_SO_NHAMCONG20",
+"ten": "Cộng nhẩm trong phạm vi 20.",
+"lop": 2,
+"yccd": "Thực hiện được việc cộng nhẩm trong phạm vi 20.",
+"tukhoa": "nhẩm, tính nhẩm"
+},
+{
+"id": "TH_02_SO_NHAMTRU20",
+"ten": "Trừ nhẩm trong phạm vi 20.",
+"lop": 2,
+"yccd": "Thực hiện được việc trừ nhẩm trong phạm vi 20.",
+"tukhoa": "nhẩm, tính nhẩm"
+},
+{
+"id": "TH_02_SO_NHAMCONG_TRONCHUC_TRAM",
+"ten": "cộng nhẩm các số tròn chục, tròn trăm trong phạm vi 1000",
+"lop": 2,
+"yccd": "Thực hiện được việc cộng nhẩm các số tròn chục, tròn trăm trong phạm vi 1000.",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn"
+},
+{
+"id": "TH_02_SO_NHAMTRU_TRONCHUC_TRAM",
+"ten": "Trừ nhẩm các số tròn chục, tròn trăm trong phạm vi 1000",
+"lop": 2,
+"yccd": "Thực hiện được việc trừ nhẩm các số tròn chục, tròn trăm trong phạm vi 1000.",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, nhẩm, tâm, tính nhẩm, đường kính, đường tròn"
+},
+{
+"id": "TH_02_HH_DL_DIEM_DOANTHANG",
+"ten": "Quan sát, nhận biết hình dạng hình phẳng và hình khối",
+"lop": 2,
+"yccd": "Nhận biết được điểm, đoạn thẳng, đường cong, đường thẳng, đường gấp khúc, ba điểm thẳng hàng thông qua hình ảnh trực quan.",
+"tukhoa": "hình thang, thẳng hàng, đường gấp khúc"
+},
+{
+"id": "TH_02_HH_DL_TUGIAC",
+"ten": "Quan sát, nhận biết hình dạng hình phẳng và hình khối",
+"lop": 2,
+"yccd": "Nhận dạng được hình tứ giác thông qua việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật.",
+"tukhoa": null
+},
+{
+"id": "TH_02_HH_DL_KHOI_TRU_CAU",
+"ten": "Quan sát, nhận biết hình dạng hình phẳng và hình khối",
+"lop": 2,
+"yccd": "Nhận dạng được khối trụ, khối cầu thông qua việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật.",
+"tukhoa": "hình hộp chữ nhật, hình khối, khối cầu, khối lập phương, khối trụ"
+},
+{
+"id": "TH_02_HH_DL_VE_DOANTHANG",
+"ten": "Vẽ đoạn thẳng có độ dài cho trước",
+"lop": 2,
+"yccd": "Thực hiện được việc vẽ đoạn thẳng có độ dài cho trước.",
+"tukhoa": "hình thang"
+},
+{
+"id": "TH_02_HH_DL_GAPCAT_TAOHINH",
+"ten": "Gấp, cắt, ghép, xếp và tạo hình gắn với việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật",
+"lop": 2,
+"yccd": "Nhận biết và thực hiện được việc gấp, cắt, ghép, xếp và tạo hình gắn với việc sử dụng bộ đồ dùng học tập cá nhân hoặc vật thật.",
+"tukhoa": "tạ"
+},
+{
+"id": "TH_02_HH_DL_BAITOAN_HHTQ_L2",
+"ten": "Giải quyết được một số vấn đề thực tiễn đơn giản liên quan đến hình phẳng và hình khối",
+"lop": 2,
+"yccd": "Giải quyết được một số vấn đề thực tiễn đơn giản liên quan đến hình phẳng và hình khối đã học.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_02_HH_DL_NANGNHE",
+"ten": "Nhận biết được về 'nặng hơn', 'nhẹ hơn'.",
+"lop": 2,
+"yccd": "Nhận biết được về 'nặng hơn', 'nhẹ hơn'.",
+"tukhoa": null
+},
+{
+"id": "TH_02_HH_DL_KHOILUONG_KG",
+"ten": "Đơn vị đo khối lượng: kg (ki-lô-gam); đọc và viết được số đo khối lượng trong phạm vi 1000kg",
+"lop": 2,
+"yccd": "Nhận biết được đơn vị đo khối lượng: kg (ki-lô-gam); đọc và viết được số đo khối lượng trong phạm vi 1000kg.",
+"tukhoa": "hình hộp chữ nhật, hình khối, khối cầu, khối lập phương, khối trụ"
+},
+{
+"id": "TH_02_HH_DL_DUNGTICH_LIT",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 2,
+"yccd": "Nhận biết được đơn vị đo dung tích: l (lít); đọc và viết được số đo dung tích trong phạm vi 1000 lít.",
+"tukhoa": "dung tích"
+},
+{
+"id": "TH_02_HH_DL_DODAI_DM_M_KM",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 2,
+"yccd": "Nhận biết được các đơn vị đo độ dài dm (đề-xi-mét), m (mét), km (ki-lô-mét) và quan hệ giữa các đơn vị đo độ dài đã học.",
+"tukhoa": "đo độ dài, độ dài"
+},
+{
+"id": "TH_02_HH_DL_NGAYGIO",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 2,
+"yccd": "Nhận biết được một ngày có 24 giờ; một giờ có 60 phút.",
+"tukhoa": "giờ, phút, thời gian, đồng hồ"
+},
+{
+"id": "TH_02_HH_DL_NGAYTHANG",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 2,
+"yccd": "Nhận biết được số ngày trong tháng, ngày trong tháng (ví dụ: tháng Ba có 31 ngày; sinh nhật Bác Hồ là ngày 19 tháng 5).",
+"tukhoa": "hình thang"
+},
+{
+"id": "TH_02_HH_DL_TIEN_VN",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 2,
+"yccd": "Nhận biết được tiền Việt Nam thông qua hình ảnh một số tờ tiền.",
+"tukhoa": "mua bán, tiền, tiền Việt Nam"
+},
+{
+"id": "TH_02_HH_DL_DUNGCU_DODE",
+"ten": "Thực hành đo đại lượng",
+"lop": 2,
+"yccd": "Sử dụng được một số dụng cụ thông dụng (một số loại cân thông dụng, thước thẳng có chia vạch đến xăng-ti-mét,...) để thực hành cân, đo, đong, đếm.",
+"tukhoa": null
+},
+{
+"id": "TH_02_HH_DL_DOCGIO_KIM",
+"ten": "Thực hành đo đại lượng",
+"lop": 2,
+"yccd": "Đọc được giờ trên đồng hồ khi kim phút chỉ số 3, số 6.",
+"tukhoa": "giờ, phút, thời gian, đồng hồ"
+},
+{
+"id": "TH_02_HH_DL_DOIDONVI_DODAI_L2",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 2,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo độ dài đã học (dm, m, km).",
+"tukhoa": "chuyển đổi đơn vị, đo độ dài, đổi đơn vị, độ dài"
+},
+{
+"id": "TH_02_HH_DL_DOIDONVI_KL_L2",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 2,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo khối lượng đã học (kg).",
+"tukhoa": "chuyển đổi đơn vị, cân nặng, khối lượng, đổi đơn vị"
+},
+{
+"id": "TH_02_HH_DL_DOIDONVI_DUNGTICH_L2",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 2,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo dung tích đã học (l).",
+"tukhoa": "chuyển đổi đơn vị, dung tích, đổi đơn vị"
+},
+{
+"id": "TH_02_HH_DL_UOCLUONG_L2",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 2,
+"yccd": "Thực hiện được việc ước lượng các số đo trong một số trường hợp đơn giản (ví dụ: cột cờ trường em cao khoảng 6m, cửa ra vào của lớp học cao khoảng 2m,...).",
+"tukhoa": "ước lượng"
+},
+{
+"id": "TH_02_HH_DL_DODAI_GAPKHUC",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 2,
+"yccd": "Tính được độ dài đường gấp khúc khi biết độ dài các cạnh.",
+"tukhoa": "đo độ dài, đường gấp khúc, độ dài"
+},
+{
+"id": "TH_02_HH_DL_BAITOAN_DOLUONG_L2",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 2,
+"yccd": "Giải quyết được một số vấn đề thực tiễn liên quan đến đo lường các đại lượng đã học.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_02_TK_XS_THUTHAP_KIEMDEM",
+"ten": "Thu thập, phân loại, sắp xếp số liệu",
+"lop": 2,
+"yccd": "Làm quen với việc thu thập, phân loại, kiểm đếm các đối tượng thống kê (trong một số tình huống đơn giản).",
+"tukhoa": null
+},
+{
+"id": "TH_02_TK_XS_BDTRANH_DOC",
+"ten": "Đọc biểu đồ tranh",
+"lop": 2,
+"yccd": "Đọc và mô tả được các số liệu ở dạng biểu đồ tranh.",
+"tukhoa": "biểu đồ tranh, diện tích"
+},
+{
+"id": "TH_02_TK_XS_BDTRANH_NHANXET",
+"ten": "Nhận xét về số liệu trên biểu đồ tranh",
+"lop": 2,
+"yccd": "Nêu được một số nhận xét đơn giản từ biểu đồ tranh.",
+"tukhoa": "biểu đồ tranh, diện tích, nhân, phép nhân"
+},
+{
+"id": "TH_02_TK_XS_XS_THUATNGU",
+"ten": "Làm quen khả năng xảy ra của sự kiện",
+"lop": 2,
+"yccd": "Làm quen với việc mô tả những hiện tượng liên quan tới các thuật ngữ: có thể, chắc chắn, không thể, thông qua một vài thí nghiệm, trò chơi, hoặc xuất phát từ thực tiễn.",
+"tukhoa": "chắc chắn, có thể, không thể, ngẫu nhiên, thí nghiệm, tung đồng xu, xác suất, xúc xắc"
+},
+{
+"id": "TH_03_SO_DEMVIET100K",
+"ten": "Số và cấu tạo thập phân của một số",
+"lop": 3,
+"yccd": "Đọc, viết được các số trong phạm vi 10 000; trong phạm vi 100 000.",
+"tukhoa": "viết số, đếm, đọc số"
+},
+{
+"id": "TH_03_SO_TRONNGHIN",
+"ten": "Số và cấu tạo thập phân của một số",
+"lop": 3,
+"yccd": "Nhận biết được số tròn nghìn, tròn mười nghìn.",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, tâm, đường kính, đường tròn"
+},
+{
+"id": "TH_03_SO_CAUTAO_TP",
+"ten": "Số và cấu tạo thập phân của một số",
+"lop": 3,
+"yccd": "Nhận biết được cấu tạo thập phân của một số.",
+"tukhoa": "tạ"
+},
+{
+"id": "TH_03_SO_SO_LAMA",
+"ten": "Số và cấu tạo thập phân của một số",
+"lop": 3,
+"yccd": "Nhận biết được chữ số La Mã và viết được các số tự nhiên trong phạm vi 20 bằng cách sử dụng chữ số La Mã.",
+"tukhoa": "chữ số La Mã"
+},
+{
+"id": "TH_03_SO_SOSANH100K",
+"ten": "So sánh các số",
+"lop": 3,
+"yccd": "Nhận biết được cách so sánh hai số trong phạm vi 100 000.",
+"tukhoa": "bé hơn, lớn hơn, so sánh, xếp thứ tự"
+},
+{
+"id": "TH_03_SO_MIN_MAX_100K",
+"ten": "So sánh các số",
+"lop": 3,
+"yccd": "Xác định được số lớn nhất hoặc số bé nhất trong một nhóm có không quá 4 số (trong phạm vi 100 000).",
+"tukhoa": null
+},
+{
+"id": "TH_03_SO_SAPXEP_100K",
+"ten": "So sánh các số",
+"lop": 3,
+"yccd": "Thực hiện được việc sắp xếp các số theo thứ tự (từ bé đến lớn hoặc ngược lại) trong một nhóm có không quá 4 số (trong phạm vi 100 000).",
+"tukhoa": null
+},
+{
+"id": "TH_03_SO_LAMTRON_L3",
+"ten": "Làm tròn số",
+"lop": 3,
+"yccd": "Làm quen với việc làm tròn số đến tròn chục, tròn trăm, tròn nghìn, tròn mười nghìn (ví dụ: làm tròn số 1234 đến hàng chục thì được số 1230).",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, làm tròn, tâm, đường kính, đường tròn"
+},
+{
+"id": "TH_03_SO_DEMVIET_10K",
+"ten": "Số và cấu tạo thập phân của một số",
+"lop": 3,
+"yccd": "Đọc, viết được các số trong phạm vi 10 000.",
+"tukhoa": "viết số, đếm, đọc số"
+},
+{
+"id": "TH_03_SO_DEMVIET_100K",
+"ten": "Số và cấu tạo thập phân của một số",
+"lop": 3,
+"yccd": "Đọc, viết được các số trong phạm vi 100 000.",
+"tukhoa": "viết số, đếm, đọc số"
+},
+{
+"id": "TH_03_SO_CONGTRU_5CS",
+"ten": "Phép cộng, phép trừ",
+"lop": 3,
+"yccd": "Thực hiện được phép cộng, phép trừ các số có đến 5 chữ số (có nhớ không quá hai lượt và không liên tiếp).",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_03_SO_TINHCHAT_CONGTRU",
+"ten": "Phép cộng, phép trừ",
+"lop": 3,
+"yccd": "Nhận biết được tính chất giao hoán, tính chất kết hợp của phép cộng và mối quan hệ giữa phép cộng với phép trừ trong thực hành tính.",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_03_SO_BANGNHAN_3_4_9",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng nhân 3, bảng nhân 4 và bảng nhân 9 trong thực hành tính.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_03_SO_BANGNHAN_6_7_8",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng nhân 6, bảng nhân 7 và bảng nhân 8 trong thực hành tính.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_03_SO_BANGCHIA_3_4_9",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng chia 3, bảng chia 4 và bảng chia 9 trong thực hành tính.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_03_SO_BANGCHIA_6_7_8",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng chia 6, bảng chia 7 và bảng chia 8 trong thực hành tính.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_03_SO_NHAN1CS",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Thực hiện được phép nhân với số có một chữ số (có nhớ không quá hai lượt và không liên tiếp).",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_03_SO_CHIA1CS",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Thực hiện được phép chia cho số có một chữ số.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_03_SO_CHIA_HETDU",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Nhận biết và thực hiện được phép chia hết và phép chia có dư.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_03_SO_TINHCHAT_NHANCHIA",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Nhận biết được tính chất giao hoán, tính chất kết hợp của phép nhân và mối quan hệ giữa phép nhân với phép chia trong thực hành tính.",
+"tukhoa": "chia, nhân, phép chia, phép nhân"
+},
+{
+"id": "TH_03_SO_NHAM_DGIAN",
+"ten": "Tính nhẩm",
+"lop": 3,
+"yccd": "Thực hiện được cộng, trừ, nhân, chia nhẩm trong những trường hợp đơn giản.",
+"tukhoa": "nhẩm, tính nhẩm"
+},
+{
+"id": "TH_03_SO_BTSO_KHAINIEM",
+"ten": "Biểu thức số",
+"lop": 3,
+"yccd": "Làm quen với biểu thức số.",
+"tukhoa": "biểu thức số, phần trăm, tỉ lệ, tỉ số"
+},
+{
+"id": "TH_03_SO_BTSO_KOTH_NGOAC",
+"ten": "Biểu thức số",
+"lop": 3,
+"yccd": "Tính được giá trị của biểu thức số có đến hai dấu phép tính và không có dấu ngoặc.",
+"tukhoa": "biểu thức số, phần trăm, tỉ lệ, tỉ số"
+},
+{
+"id": "TH_03_SO_BTSO_NGOAC",
+"ten": "Biểu thức số",
+"lop": 3,
+"yccd": "Tính được giá trị của biểu thức số có đến hai dấu phép tính và có dấu ngoặc theo nguyên tắc thực hiện trong dấu ngoặc trước.",
+"tukhoa": "biểu thức số, phần trăm, tỉ lệ, tỉ số"
+},
+{
+"id": "TH_03_SO_TIMX",
+"ten": "Biểu thức số",
+"lop": 3,
+"yccd": "Xác định được thành phần chưa biết của phép tính thông qua các giá trị đã biết.",
+"tukhoa": "thành phần chưa biết, tìm x"
+},
+{
+"id": "TH_03_SO_BAITOAN_2BUOC",
+"ten": "Giải quyết vấn đề",
+"lop": 3,
+"yccd": "Giải quyết được một số vấn đề gắn với việc giải các bài toán có đến hai bước tính (trong phạm vi các số và phép tính đã học) liên quan đến ý nghĩa thực tế của phép tính; liên quan đến thành phần và kết quả của phép tính; liên quan đến các mối quan hệ so sánh trực tiếp và đơn giản (chẳng hạn: gấp một số lên một số lần, giảm một số đi một số lần, so_sánh số lớn gấp mấy lần số bé).",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_03_SO_BANGNHAN_3",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng nhân 3 trong thực hành tính.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_03_SO_BANGNHAN_4",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng nhân 4 trong thực hành tính.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_03_SO_BANGNHAN_9",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng nhân 9 trong thực hành tính.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_03_SO_BANGNHAN_6",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng nhân 6 trong thực hành tính.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_03_SO_BANGNHAN_7",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng nhân 7 trong thực hành tính.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_03_SO_BANGNHAN_8",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng nhân 8 trong thực hành tính.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_03_SO_BANGCHIA_3",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng chia 3 trong thực hành tính.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_03_SO_BANGCHIA_4",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng chia 4 trong thực hành tính.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_03_SO_BANGCHIA_9",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng chia 9 trong thực hành tính.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_03_SO_BANGCHIA_6",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng chia 6 trong thực hành tính.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_03_SO_BANGCHIA_7",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng chia 7 trong thực hành tính.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_03_SO_BANGCHIA_8",
+"ten": "Phép nhân, phép chia",
+"lop": 3,
+"yccd": "Vận dụng được bảng chia 8 trong thực hành tính.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_03_SO_CONG_5CS",
+"ten": "Phép cộng, phép trừ",
+"lop": 3,
+"yccd": "Thực hiện được phép cộng các số có đến 5 chữ số (có nhớ không quá hai lượt và không liên tiếp).",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_03_SO_TRU_5CS",
+"ten": "Phép cộng, phép trừ",
+"lop": 3,
+"yccd": "Thực hiện được phép trừ các số có đến 5 chữ số (có nhớ không quá hai lượt và không liên tiếp).",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_03_SO_PS_1_PHAN_N",
+"ten": "Làm quen với phân số",
+"lop": 3,
+"yccd": "Nhận biết được 1/n (n không vượt quá 9, n là số tự nhiên khác 0) thông qua các hình ảnh trực quan.",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_03_SO_PS_LAYRA",
+"ten": "Làm quen với phân số",
+"lop": 3,
+"yccd": "Xác định được 1/n của một nhóm đồ vật (đối tượng) bằng việc chia thành các phần đều nhau.",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_03_HH_DL_DIEM_TRUNGDIEM",
+"ten": "Quan sát, nhận biết hình phẳng và hình khối",
+"lop": 3,
+"yccd": "Nhận biết được điểm ở giữa, trung điểm của đoạn thẳng.",
+"tukhoa": "trung điểm"
+},
+{
+"id": "TH_03_HH_DL_GOC_VUONG",
+"ten": "Quan sát, nhận biết hình phẳng và hình khối",
+"lop": 3,
+"yccd": "Nhận biết được góc, góc vuông, góc không vuông.",
+"tukhoa": "góc, góc bẹt, góc nhọn, góc tù, góc vuông"
+},
+{
+"id": "TH_03_HH_DL_TAMGIAC_TUGIAC",
+"ten": "Quan sát, nhận biết hình phẳng và hình khối",
+"lop": 3,
+"yccd": "Nhận biết được tam giác, tứ giác.",
+"tukhoa": "nhọn, tam giác, tù, vuông, đường cao, đều"
+},
+{
+"id": "TH_03_HH_DL_HCN_HV_TRON_YEUTO",
+"ten": "Quan sát, nhận biết hình phẳng và hình khối",
+"lop": 3,
+"yccd": "Nhận biết được một số yếu tố cơ bản như đỉnh, cạnh, góc của hình chữ nhật, hình vuông; tâm, bán kính, đường kính của hình tròn.",
+"tukhoa": "bán kính, chu vi, diện tích, hình chữ nhật, hình tròn, hình vuông, tâm, đường kính, đường tròn"
+},
+{
+"id": "TH_03_HH_DL_KHOI_YEUTO",
+"ten": "Quan sát, nhận biết hình phẳng và hình khối",
+"lop": 3,
+"yccd": "Nhận biết được một số yếu tố cơ bản như đỉnh, cạnh, mặt của khối lập phương, khối hộp chữ nhật.",
+"tukhoa": "hình hộp chữ nhật, hình khối, khối cầu, khối lập phương, khối trụ"
+},
+{
+"id": "TH_03_HH_DL_VE_GOCVUONG_TRON",
+"ten": "Thực hành đo, vẽ, lắp ghép, tạo hình",
+"lop": 3,
+"yccd": "Thực hiện được việc vẽ góc vuông, đường tròn, vẽ trang trí.",
+"tukhoa": "bán kính, chu vi, diện tích, góc, góc bẹt, góc nhọn, góc tù, góc vuông, hình tròn, tâm, đường kính, đường tròn"
+},
+{
+"id": "TH_03_HH_DL_EKE_COMPA",
+"ten": "Thực hành đo, vẽ, lắp ghép, tạo hình",
+"lop": 3,
+"yccd": "Sử dụng được êke để kiểm tra góc vuông, sử dụng được compa để vẽ đường tròn.",
+"tukhoa": "compa, êke"
+},
+{
+"id": "TH_03_HH_DL_VE_HV_HCN_LUOI",
+"ten": "Thực hành đo, vẽ, lắp ghép, tạo hình",
+"lop": 3,
+"yccd": "Thực hiện được việc vẽ hình vuông, hình chữ nhật bằng lưới ô vuông.",
+"tukhoa": "hình chữ nhật, hình vuông, lưới ô vuông"
+},
+{
+"id": "TH_03_HH_DL_BAITOAN_HH_L3",
+"ten": "Thực hành đo, vẽ, lắp ghép, tạo hình",
+"lop": 3,
+"yccd": "Giải quyết được một số vấn đề liên quan đến gấp, cắt, ghép, xếp, vẽ và tạo hình trang trí.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán, tạ"
+},
+{
+"id": "TH_03_HH_DL_DIENTICH_CM2",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 3,
+"yccd": "Nhận biết được 'diện tích' thông qua một số biểu tượng cụ thể.",
+"tukhoa": null
+},
+{
+"id": "TH_03_HH_DL_DT_CM2_DONVI",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 3,
+"yccd": "Nhận biết được đơn vị đo diện tích: cm2 (xăng-ti-mét vuông).",
+"tukhoa": "diện tích"
+},
+{
+"id": "TH_03_HH_DL_DODAI_MM",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 3,
+"yccd": "Nhận biết được đơn vị đo độ dài: mm (mi-li-mét); quan hệ giữa các đơn vị m, dm, cm và mm.",
+"tukhoa": "đo độ dài, độ dài"
+},
+{
+"id": "TH_03_HH_DL_KL_GAM",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 3,
+"yccd": "Nhận biết được đơn vị đo khối lượng: g (gam); quan hệ giữa g và kg.",
+"tukhoa": "cân nặng, khối lượng"
+},
+{
+"id": "TH_03_HH_DL_DT_ML",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 3,
+"yccd": "Nhận biết được đơn vị đo dung tích: ml (mi-li-lít); quan hệ giữa l và ml.",
+"tukhoa": "diện tích"
+},
+{
+"id": "TH_03_HH_DL_NHIETDO",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 3,
+"yccd": "Nhận biết được đơn vị đo nhiệt độ (°C).",
+"tukhoa": "nhiệt độ"
+},
+{
+"id": "TH_03_HH_DL_TIEN_100K",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 3,
+"yccd": "Nhận biết được mệnh giá của các tờ tiền Việt Nam (trong phạm vi 100 000 đồng); nhận biết được tờ tiền hai trăm nghìn đồng và năm trăm nghìn đồng (không yêu cầu học sinh đọc, viết số chỉ mệnh giá).",
+"tukhoa": "mua bán, tiền, tiền Việt Nam"
+},
+{
+"id": "TH_03_HH_DL_THANG_NAM",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 3,
+"yccd": "Nhận biết được tháng trong năm.",
+"tukhoa": "hình thang"
+},
+{
+"id": "TH_03_HH_DL_DUNGCU_L3",
+"ten": "Thực hành đo đại lượng",
+"lop": 3,
+"yccd": "Sử dụng được một số dụng cụ thông dụng (một số loại cân thông dụng, thước thẳng có chia vạch đến mi-li-mét, nhiệt kế,...) để thực hành cân, đo, đong, đếm.",
+"tukhoa": null
+},
+{
+"id": "TH_03_HH_DL_DOCGIO_PHUT",
+"ten": "Thực hành đo đại lượng",
+"lop": 3,
+"yccd": "Đọc được giờ chính xác đến 5 phút và từng phút trên đồng hồ.",
+"tukhoa": "giờ, phút, thời gian, đồng hồ"
+},
+{
+"id": "TH_03_HH_DL_DOIDONVI_DODAI_L3",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 3,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo độ dài (mm, cm, dm, m, km).",
+"tukhoa": "chuyển đổi đơn vị, đo độ dài, đổi đơn vị, độ dài"
+},
+{
+"id": "TH_03_HH_DL_DOIDONVI_DT_L3",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 3,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo diện tích (cm2).",
+"tukhoa": "chuyển đổi đơn vị, diện tích, đổi đơn vị"
+},
+{
+"id": "TH_03_HH_DL_DOIDONVI_KL_L3",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 3,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo khối lượng (g, kg).",
+"tukhoa": "chuyển đổi đơn vị, cân nặng, khối lượng, đổi đơn vị"
+},
+{
+"id": "TH_03_HH_DL_DOIDONVI_DUNGTICH_L3",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 3,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo dung tích (ml, l).",
+"tukhoa": "chuyển đổi đơn vị, dung tích, đổi đơn vị"
+},
+{
+"id": "TH_03_HH_DL_DOIDONVI_TG_L3",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 3,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo thời gian (phút, giờ, ngày, tuần lễ, tháng, năm).",
+"tukhoa": "chuyển đổi đơn vị, đổi đơn vị"
+},
+{
+"id": "TH_03_HH_DL_DOIDONVI_TIEN_L3",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 3,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với tiền Việt Nam đã học.",
+"tukhoa": "chuyển đổi đơn vị, mua bán, tiền, tiền Việt Nam, đổi đơn vị"
+},
+{
+"id": "TH_03_HH_DL_CHUVI_DAGIAC",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 3,
+"yccd": "Tính được chu vi của hình tam giác, hình tứ giác, hình chữ nhật, hình vuông khi biết độ dài các cạnh.",
+"tukhoa": null
+},
+{
+"id": "TH_03_HH_DL_DIENTICH_HCN_HV",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 3,
+"yccd": "Tính được diện tích hình chữ nhật, hình vuông.",
+"tukhoa": "hình chữ nhật, hình vuông"
+},
+{
+"id": "TH_03_HH_DL_UOCLUONG_L3",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 3,
+"yccd": "Thực hiện được việc ước lượng các kết quả đo lường trong một số trường hợp đơn giản (ví dụ: cân nặng của một con gà khoảng 2kg,...).",
+"tukhoa": "ước lượng"
+},
+{
+"id": "TH_03_HH_DL_BAITOAN_DOLUONG_L3",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 3,
+"yccd": "Giải quyết được một số vấn đề thực tiễn liên quan đến đo lường.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_03_TK_XS_TKE_THUTHAP_L3",
+"ten": "Thu thập, phân loại, sắp xếp số liệu",
+"lop": 3,
+"yccd": "Nhận biết được cách thu thập, phân loại, ghi chép số liệu thống kê (trong một số tình huống đơn giản) theo các tiêu chí cho trước.",
+"tukhoa": "số liệu, thống kê"
+},
+{
+"id": "TH_03_TK_XS_BANGSL_DOC",
+"ten": "Đọc, mô tả bảng số liệu",
+"lop": 3,
+"yccd": "Đọc và mô tả được các số liệu ở dạng bảng.",
+"tukhoa": "bảng số liệu"
+},
+{
+"id": "TH_03_TK_XS_BANGSL_NHANXET",
+"ten": "Nhận xét về số liệu trong bảng",
+"lop": 3,
+"yccd": "Nêu được một số nhận xét đơn giản từ bảng số liệu.",
+"tukhoa": "bảng số liệu, nhân, phép nhân"
+},
+{
+"id": "TH_03_TK_XS_XS_TUNGTHINGHIEM",
+"ten": "Nhận biết, mô tả khả năng xảy ra của sự kiện",
+"lop": 3,
+"yccd": "Nhận biết và mô tả được các khả năng xảy ra (có tính ngẫu nhiên) của một sự kiện khi thực hiện (1 lần) thí nghiệm đơn giản (ví dụ: nhận ra được hai khả năng xảy ra đối với mặt xuất hiện của đồng xu khi tung 1 lần; nhận ra được hai khả năng xảy ra đối với màu của quả bóng lấy ra từ hộp kín đựng các quả bóng có hai màu xanh hoặc đỏ;...).",
+"tukhoa": "ngẫu nhiên, thí nghiệm, tung đồng xu, xác suất, xúc xắc"
+},
+{
+"id": "TH_03_SO_GAPMOTSOLENMOTSOLAN",
+"ten": "GẤP MỘT SỐ LÊN MỘT SỐ LẦN",
+"lop": 3,
+"yccd": null,
+"tukhoa": null
+},
+{
+"id": "TH_03_SO_GIAMMOTSODIMOTSOLAN",
+"ten": "Giảm một số đi một số lần",
+"lop": 3,
+"yccd": null,
+"tukhoa": null
+},
+{
+"id": "TH_04_SO_DEMVIET_TRIEU",
+"ten": "Số và cấu tạo thập phân của một số",
+"lop": 4,
+"yccd": "Đọc, viết được các số có nhiều chữ số (đến lớp triệu).",
+"tukhoa": "viết số, đếm, đọc số"
+},
+{
+"id": "TH_04_SO_CAUTAO_TP_GIATRI",
+"ten": "Số và cấu tạo thập phân của một số",
+"lop": 4,
+"yccd": "Nhận biết được cấu tạo thập phân của một số và giá trị theo vị trí của từng chữ số trong mỗi số.",
+"tukhoa": "tạ"
+},
+{
+"id": "TH_04_SO_SO_CHANLE",
+"ten": "Số và cấu tạo thập phân của một số",
+"lop": 4,
+"yccd": "Nhận biết được số chẵn, số lẻ.",
+"tukhoa": "số chẵn, số lẻ"
+},
+{
+"id": "TH_04_SO_DAY_STN",
+"ten": "Số và cấu tạo thập phân của một số",
+"lop": 4,
+"yccd": "Làm quen với dãy số tự nhiên và đặc điểm.",
+"tukhoa": "dãy số tự nhiên"
+},
+{
+"id": "TH_04_SO_SOSANH_TRIEU",
+"ten": "So sánh các số",
+"lop": 4,
+"yccd": "Nhận biết được cách so sánh hai số trong phạm vi lớp triệu.",
+"tukhoa": "bé hơn, lớn hơn, so sánh, xếp thứ tự"
+},
+{
+"id": "TH_04_SO_SAPXEP_TRIEU",
+"ten": "So sánh các số",
+"lop": 4,
+"yccd": "Thực hiện được việc sắp xếp các số theo thứ tự (từ bé đến lớn hoặc ngược lại) trong một nhóm có không quá 4 số (trong phạm vi lớp triệu).",
+"tukhoa": null
+},
+{
+"id": "TH_04_SO_LAMTRON_L4",
+"ten": "Làm tròn số",
+"lop": 4,
+"yccd": "Làm tròn được số đến tròn chục, tròn trăm, tròn nghìn, tròn mười nghìn, tròn trăm nghìn (ví dụ: làm tròn số 12 345 đến hàng trăm thì được số 12 300).",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, làm tròn, tâm, đường kính, đường tròn"
+},
+{
+"id": "TH_04_SO_CONGTRU_NHIEU_CS",
+"ten": "Phép cộng, phép trừ",
+"lop": 4,
+"yccd": "Thực hiện được các phép cộng, phép trừ các số tự nhiên có nhiều chữ số (có nhớ không quá ba lượt và không liên tiếp).",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_04_SO_TINHCHAT_CONG_GH_KH",
+"ten": "Phép cộng, phép trừ",
+"lop": 4,
+"yccd": "Vận dụng được tính chất giao hoán, tính chất kết hợp của phép cộng và quan hệ giữa phép cộng và phép trừ trong thực hành tính toán.",
+"tukhoa": null
+},
+{
+"id": "TH_04_SO_TRUNGBINH_CONG",
+"ten": "Phép nhân, phép chia",
+"lop": 4,
+"yccd": "Tính được số trung bình cộng của hai hay nhiều số.",
+"tukhoa": "trung bình cộng"
+},
+{
+"id": "TH_04_SO_NHAN2CS",
+"ten": "Phép nhân, phép chia",
+"lop": 4,
+"yccd": "Thực hiện được phép nhân với các số có không quá hai chữ số.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_04_SO_CHIA2CS",
+"ten": "Phép nhân, phép chia",
+"lop": 4,
+"yccd": "Thực hiện được phép chia cho số có không quá hai chữ số.",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_04_SO_NHAN_10_100_1K",
+"ten": "Phép nhân, phép chia",
+"lop": 4,
+"yccd": "Thực hiện được phép nhân với 10; 100; 1000;...",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_04_SO_CHIA_10_100_1K",
+"ten": "Phép nhân, phép chia",
+"lop": 4,
+"yccd": "Thực hiện được phép chia cho 10; 100; 1000;...",
+"tukhoa": "chia, phép chia"
+},
+{
+"id": "TH_04_SO_TINHCHAT_NHAN_GH_KH",
+"ten": "Phép nhân, phép chia",
+"lop": 4,
+"yccd": "Vận dụng được tính chất giao hoán, tính chất kết hợp của phép nhân và mối quan hệ giữa phép nhân với phép chia trong thực hành tính toán.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_04_SO_TINH_HOPLI",
+"ten": "Tính nhẩm",
+"lop": 4,
+"yccd": "Vận dụng được tính chất của phép tính để tính nhẩm và tính bằng cách thuận tiện nhất.",
+"tukhoa": null
+},
+{
+"id": "TH_04_SO_UOCLUONG_TINH",
+"ten": "Tính nhẩm",
+"lop": 4,
+"yccd": "Ước lượng được trong những tính toán đơn giản (ví dụ: chia 572 cho 21 thì được thương không thể là 30).",
+"tukhoa": "không thể, ước lượng"
+},
+{
+"id": "TH_04_SO_BTCHU_TINH",
+"ten": "Biểu thức số và biểu thức chữ",
+"lop": 4,
+"yccd": "Làm quen với biểu thức chứa một, hai, ba chữ và tính được giá trị của biểu thức chứa một, hai, hoặc ba chữ (trường hợp đơn giản).",
+"tukhoa": "biểu thức chữ"
+},
+{
+"id": "TH_04_SO_PHAN_PHOI_NHAN_CONG",
+"ten": "Biểu thức số và biểu thức chữ",
+"lop": 4,
+"yccd": "Vận dụng được tính chất phân phối của phép nhân đối với phép cộng trong tính giá trị của biểu thức.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_04_SO_BAITOAN_TBC",
+"ten": "Giải quyết vấn đề",
+"lop": 4,
+"yccd": "Giải quyết được bài toán có đến hai hoặc ba bước tính liên quan đến tìm số trung bình cộng của hai số.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_04_SO_BAITOAN_TONG_HIEU",
+"ten": "Giải quyết vấn đề",
+"lop": 4,
+"yccd": "Giải quyết được bài toán có đến hai hoặc ba bước tính liên quan đến tìm hai số khi biết tổng và hiệu của hai số đó.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_04_SO_BAITOAN_RUTVEDONVI",
+"ten": "Giải quyết vấn đề",
+"lop": 4,
+"yccd": "Giải quyết được bài toán có đến hai hoặc ba bước tính liên quan đến rút về đơn vị.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán, rút về đơn vị, thể tích"
+},
+{
+"id": "TH_04_SO_CONG_NHIEU_CS",
+"ten": "Phép cộng, phép trừ",
+"lop": 4,
+"yccd": "Thực hiện được phép cộng các số tự nhiên có nhiều chữ số (có nhớ không quá ba lượt và không liên tiếp).",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_04_SO_TRU_NHIEU_CS",
+"ten": "Phép cộng, phép trừ",
+"lop": 4,
+"yccd": "Thực hiện được phép trừ các số tự nhiên có nhiều chữ số (có nhớ không quá ba lượt và không liên tiếp).",
+"tukhoa": "cộng, phép cộng, phép trừ, trừ"
+},
+{
+"id": "TH_04_SO_PS_KHAINIEM",
+"ten": "Khái niệm ban đầu về phân số",
+"lop": 4,
+"yccd": "Nhận biết được khái niệm ban đầu về phân số, tử số, mẫu số.",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_04_SO_PS_DOCVIET",
+"ten": "Khái niệm ban đầu về phân số",
+"lop": 4,
+"yccd": "Đọc, viết được các phân số.",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_04_SO_PS_TINHCHAT",
+"ten": "Tính chất cơ bản của phân số",
+"lop": 4,
+"yccd": "Nhận biết được tính chất cơ bản của phân số.",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_04_SO_PS_RUTGON_L4",
+"ten": "Tính chất cơ bản của phân số",
+"lop": 4,
+"yccd": "Thực hiện được việc rút gọn phân số trong những trường hợp đơn giản.",
+"tukhoa": "mẫu số, phân số, rút gọn, tử số"
+},
+{
+"id": "TH_04_SO_PS_QUYDONG_L4",
+"ten": "Tính chất cơ bản của phân số",
+"lop": 4,
+"yccd": "Thực hiện được việc quy đồng mẫu số hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại.",
+"tukhoa": "mẫu số, phân số, quy đồng, tử số"
+},
+{
+"id": "TH_04_SO_PS_SOSANH_L4",
+"ten": "So sánh phân số",
+"lop": 4,
+"yccd": "So sánh và sắp xếp được thứ tự các phân số trong những trường hợp sau: các phân số có cùng mẫu số; có một mẫu số chia hết cho các mẫu số còn lại.",
+"tukhoa": "bé hơn, lớn hơn, mẫu số, phân số, so sánh, tử số, xếp thứ tự"
+},
+{
+"id": "TH_04_SO_PS_MIN_MAX_L4",
+"ten": "So sánh phân số",
+"lop": 4,
+"yccd": "Xác định được phân số lớn nhất, bé nhất (trong một nhóm có không quá 4 phân số) trong những trường hợp sau: các phân số có cùng mẫu số; có một mẫu số chia hết cho các mẫu số còn lại.",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_04_SO_PS_CONGTRU_L4",
+"ten": "Các phép tính với phân số",
+"lop": 4,
+"yccd": "Thực hiện được phép cộng, phép trừ phân số trong những trường hợp sau: các phân số có cùng mẫu số; có một mẫu số chia hết cho các mẫu số còn lại.",
+"tukhoa": "cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số"
+},
+{
+"id": "TH_04_SO_PS_NHANCHIA_L4",
+"ten": "Các phép tính với phân số",
+"lop": 4,
+"yccd": "Thực hiện được phép nhân, phép chia hai phân số.",
+"tukhoa": "chia, mẫu số, nhân, phân số, phép chia, phép nhân, tử số"
+},
+{
+"id": "TH_04_SO_BAITOAN_PS",
+"ten": "Các phép tính với phân số",
+"lop": 4,
+"yccd": "Giải quyết được một số vấn đề gắn với việc giải các bài toán (có đến hai hoặc ba bước tính) liên quan đến 4 phép tính với phân số (ví dụ: bài toán liên quan đến tìm phân số của một số).",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán, mẫu số, phân số, tử số"
+},
+{
+"id": "TH_04_SO_PS_CONG_CUNGMAU",
+"ten": "Các phép tính với phân số",
+"lop": 4,
+"yccd": "Thực hiện được phép cộng hai phân số có cùng mẫu số.",
+"tukhoa": "cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số"
+},
+{
+"id": "TH_04_SO_PS_TRU_CUNGMAU",
+"ten": "Các phép tính với phân số",
+"lop": 4,
+"yccd": "Thực hiện được phép trừ hai phân số có cùng mẫu số.",
+"tukhoa": "cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số"
+},
+{
+"id": "TH_04_SO_PS_CONG_KHACMAU",
+"ten": "Các phép tính với phân số",
+"lop": 4,
+"yccd": "Thực hiện được phép cộng hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại.",
+"tukhoa": "cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số"
+},
+{
+"id": "TH_04_SO_PS_TRU_KHACMAU",
+"ten": "Các phép tính với phân số",
+"lop": 4,
+"yccd": "Thực hiện được phép trừ hai phân số trong trường hợp có một mẫu số chia hết cho mẫu số còn lại.",
+"tukhoa": "cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số"
+},
+{
+"id": "TH_04_SO_PS_SOSANH_CUNGMAU",
+"ten": "So sánh phân số",
+"lop": 4,
+"yccd": "So sánh và sắp xếp được thứ tự các phân số có cùng mẫu số.",
+"tukhoa": "bé hơn, lớn hơn, mẫu số, phân số, so sánh, tử số, xếp thứ tự"
+},
+{
+"id": "TH_04_SO_PS_SOSANH_KHACMAU",
+"ten": "So sánh phân số",
+"lop": 4,
+"yccd": "So sánh và sắp xếp được thứ tự các phân số trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại.",
+"tukhoa": "bé hơn, lớn hơn, mẫu số, phân số, so sánh, tử số, xếp thứ tự"
+},
+{
+"id": "TH_04_SO_PS_MIN_MAX_CUNGMAU",
+"ten": "So sánh phân số",
+"lop": 4,
+"yccd": "Xác định được phân số lớn nhất, bé nhất (trong một nhóm có không quá 4 phân số) có cùng mẫu số.",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_04_SO_PS_MIN_MAX_KHACMAU",
+"ten": "So sánh phân số",
+"lop": 4,
+"yccd": "Xác định được phân số lớn nhất, bé nhất (trong một nhóm có không quá 4 phân số) trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại.",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_04_SO_PS_NHAN",
+"ten": "Các phép tính với phân số",
+"lop": 4,
+"yccd": "Thực hiện được phép nhân hai phân số.",
+"tukhoa": "chia, mẫu số, nhân, phân số, phép chia, phép nhân, tử số"
+},
+{
+"id": "TH_04_SO_PS_CHIA",
+"ten": "Các phép tính với phân số",
+"lop": 4,
+"yccd": "Thực hiện được phép chia hai phân số.",
+"tukhoa": "chia, mẫu số, nhân, phân số, phép chia, phép nhân, tử số"
+},
+{
+"id": "TH_04_HH_DL_GOC_NHON_TU_BET",
+"ten": "Quan sát, nhận biết hình phẳng",
+"lop": 4,
+"yccd": "Nhận biết được góc nhọn, góc tù, góc bẹt.",
+"tukhoa": "góc, góc bẹt, góc nhọn, góc tù, góc vuông"
+},
+{
+"id": "TH_04_HH_DL_VE_LAPGHEP_L4",
+"ten": "Thực hành đo, vẽ, lắp ghép",
+"lop": 4,
+"yccd": "Thực hiện được việc đo, vẽ, lắp ghép, tạo lập một số hình phẳng và hình khối đã học.",
+"tukhoa": "tạ"
+},
+{
+"id": "TH_04_HH_DL_BAITOAN_HH_L4",
+"ten": "Thực hành đo, vẽ, lắp ghép",
+"lop": 4,
+"yccd": "Giải quyết được một số vấn đề liên quan đến đo góc, vẽ hình, lắp ghép, tạo lập hình gắn với một số hình phẳng và hình khối đã học.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán, tạ"
+},
+{
+"id": "TH_04_HH_DL_KL_YEN_TA_TAN",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 4,
+"yccd": "Nhận biết được các đơn vị đo khối lượng: yến, tạ, tấn và quan hệ giữa các đơn vị đó với kg.",
+"tukhoa": "cân nặng, khối lượng, tạ, tấn, yến"
+},
+{
+"id": "TH_04_HH_DL_DT_DM2_M2_MM2",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 4,
+"yccd": "Nhận biết được các đơn vị đo diện tích: dm2 (đề-xi-mét vuông), m2 (mét vuông), mm2 (mi-li-mét vuông) và quan hệ giữa các đơn vị đó.",
+"tukhoa": "diện tích"
+},
+{
+"id": "TH_04_HH_DL_TG_GIAY_THEKI",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 4,
+"yccd": "Nhận biết được các đơn vị đo thời gian: giây, thế kỉ và quan hệ giữa các đơn vị đo thời gian đã học.",
+"tukhoa": "thế kỉ"
+},
+{
+"id": "TH_04_HH_DL_DOGOC_DO",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 4,
+"yccd": "Nhận biết được đơn vị đo góc: độ (°).",
+"tukhoa": "góc, góc bẹt, góc nhọn, góc tù, góc vuông"
+},
+{
+"id": "TH_04_HH_DL_DUNGCU_L4",
+"ten": "Thực hành đo đại lượng",
+"lop": 4,
+"yccd": "Sử dụng được một số dụng cụ thông dụng để thực hành cân, đo, đong, đếm, xem thời gian với các đơn vị đo đã học.",
+"tukhoa": null
+},
+{
+"id": "TH_04_HH_DL_THUOC_DOGOC",
+"ten": "Thực hành đo đại lượng",
+"lop": 4,
+"yccd": "Sử dụng được thước đo góc để đo các góc: 60°; 90°; 120°; 180°.",
+"tukhoa": "góc, góc bẹt, góc nhọn, góc tù, góc vuông"
+},
+{
+"id": "TH_04_HH_DL_DOIDONVI_DODAI_L4",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 4,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo độ dài (mm, cm, dm, m, km).",
+"tukhoa": "chuyển đổi đơn vị, đo độ dài, đổi đơn vị, độ dài"
+},
+{
+"id": "TH_04_HH_DL_DOIDONVI_DT_L4",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 4,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo diện tích (mm2, cm2, dm2, m2).",
+"tukhoa": "chuyển đổi đơn vị, diện tích, đổi đơn vị"
+},
+{
+"id": "TH_04_HH_DL_DOIDONVI_KL_L4",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 4,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo khối lượng (g, kg, yến, tạ, tấn).",
+"tukhoa": "chuyển đổi đơn vị, cân nặng, khối lượng, tạ, tấn, yến, đổi đơn vị"
+},
+{
+"id": "TH_04_HH_DL_DOIDONVI_DUNGTICH_L4",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 4,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo dung tích (ml, l).",
+"tukhoa": "chuyển đổi đơn vị, dung tích, đổi đơn vị"
+},
+{
+"id": "TH_04_HH_DL_DOIDONVI_TG_L4",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 4,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo thời gian (giây, phút, giờ, ngày, tuần lễ, tháng, năm, thế kỉ).",
+"tukhoa": "chuyển đổi đơn vị, thế kỉ, đổi đơn vị"
+},
+{
+"id": "TH_04_HH_DL_DOIDONVI_TIEN_L4",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 4,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với tiền Việt Nam đã học.",
+"tukhoa": "chuyển đổi đơn vị, mua bán, tiền, tiền Việt Nam, đổi đơn vị"
+},
+{
+"id": "TH_04_HH_DL_UOCLUONG_L4",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 4,
+"yccd": "Thực hiện được việc ước lượng các kết quả đo lường trong một số trường hợp đơn giản (ví dụ: con bò cân nặng khoảng 3 tạ,...).",
+"tukhoa": "tạ, ước lượng"
+},
+{
+"id": "TH_04_HH_DL_BAITOAN_DOLUONG_L4",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 4,
+"yccd": "Giải quyết được một số vấn đề thực tiễn liên quan đến đo độ dài, diện tích, khối lượng, dung tích, thời gian, tiền Việt Nam.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_04_HH_DL_VUONGGOC",
+"ten": "NHẬN BIẾT HAI ĐƯỜNG THẲNG VUÔNG GÓC",
+"lop": 4,
+"yccd": "Nhận biết được hai đường thẳng vuông góc, hai đường thẳng song song.",
+"tukhoa": null
+},
+{
+"id": "TH_04_HH_DL_SONGSONG",
+"ten": "HAI ĐƯỜNG THẲNG SONG SONG",
+"lop": 4,
+"yccd": "Nhận biết được hai đường thẳng vuông góc, hai đường thẳng song song.",
+"tukhoa": null
+},
+{
+"id": "TH_04_HH_DL_VE_VUONGGOC",
+"ten": "Thực hành đo, vẽ, lắp ghép hai đường thẳng vuông góc",
+"lop": 4,
+"yccd": "Thực hiện được việc vẽ đường thẳng vuông góc, đường thẳng song song bằng thước thẳng và êke.",
+"tukhoa": null
+},
+{
+"id": "TH_04_HH_DL_VE_SONGSONG",
+"ten": "Thực hành đo, vẽ, lắp ghép hai đường thẳng song song",
+"lop": 4,
+"yccd": "Thực hiện được việc vẽ đường thẳng vuông góc, đường thẳng song song bằng thước thẳng và êke.",
+"tukhoa": null
+},
+{
+"id": "TH_04_HH_DL_HINHBINHHANH",
+"ten": "Quan sát, nhận biết hình hình bình hành",
+"lop": 4,
+"yccd": "Nhận biết được hình bình hành, hình thoi.",
+"tukhoa": null
+},
+{
+"id": "TH_04_HH_DL_HINHTHOI",
+"ten": "Quan sát, nhận biết hình thoi",
+"lop": 4,
+"yccd": "Nhận biết được hình bình hành, hình thoi.",
+"tukhoa": null
+},
+{
+"id": "TH_04_TK_XS_DAYSL_NHANBIET",
+"ten": "Thu thập, phân loại, sắp xếp số liệu",
+"lop": 4,
+"yccd": "Nhận biết được về dãy số liệu thống kê.",
+"tukhoa": "nhân, phép nhân"
+},
+{
+"id": "TH_04_TK_XS_DAYSL_SAPXEP",
+"ten": "Thu thập, phân loại, sắp xếp số liệu",
+"lop": 4,
+"yccd": "Nhận biết được cách sắp xếp dãy số liệu thống kê theo các tiêu chí cho trước.",
+"tukhoa": null
+},
+{
+"id": "TH_04_TK_XS_BDCOT_DOC",
+"ten": "Đọc, mô tả biểu đồ cột",
+"lop": 4,
+"yccd": "Đọc và mô tả được các số liệu ở dạng biểu đồ cột.",
+"tukhoa": "biểu đồ cột"
+},
+{
+"id": "TH_04_TK_XS_BDCOT_SAPXEP",
+"ten": "Đọc, mô tả biểu đồ cột",
+"lop": 4,
+"yccd": "Sắp xếp được số liệu vào biểu đồ cột (không yêu cầu học sinh vẽ biểu đồ).",
+"tukhoa": "biểu đồ cột"
+},
+{
+"id": "TH_04_TK_XS_BDCOT_NHANXET",
+"ten": "Hình thành, giải quyết vấn đề từ biểu đồ cột",
+"lop": 4,
+"yccd": "Nêu được một số nhận xét đơn giản từ biểu đồ cột.",
+"tukhoa": "biểu đồ cột, nhân, phép nhân"
+},
+{
+"id": "TH_04_TK_XS_BDCOT_TRUNGBINH",
+"ten": "Hình thành, giải quyết vấn đề từ biểu đồ cột",
+"lop": 4,
+"yccd": "Tính được giá trị trung bình của các số liệu trong bảng hay biểu đồ cột.",
+"tukhoa": "biểu đồ cột, trung bình cộng"
+},
+{
+"id": "TH_04_TK_XS_BDCOT_QUYLUAT",
+"ten": "Hình thành, giải quyết vấn đề từ biểu đồ cột",
+"lop": 4,
+"yccd": "Làm quen với việc phát hiện vấn đề hoặc quy luật đơn giản dựa trên quan sát các số liệu từ biểu đồ cột.",
+"tukhoa": "biểu đồ cột"
+},
+{
+"id": "TH_04_TK_XS_BDCOT_GIAIVD",
+"ten": "Hình thành, giải quyết vấn đề từ biểu đồ cột",
+"lop": 4,
+"yccd": "Giải quyết được những vấn đề đơn giản liên quan đến các số liệu thu được từ biểu đồ cột.",
+"tukhoa": "biểu đồ cột"
+},
+{
+"id": "TH_04_TK_XS_XS_KIEMDEM",
+"ten": "Kiểm đếm số lần xảy ra của sự kiện",
+"lop": 4,
+"yccd": "Kiểm đếm được số lần lặp lại của một khả năng xảy ra (nhiều lần) của một sự kiện khi thực hiện (nhiều lần) thí nghiệm, trò chơi đơn giản (ví dụ: trong một vài trò chơi như tung đồng xu, lấy bóng từ hộp kín,...).",
+"tukhoa": "ngẫu nhiên, thí nghiệm, tung đồng xu, xác suất, xúc xắc"
+},
+{
+"id": "TH_04_SO_BAITOAN_3BUOCTINH",
+"ten": "Giải bài toán có 3 bước tính",
+"lop": 4,
+"yccd": null,
+"tukhoa": null
+},
+{
+"id": "TH_04_HH_DL_TINHTOAN_TIEN_L4",
+"ten": "TÍNH TOÁN VỚI TIỀN VN",
+"lop": 4,
+"yccd": null,
+"tukhoa": null
+},
+{
+"id": "TH_05_SO_STN_ONTAP_DOCVIET",
+"ten": "Ôn tập số tự nhiên và các phép tính",
+"lop": 5,
+"yccd": "Đọc, viết, so sánh, xếp thứ tự được các số tự nhiên.",
+"tukhoa": null
+},
+{
+"id": "TH_05_SO_STN_ONTAP_4PHEPTINH",
+"ten": "Ôn tập số tự nhiên và các phép tính",
+"lop": 5,
+"yccd": "Thực hiện được các phép tính cộng, trừ, nhân, chia các số tự nhiên. Vận dụng được tính chất của phép tính với số tự nhiên để tính nhẩm và tính hợp lí.",
+"tukhoa": null
+},
+{
+"id": "TH_05_SO_STN_ONTAP_UOCLUONG",
+"ten": "Ôn tập số tự nhiên và các phép tính",
+"lop": 5,
+"yccd": "Ước lượng và làm tròn được số trong những tính toán đơn giản.",
+"tukhoa": "ước lượng"
+},
+{
+"id": "TH_05_SO_BAITOAN_4BUOC",
+"ten": "Ôn tập số tự nhiên và các phép tính",
+"lop": 5,
+"yccd": "Giải quyết được vấn đề gắn với việc giải các bài toán có đến bốn bước tính liên quan đến các phép tính về số tự nhiên; liên quan đến quan hệ phụ thuộc trực tiếp và đơn giản.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_05_SO_PS_ONTAP_RUTGON",
+"ten": "Ôn tập phân số và các phép tính với phân số",
+"lop": 5,
+"yccd": "Rút gọn được phân số.",
+"tukhoa": "mẫu số, phân số, rút gọn, tử số"
+},
+{
+"id": "TH_05_SO_PS_ONTAP_QUYDONG_SS",
+"ten": "Ôn tập phân số và các phép tính với phân số",
+"lop": 5,
+"yccd": "Quy đồng, so sánh, xếp thứ tự được các phân số trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại.",
+"tukhoa": "mẫu số, phân số, quy đồng, tử số"
+},
+{
+"id": "TH_05_SO_PS_4PT",
+"ten": "Ôn tập phân số và các phép tính với phân số",
+"lop": 5,
+"yccd": "Thực hiện được phép cộng, phép trừ các phân số trong trường hợp có một mẫu số chia hết cho các mẫu số còn lại và nhân, chia phân số.",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_05_SO_PS_CONGTRU_TICH_MS",
+"ten": "Ôn tập phân số và các phép tính với phân số",
+"lop": 5,
+"yccd": "Thực hiện được phép cộng, phép trừ hai phân số bằng cách lấy mẫu số chung là tích của hai mẫu số.",
+"tukhoa": "cộng, mẫu số, phân số, phép cộng, phép trừ, trừ, tử số"
+},
+{
+"id": "TH_05_SO_PS_THAPPHAN",
+"ten": "Ôn tập phân số và các phép tính với phân số",
+"lop": 5,
+"yccd": "Nhận biết được phân số thập phân và cách viết phân số thập phân ở dạng hỗn số.",
+"tukhoa": "hỗn số, mẫu số, phân số, phân số thập phân, tử số"
+},
+{
+"id": "TH_05_SO_BAITOAN_PS_L5",
+"ten": "Ôn tập phân số và các phép tính với phân số",
+"lop": 5,
+"yccd": "Giải quyết được vấn đề gắn với việc giải các bài toán (có một hoặc một vài bước tính) liên quan đến các phép tính về phân số.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán, mẫu số, phân số, tử số"
+},
+{
+"id": "TH_05_SO_PS_CONG_L5",
+"ten": "Ôn tập phân số và các phép tính với phân số",
+"lop": 5,
+"yccd": "Thực hiện được phép cộng các phân số (trường hợp có một mẫu số chia hết cho các mẫu số còn lại).",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_05_SO_PS_TRU_L5",
+"ten": "Ôn tập phân số và các phép tính với phân số",
+"lop": 5,
+"yccd": "Thực hiện được phép trừ các phân số (trường hợp có một mẫu số chia hết cho các mẫu số còn lại).",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_05_SO_PS_NHAN_L5",
+"ten": "Ôn tập phân số và các phép tính với phân số",
+"lop": 5,
+"yccd": "Thực hiện được phép nhân phân số.",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_05_SO_PS_CHIA_L5",
+"ten": "Ôn tập phân số và các phép tính với phân số",
+"lop": 5,
+"yccd": "Thực hiện được phép chia phân số.",
+"tukhoa": "mẫu số, phân số, tử số"
+},
+{
+"id": "TH_05_SO_STP_DOCVIET",
+"ten": "Số thập phân",
+"lop": 5,
+"yccd": "Đọc, viết được số thập phân.",
+"tukhoa": "dấu phẩy, phần nguyên, phần thập phân, số thập phân"
+},
+{
+"id": "TH_05_SO_STP_CAUTAO",
+"ten": "Số thập phân",
+"lop": 5,
+"yccd": "Nhận biết được số thập phân gồm phần nguyên, phần thập phân và hàng của số thập phân.",
+"tukhoa": "dấu phẩy, phần nguyên, phần thập phân, số thập phân"
+},
+{
+"id": "TH_05_SO_STP_DOLUONG",
+"ten": "Số thập phân",
+"lop": 5,
+"yccd": "Thể hiện được các số đo đại lượng bằng cách dùng số thập phân.",
+"tukhoa": "dấu phẩy, phần nguyên, phần thập phân, số thập phân"
+},
+{
+"id": "TH_05_SO_STP_SOSANH",
+"ten": "So sánh các số thập phân",
+"lop": 5,
+"yccd": "Nhận biết được cách so sánh hai số thập phân.",
+"tukhoa": "bé hơn, dấu phẩy, lớn hơn, phần nguyên, phần thập phân, so sánh, số thập phân, xếp thứ tự"
+},
+{
+"id": "TH_05_SO_STP_SAPXEP",
+"ten": "So sánh các số thập phân",
+"lop": 5,
+"yccd": "Thực hiện được việc sắp xếp các số thập phân theo thứ tự (từ bé đến lớn hoặc ngược lại) trong một nhóm có không quá 4 số thập phân.",
+"tukhoa": "dấu phẩy, phần nguyên, phần thập phân, số thập phân"
+},
+{
+"id": "TH_05_SO_STP_LAMTRON",
+"ten": "Làm tròn số thập phân",
+"lop": 5,
+"yccd": "Làm tròn được một số thập phân tới số tự nhiên gần nhất hoặc tới số thập phân có một hoặc hai chữ số ở phần thập phân.",
+"tukhoa": "bán kính, chu vi, diện tích, dấu phẩy, hình tròn, làm tròn, phần nguyên, phần thập phân, số thập phân, tâm, đường kính, đường tròn"
+},
+{
+"id": "TH_05_SO_STP_CONGTRU",
+"ten": "Phép tính với số thập phân",
+"lop": 5,
+"yccd": "Thực hiện được phép cộng, phép trừ hai số thập phân.",
+"tukhoa": "cộng, dấu phẩy, phép cộng, phép trừ, phần nguyên, phần thập phân, số thập phân, trừ"
+},
+{
+"id": "TH_05_SO_STP_NHAN",
+"ten": "Phép tính với số thập phân",
+"lop": 5,
+"yccd": "Thực hiện được phép nhân một số với số thập phân có không quá hai chữ số ở dạng: a,b và 0,ab.",
+"tukhoa": "dấu phẩy, nhân, phép nhân, phần nguyên, phần thập phân, số thập phân"
+},
+{
+"id": "TH_05_SO_STP_CHIA",
+"ten": "Phép tính với số thập phân",
+"lop": 5,
+"yccd": "Thực hiện được phép chia một số với số thập phân có không quá hai chữ số khác không ở dạng: a,b và 0,ab.",
+"tukhoa": "chia, dấu phẩy, phép chia, phần nguyên, phần thập phân, số thập phân"
+},
+{
+"id": "TH_05_SO_STP_TINHCHAT",
+"ten": "Phép tính với số thập phân",
+"lop": 5,
+"yccd": "Vận dụng được tính chất của các phép tính với số thập phân và quan hệ giữa các phép tính đó trong thực hành tính toán.",
+"tukhoa": "dấu phẩy, phần nguyên, phần thập phân, số thập phân"
+},
+{
+"id": "TH_05_SO_STP_NHAMNHAN_10",
+"ten": "Phép tính với số thập phân",
+"lop": 5,
+"yccd": "Thực hiện được phép nhân nhẩm một số thập phân với 10; 100; 1000;... hoặc với 0,1; 0,01; 0,001;...",
+"tukhoa": "dấu phẩy, nhân, nhẩm, phép nhân, phần nguyên, phần thập phân, số thập phân, tính nhẩm"
+},
+{
+"id": "TH_05_SO_STP_NHAMCHIA_10",
+"ten": "Phép tính với số thập phân",
+"lop": 5,
+"yccd": "Thực hiện được phép chia nhẩm một số thập phân cho 10; 100; 1000;... hoặc cho 0,1; 0,01; 0,001;...",
+"tukhoa": "chia, dấu phẩy, nhẩm, phép chia, phần nguyên, phần thập phân, số thập phân, tính nhẩm"
+},
+{
+"id": "TH_05_SO_BAITOAN_STP",
+"ten": "Phép tính với số thập phân",
+"lop": 5,
+"yccd": "Giải quyết vấn đề gắn với việc giải các bài toán (có một hoặc một vài bước tính) liên quan đến các phép tính với các số thập phân.",
+"tukhoa": "bài toán, bài toán có lời văn, dấu phẩy, giải bài toán, phần nguyên, phần thập phân, số thập phân"
+},
+{
+"id": "TH_05_SO_STP_CONG",
+"ten": "Phép tính với số thập phân",
+"lop": 5,
+"yccd": "Thực hiện được phép cộng hai số thập phân.",
+"tukhoa": "cộng, dấu phẩy, phép cộng, phép trừ, phần nguyên, phần thập phân, số thập phân, trừ"
+},
+{
+"id": "TH_05_SO_STP_TRU",
+"ten": "Phép tính với số thập phân",
+"lop": 5,
+"yccd": "Thực hiện được phép trừ hai số thập phân.",
+"tukhoa": "cộng, dấu phẩy, phép cộng, phép trừ, phần nguyên, phần thập phân, số thập phân, trừ"
+},
+{
+"id": "TH_05_SO_TS_PHANTRAM_KHAINIEM",
+"ten": "Tỉ số. Tỉ số phần trăm",
+"lop": 5,
+"yccd": "Nhận biết được tỉ số, tỉ số phần trăm của hai đại lượng cùng loại.",
+"tukhoa": "phần trăm, tỉ lệ, tỉ số"
+},
+{
+"id": "TH_05_SO_BAITOAN_TONG_HIEU_TI",
+"ten": "Tỉ số. Tỉ số phần trăm",
+"lop": 5,
+"yccd": "Giải quyết được một số vấn đề gắn với việc giải các bài toán liên quan đến: tìm hai số khi biết tổng (hoặc hiệu) và tỉ số của hai số đó; tính tỉ số phần trăm của hai số; tìm giá trị phần trăm của một số cho trước.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_05_SO_TI_LE_BANDO",
+"ten": "Tỉ số. Tỉ số phần trăm",
+"lop": 5,
+"yccd": "Nhận biết được tỉ lệ bản đồ. Vận dụng được tỉ lệ bản đồ để giải quyết một số tình huống thực tiễn.",
+"tukhoa": "tỉ lệ bản đồ"
+},
+{
+"id": "TH_05_SO_MTCT",
+"ten": "Máy tính cầm tay",
+"lop": 5,
+"yccd": "Làm quen với việc sử dụng máy tính cầm tay để thực hiện các phép tính cộng, trừ, nhân, chia các số tự nhiên; tính tỉ số phần trăm của hai số; tính giá trị phần trăm của một số cho trước.",
+"tukhoa": "máy tính cầm tay"
+},
+{
+"id": "TH_05_HH_DL_HINHTHANG_TRON_TG",
+"ten": "Quan sát, nhận biết hình phẳng và hình khối",
+"lop": 5,
+"yccd": "Nhận biết được hình thang, đường tròn, một số loại hình tam giác như tam giác nhọn, tam giác vuông, tam giác tù, tam giác đều.",
+"tukhoa": "bán kính, chu vi, diện tích, hình thang, hình tròn, tâm, đường kính, đường tròn"
+},
+{
+"id": "TH_05_HH_DL_HINHKHAITRIEN",
+"ten": "Quan sát, nhận biết hình phẳng và hình khối",
+"lop": 5,
+"yccd": "Nhận biết được hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ.",
+"tukhoa": "khai triển"
+},
+{
+"id": "TH_05_HH_DL_VE_THANG_BHANH_THOI",
+"ten": "Thực hành vẽ, lắp ghép, tạo hình",
+"lop": 5,
+"yccd": "Vẽ được hình thang, hình bình hành, hình thoi (sử dụng lưới ô vuông).",
+"tukhoa": "hình bình hành, hình thang, hình thoi, lưới ô vuông"
+},
+{
+"id": "TH_05_HH_DL_VE_DUONGCAO_TG",
+"ten": "Thực hành vẽ, lắp ghép, tạo hình",
+"lop": 5,
+"yccd": "Vẽ được đường cao của hình tam giác.",
+"tukhoa": null
+},
+{
+"id": "TH_05_HH_DL_VE_DUONGTRON_BK",
+"ten": "Thực hành vẽ, lắp ghép, tạo hình",
+"lop": 5,
+"yccd": "Vẽ được đường tròn có tâm và độ dài bán kính hoặc đường kính cho trước.",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, tâm, đường kính, đường tròn"
+},
+{
+"id": "TH_05_HH_DL_BAITOAN_HH_L5",
+"ten": "Thực hành vẽ, lắp ghép, tạo hình",
+"lop": 5,
+"yccd": "Giải quyết được một số vấn đề về đo, vẽ, lắp ghép, tạo hình gắn với một số hình phẳng và hình khối đã học, liên quan đến ứng dụng của hình học trong thực tiễn, liên quan đến nội dung các môn học như Mĩ thuật, Công nghệ, Tin học.",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán, tạ"
+},
+{
+"id": "TH_05_HH_DL_DT_KM2_HA",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 5,
+"yccd": "Nhận biết được các đơn vị đo diện tích: km2 (ki-lô-mét vuông), ha (héc-ta).",
+"tukhoa": "diện tích, héc-ta"
+},
+{
+"id": "TH_05_HH_DL_THETICH_KHAINIEM",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 5,
+"yccd": "Nhận biết được 'thể tích' thông qua một số biểu tượng cụ thể.",
+"tukhoa": null
+},
+{
+"id": "TH_05_HH_DL_TV_CM3_DM3_M3",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 5,
+"yccd": "Nhận biết được một số đơn vị đo thể tích thông dụng: cm3 (xăng-ti-mét khối), dm3 (đề-xi-mét khối), m3 (mét khối).",
+"tukhoa": "thể tích"
+},
+{
+"id": "TH_05_HH_DL_VANTOC_KMH_MS",
+"ten": "Biểu tượng đại lượng và đơn vị đo",
+"lop": 5,
+"yccd": "Nhận biết được vận tốc của một chuyển động đều; tên gọi, kí hiệu của một số đơn vị đo vận tốc: km/h (km/giờ), m/s (m/giây).",
+"tukhoa": "chuyển động đều, quãng đường, vận tốc"
+},
+{
+"id": "TH_05_HH_DL_DUNGCU_L5",
+"ten": "Thực hành đo đại lượng",
+"lop": 5,
+"yccd": "Sử dụng được một số dụng cụ thông dụng để thực hành cân, đo, đong, đếm, xem thời gian, mua bán với các đơn vị đo đại lượng và tiền tệ đã học.",
+"tukhoa": null
+},
+{
+"id": "TH_05_HH_DL_DOIDONVI_TV_TG",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 5,
+"yccd": "Thực hiện được việc chuyển đổi và tính toán với các số đo thể tích (cm3, dm3, m3) và số đo thời gian.",
+"tukhoa": "chuyển đổi đơn vị, thể tích, đổi đơn vị"
+},
+{
+"id": "TH_05_HH_DL_DT_TAMGIAC_THANG",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 5,
+"yccd": "Tính được diện tích hình tam giác, hình thang.",
+"tukhoa": "diện tích, hình thang, nhọn, tam giác, tù, vuông, đường cao, đều"
+},
+{
+"id": "TH_05_HH_DL_CHUVI_DT_TRON",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 5,
+"yccd": "Tính được chu vi và diện tích hình tròn.",
+"tukhoa": "bán kính, chu vi, diện tích, hình tròn, tâm, đường kính, đường tròn"
+},
+{
+"id": "TH_05_HH_DL_DT_TV_HOPCN_LP",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 5,
+"yccd": "Tính được diện tích xung quanh, diện tích toàn phần, thể tích của hình hộp chữ nhật, hình lập phương.",
+"tukhoa": "diện tích, diện tích xung quanh, hình hộp chữ nhật, hình lập phương, thể tích, toàn phần"
+},
+{
+"id": "TH_05_HH_DL_UOCLUONG_TV",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 5,
+"yccd": "Thực hiện được việc ước lượng thể tích trong một số trường hợp đơn giản (ví dụ: thể tích của hộp phấn viết bảng,...).",
+"tukhoa": "thể tích, ước lượng"
+},
+{
+"id": "TH_05_HH_DL_BAITOAN_TV_TG_DT",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 5,
+"yccd": "Giải quyết được một số vấn đề thực tiễn liên quan đến đo thể tích, dung tích, thời gian.",
+"tukhoa": "bài toán, bài toán có lời văn, diện tích, giải bài toán, thể tích"
+},
+{
+"id": "TH_05_HH_DL_BAITOAN_CHUYENDONG",
+"ten": "Tính toán với số đo đại lượng",
+"lop": 5,
+"yccd": "Giải quyết được một số vấn đề gắn với việc giải các bài toán liên quan đến chuyển động đều (tìm vận tốc, quãng đường, thời gian của một chuyển động đều).",
+"tukhoa": "bài toán, bài toán có lời văn, giải bài toán"
+},
+{
+"id": "TH_05_TK_XS_TKE_THUTHAP_L5",
+"ten": "Thu thập, phân loại, sắp xếp số liệu",
+"lop": 5,
+"yccd": "Thực hiện được việc thu thập, phân loại, so sánh, sắp xếp số liệu thống kê theo các tiêu chí cho trước.",
+"tukhoa": "số liệu, thống kê"
+},
+{
+"id": "TH_05_TK_XS_BDQUAT_DOC",
+"ten": "Đọc, mô tả biểu đồ hình quạt tròn",
+"lop": 5,
+"yccd": "Đọc và mô tả được các số liệu ở dạng biểu đồ hình quạt tròn.",
+"tukhoa": "biểu đồ hình quạt tròn, quạt tròn"
+},
+{
+"id": "TH_05_TK_XS_BDQUAT_SAPXEP",
+"ten": "Đọc, mô tả biểu đồ hình quạt tròn",
+"lop": 5,
+"yccd": "Sắp xếp được số liệu vào biểu đồ hình quạt tròn (không yêu cầu học sinh vẽ hình).",
+"tukhoa": "biểu đồ hình quạt tròn, quạt tròn"
+},
+{
+"id": "TH_05_TK_XS_TKE_CHONBIEUDIEN",
+"ten": "Đọc, mô tả biểu đồ hình quạt tròn",
+"lop": 5,
+"yccd": "Lựa chọn được cách biểu diễn (bằng dãy số liệu, bảng số liệu, hoặc bằng biểu đồ) các số liệu thống kê.",
+"tukhoa": "số liệu, thống kê"
+},
+{
+"id": "TH_05_TK_XS_BDQUAT_NHANXET",
+"ten": "Hình thành, giải quyết vấn đề từ biểu đồ hình quạt tròn",
+"lop": 5,
+"yccd": "Nêu được một số nhận xét đơn giản từ biểu đồ hình quạt tròn.",
+"tukhoa": "biểu đồ hình quạt tròn, nhân, phép nhân, quạt tròn"
+},
+{
+"id": "TH_05_TK_XS_BDQUAT_QUYLUAT",
+"ten": "Hình thành, giải quyết vấn đề từ biểu đồ hình quạt tròn",
+"lop": 5,
+"yccd": "Làm quen với việc phát hiện vấn đề hoặc quy luật đơn giản dựa trên quan sát các số liệu từ biểu đồ hình quạt tròn.",
+"tukhoa": "biểu đồ hình quạt tròn, quạt tròn"
+},
+{
+"id": "TH_05_TK_XS_BDQUAT_GIAIVD",
+"ten": "Hình thành, giải quyết vấn đề từ biểu đồ hình quạt tròn",
+"lop": 5,
+"yccd": "Giải quyết được những vấn đề đơn giản liên quan đến các số liệu thu được từ biểu đồ hình quạt tròn.",
+"tukhoa": "biểu đồ hình quạt tròn, quạt tròn"
+},
+{
+"id": "TH_05_TK_XS_TKE_LIENHE",
+"ten": "Hình thành, giải quyết vấn đề từ biểu đồ hình quạt tròn",
+"lop": 5,
+"yccd": "Nhận biết được mối liên hệ giữa thống kê với các kiến thức khác trong môn Toán và trong thực tiễn (ví dụ: số thập phân, tỉ số phần trăm,...).",
+"tukhoa": "số liệu, thống kê"
+},
+{
+"id": "TH_05_TK_XS_XS_TISO",
+"ten": "Tỉ số mô tả khả năng xảy ra của sự kiện",
+"lop": 5,
+"yccd": "Sử dụng được tỉ số để mô tả số lần lặp lại của một khả năng xảy ra (nhiều lần) của một sự kiện trong một thí nghiệm so với tổng số lần thực hiện thí nghiệm đó ở những trường hợp đơn giản (ví dụ: sử dụng tỉ số 2/5 để mô tả 2 lần xảy ra khả năng 'mặt sấp đồng xu xuất hiện' của khi tung đồng xu 5 lần).",
+"tukhoa": "ngẫu nhiên, thí nghiệm, tung đồng xu, xác suất, xúc xắc"
+}
+]

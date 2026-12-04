@@ -1,0 +1,6642 @@
+{
+ "_meta": {
+  "mo_ta": "Nguồn bằng chứng cho lỗi hay gặp của 283 KC Toán lớp 1–5 (nhánh A, chuẩn bị Mốc 3).",
+  "dau_vao": "/home/claude/kc/enrich/kc_graph.json",
+  "sha256_dau_vao": "6e101fe2e2f1a274b8a3f334a09e96564fb4b39d19f5358a712115689b4a6c6e",
+  "ngay": "2026-12-04",
+  "phuong_phap": "Cào (WebSearch/WebFetch, khoảng 40 lượt tìm) → đọc trực tiếp từng nguồn → tóm tắt bằng lời mình → gom lỗi theo họ → khớp từng lỗi bằng luật trong build.py → kiểm độc lập bằng check.py.",
+  "trang_thai_dinh_nghia": {
+   "co_nguon": "Ít nhất một nguồn mô tả đúng lỗi này.",
+   "nguon_gan": "Nguồn mô tả lỗi cùng họ, chưa đúng hẳn lỗi này.",
+   "chua_co_nguon": "Chưa tìm được nguồn; để trống, không suy diễn."
+  },
+  "luu_y": "Lỗi chưa có nguồn không có nghĩa là lỗi sai; đó là chỗ giáo viên cần dựa vào kinh nghiệm lớp học. Tóm tắt nguồn là lời của người tổng hợp, không chép nguyên văn.",
+  "luat_khong_dung": []
+ },
+ "nguon": {
+  "S01": {
+   "tac_gia": "Dương Hữu Tòng",
+   "nam": 2013,
+   "ten": "Tìm hiểu sai lầm của học sinh khi học chủ đề phân số thông qua một thực nghiệm sư phạm",
+   "noi_dang": "Tạp chí Khoa học Trường ĐH Cần Thơ, Phần C, 25: 8–17",
+   "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/54/3765",
+   "tang": "A",
+   "pham_vi": "Việt Nam, lớp 5",
+   "tom_tat": "Thực nghiệm với học sinh lớp 5: so sánh phân số bằng cách so riêng tử và mẫu; coi phân số có tử, mẫu lớn hơn là lớn hơn; cùng tử thì coi mẫu lớn hơn là phân số lớn hơn; cộng khác mẫu bằng cộng tử với tử, mẫu với mẫu; mang quy tắc cộng sang phép nhân (quy đồng rồi nhân); chia phân số bằng chia riêng tử và mẫu; khi chia lại nhân thẳng hai phân số; cho rằng giữa 2/5 và 4/5 chỉ có một phân số."
+  },
+  "S02": {
+   "tac_gia": "Trần Ngọc Bích, Vũ Văn Tiến",
+   "nam": 2017,
+   "ten": "Khảo sát một số lỗi sai về sử dụng ngôn ngữ toán học của học sinh tiểu học trong học tập môn Toán",
+   "noi_dang": "Tạp chí Khoa học & Công nghệ ĐH Thái Nguyên, 163(03/1): 161–166",
+   "url": "https://jst.tnu.edu.vn/jst/article/download/1454/pdf",
+   "tang": "A",
+   "pham_vi": "Việt Nam, tiểu học",
+   "tom_tat": "Khảo sát học sinh tiểu học: đặt tính sai hoặc viết sai ký hiệu phép tính, gồm lệch cột (khoảng 40%); đọc sai số (khoảng 25%), đọc sai theo phương ngữ, đọc sai tên đơn vị; sai khi cộng có nhớ, nhân, chia, thứ tự thực hiện; bỏ đơn vị và nhầm quan hệ giữa các đơn vị; tìm thành phần chưa biết bằng phép tính ngược sai; tìm phân số của một số chỉ biết chia; khó với bài toán lịch (ngày ứng với thứ); nhầm câu hỏi với câu lời giải; chuyển lời văn, sơ đồ sang phép tính sai."
+  },
+  "S03": {
+   "tac_gia": "Lê Thái Bảo Thiên Trung, Tăng Minh Dũng, Lê Thanh Thái, Đào Thị Mai Xuân",
+   "nam": 2023,
+   "ten": "Tiến trình dạy học trực tuyến dựa trên đánh giá vì học tập: Nghiên cứu trường hợp tỉ số và tỉ số phần trăm ở lớp sáu",
+   "noi_dang": "Tạp chí Khoa học ĐHSP TP.HCM, 20(11): 1954–1966",
+   "url": "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/3806/3374/12456",
+   "tang": "A",
+   "pham_vi": "Việt Nam, lớp 6 (sát đầu ra lớp 5)",
+   "tom_tat": "Học sinh lớp 6: nhầm bài tìm phần trăm của một số với bài tìm một số khi biết phần trăm; dùng dấu % như một đơn vị gắn vào kết quả; nhầm đường kính với bán kính."
+  },
+  "S04": {
+   "tac_gia": "J. S. Brown, R. R. Burton và cộng sự",
+   "nam": 1977,
+   "ten": "Aspects of a Theory for Automated Student Modelling (BBN Report 3549)",
+   "noi_dang": "Bolt Beranek & Newman, lưu tại DTIC",
+   "url": "https://apps.dtic.mil/sti/pdfs/ADA043271.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế, tiểu học",
+   "tom_tat": "Mô hình hoá 'lỗi thủ tục' trong cộng trừ nhiều chữ số: mỗi cột lấy chữ số lớn trừ chữ số bé bất kể trên dưới; đặt hai số căn lề trái nên lệch cột; nhiều biến thể sai khi nhớ (cộng nhớ vào sai cột, viết số nhớ thành chữ số của kết quả, chỉ nhớ khi cột trên trống); sai bảng cộng trừ."
+  },
+  "S05": {
+   "tac_gia": "The IRIS Center, Vanderbilt University",
+   "nam": 2016,
+   "ten": "Mathematics: Identifying and Addressing Student Errors (case study, cập nhật 2025)",
+   "noi_dang": "IRIS Center, Peabody College",
+   "url": "https://iris.peabody.vanderbilt.edu/mcontent/cs_parent/ics_matherr",
+   "tang": "B",
+   "pham_vi": "Quốc tế, tiểu học",
+   "tom_tat": "Danh mục mẫu lỗi tính toán để giáo viên chẩn đoán: quên nhớ hoặc quên mượn; mượn qua chữ số 0 sai; chọn sai phép tính; lấy số bé trừ số lớn ở mỗi cột; cộng trừ phân số bằng cộng trừ riêng tử và mẫu; chia phân số không đảo phân số chia; nhân phân số không nhân mẫu; đổi hỗn số sai; không thẳng dấu phẩy khi cộng trừ số thập phân; không đếm chữ số thập phân khi nhân chia; hiểu sai giá trị hàng (cộng hết các chữ số, đảo chữ số trong kết quả); chưa thuộc bảng tính."
+  },
+  "S06": {
+   "tac_gia": "V. Steinle, K. Stacey",
+   "nam": 2004,
+   "ten": "A Longitudinal Study of Students' Understanding of Decimal Notation: An Overview and Refined Results",
+   "noi_dang": "Kỷ yếu MERGA 27",
+   "url": "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2004%20Annual%20Conference%20Proceedings/RP652004%20Steinle%20Stacey.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Úc), lớp 4–10",
+   "tom_tat": "Nghiên cứu dọc: kiểu 'dài hơn là lớn hơn' (chọn số thập phân nhiều chữ số hơn, gốc ở tư duy số tự nhiên) rất phổ biến ở tiểu học (khoảng 71% có lúc mắc); kiểu 'ngắn hơn là lớn hơn' kéo dài 10–20% ở trung học."
+  },
+  "S07": {
+   "tac_gia": "L. Byrge, L. B. Smith, K. S. Mix",
+   "nam": 2014,
+   "ten": "Beginnings of Place Value: How Preschoolers Write Three-Digit Numbers",
+   "noi_dang": "Child Development, 85(2): 437–443",
+   "url": "https://cogdev.lab.indiana.edu/research/byrge_smith_mix.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Mỹ), 4–6 tuổi",
+   "tom_tat": "Trẻ viết số theo đúng thứ tự đọc nhưng chèn thêm 0, 00 hoặc 100 (viết 'sáu trăm bốn mươi hai' thành 600402); kiểu lỗi này chiếm ưu thế ở trẻ 5–6 tuổi và còn gặp ở tuổi đi học."
+  },
+  "S08": {
+   "tac_gia": "M. Drake",
+   "nam": 2014,
+   "ten": "Learning to measure length: The problem with the school ruler",
+   "noi_dang": "Australian Primary Mathematics Classroom, 19(3)",
+   "url": "https://files.eric.ed.gov/fulltext/EJ1093323.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế, tiểu học (dẫn NAEP 2003)",
+   "tom_tat": "Lỗi dùng thước: tính vạch đầu tiên là 1 nên thừa một đơn vị (23% học sinh lớp 4 trong NAEP 2003); đặt mép vật vào đầu thước hoặc vạch 1 thay vì vạch 0; chỉ đọc số ở đầu cuối của vật khi vật không đặt ở 0; cộng thừa một đơn vị cho phần lẻ; vẽ thước không chia đều."
+  },
+  "S09": {
+   "tac_gia": "M. Hourigan, A. Leavy",
+   "nam": 2015,
+   "ten": "What's a real 2D shape? Designing appropriate geometric instruction",
+   "noi_dang": "Australian Primary Mathematics Classroom, 20(1)",
+   "url": "https://www.mic.ul.ie/sites/default/files/uploads/146/2015%20APMC_HouriganLeavy_RealShape_Polygons2D.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Ireland), lớp 5",
+   "tom_tat": "Học sinh lớp 5 phụ thuộc hình mẫu: không nhận hình vuông đặt nghiêng, tam giác lộn ngược; nhận dạng theo dáng tổng thể hoặc vật quen thuộc; không thấy hình không điển hình vẫn thuộc họ tứ giác, ngũ giác."
+  },
+  "S10": {
+   "tac_gia": "M. DeWolf, S. Vosniadou",
+   "nam": 2011,
+   "ten": "The Whole Number Bias in Fraction Magnitude Comparisons with Adults",
+   "noi_dang": "Proceedings of the Cognitive Science Society 33",
+   "url": "https://escholarship.org/content/qt0vw4p1c2/qt0vw4p1c2.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế, người lớn (dẫn Ni & Zhou 2005 về học sinh)",
+   "tom_tat": "Thiên lệch số tự nhiên khi so sánh phân số: 'tử và mẫu càng lớn thì phân số càng lớn' vẫn còn ở người lớn; dẫn Ni & Zhou (2005) rằng học sinh hay đem tính chất số tự nhiên sang phân số."
+  },
+  "S11": {
+   "tac_gia": "Queensland Curriculum & Assessment Authority",
+   "nam": 2026,
+   "ten": "Improving thinking about fractions, Years 2–6: misconceptions",
+   "noi_dang": "QCAA (cơ quan chương trình bang Queensland)",
+   "url": "https://www.qcaa.qld.edu.au/downloads/aciqv9/general-resources/ac9_gc_num_improving_thinking_fractions_yr2-6_misconceptions.pdf",
+   "tang": "B",
+   "pham_vi": "Quốc tế (Úc), lớp 2–6",
+   "tom_tat": "Ngộ nhận phân số lớp 2–6: gọi 'một nửa' khi chia hai mà không cần bằng nhau; mẫu lớn hơn thì phân số lớn hơn (1/8 > 1/2); cộng 1/2 + 1/4 thành 2/6; cho rằng phân số bằng nhau phải cùng mẫu."
+  },
+  "S12": {
+   "tac_gia": "The Open University (TESS-India)",
+   "nam": 2024,
+   "ten": "TI-AIE: Using rich tasks: area and perimeter — Issues with learning about area and perimeter",
+   "noi_dang": "OpenLearn Create",
+   "url": "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3",
+   "tang": "B",
+   "pham_vi": "Tài liệu bồi dưỡng giáo viên",
+   "tom_tat": "Học sinh lẫn diện tích với chu vi; chỉ thuộc công thức; chưa hiểu chu vi là độ dài còn diện tích đo bằng đơn vị vuông."
+  },
+  "S13": {
+   "tac_gia": "E. J. Knuth, A. C. Stephens, N. M. McNeil, M. W. Alibali",
+   "nam": 2006,
+   "ten": "Does understanding the equal sign matter? Evidence from solving equations",
+   "noi_dang": "Journal for Research in Mathematics Education, 37(4): 297–312",
+   "url": "https://labweb.education.wisc.edu/knuth/taar/papers_rep_pub/JRME2006.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Mỹ), lớp 6–8",
+   "tom_tat": "Quan niệm 'dấu bằng là báo ra kết quả' thay vì 'hai vế bằng nhau' rất phổ biến (khoảng một nửa học sinh lớp 6 và 8), ảnh hưởng tới việc giải bài tìm số chưa biết."
+  },
+  "S14": {
+   "tac_gia": "E. Fischbein, D. Schnarch",
+   "nam": 1997,
+   "ten": "The Evolution With Age of Probabilistic, Intuitively Based Misconceptions",
+   "noi_dang": "Journal for Research in Mathematics Education, 28(1): 96–105",
+   "url": "https://wwwg.uni-klu.ac.at/stochastik.schule/IEJME_FINAL_IEJME_FINAL/P05/Fischbein_Schnarch_1997.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế, lớp 5 đến đại học",
+   "tom_tat": "Ngộ nhận xác suất theo tuổi: sau một chuỗi kết quả giống nhau thì cho rằng kết quả đó ít ra hơn (ngộ nhận con bạc), giảm dần theo tuổi; tính đại diện (dãy trông ngẫu nhiên thì dễ ra hơn)."
+  },
+  "S15": {
+   "tac_gia": "S. R. Powell, J. M. Namkung, X. Lin",
+   "nam": 2022,
+   "ten": "An investigation of using keywords to solve word problems",
+   "noi_dang": "The Elementary School Journal, 122(3): 452–473 (doi 10.1086/717888); đọc qua bài tổng hợp của Iowa Reading Research Center, 13/5/2025",
+   "url": "https://irrc.education.uiowa.edu/node/2496",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Mỹ), tiểu học",
+   "tom_tat": "Chiến lược chọn phép tính theo từ khoá ('thêm' là cộng, 'còn lại' là trừ) chỉ hợp bài một bước đơn giản, gây sai khi từ khoá đánh lừa, bài không có từ khoá hoặc bài nhiều bước; làm học sinh tìm chữ thay vì đọc hiểu."
+  },
+  "S16": {
+   "tac_gia": "M. Mitchelmore, P. White",
+   "nam": 1996,
+   "ten": "Young Students' Interpretations of Physical Angle Situations",
+   "noi_dang": "Kỷ yếu MERGA 19",
+   "url": "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/1996%20Annual%20Conference%20Proceedings/RP_Mitchelmore_White_1996.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Úc), lớp 2",
+   "tom_tat": "Học sinh lớp 2 khó nhận góc khi không thấy rõ hai cạnh, hay đặt lệch đỉnh góc, không căn cạnh; quan niệm góc là 'góc nhọn', 'khoảng giữa hai đường'."
+  },
+  "S17": {
+   "tac_gia": "CPP & BSCS RESPeCT",
+   "nam": 2017,
+   "ten": "Handout 3.5: Misconceptions related to angles (Grade 4)",
+   "noi_dang": "Tài liệu bồi dưỡng giáo viên lớp 4",
+   "url": "https://www.cpp.edu/respect/resources/documents_4th/pdlg/3.5-misconceptions-related-to-angles.pdf",
+   "tang": "B",
+   "pham_vi": "Quốc tế (Mỹ), lớp 4",
+   "tom_tat": "Học sinh cho rằng khoảng trống giữa hai cạnh càng rộng thì góc càng lớn, do ảo giác thị giác."
+  },
+  "S18": {
+   "tac_gia": "T. Francome (Centre for Mathematical Cognition, Loughborough University)",
+   "nam": 2021,
+   "ten": "Can Empty Protractors Help Pupils to Measure Angles?",
+   "noi_dang": "Blog CMC, ĐH Loughborough, 13/4/2021",
+   "url": "https://blog.lboro.ac.uk/cmc/?p=131",
+   "tang": "C",
+   "pham_vi": "Quốc tế (Anh), tiểu học",
+   "tom_tat": "Ngộ nhận về góc: cạnh dài hơn thì góc lớn hơn; cung vẽ to hơn thì góc lớn hơn; coi góc là khoảng cách giữa hai đầu cạnh. Lỗi dùng thước đo góc: không đặt tâm trùng đỉnh, không căn vạch 0, đọc nhầm thang số."
+  },
+  "S19": {
+   "tac_gia": "Wikipedia (tổng hợp Frobisher 1999, Levenson–Tsamir–Tirosh 2007 và các nghiên cứu khác)",
+   "nam": 2026,
+   "ten": "Parity of zero — Students' knowledge",
+   "noi_dang": "Wikipedia tiếng Anh",
+   "url": "https://en.wikipedia.org/wiki/Parity_of_zero",
+   "tang": "C",
+   "pham_vi": "Quốc tế (Anh, Mỹ), lớp 2–6",
+   "tom_tat": "Theo Frobisher (1999), chỉ khoảng một nửa học sinh lớp 2–6 xác định 0 là số chẵn; nhiều em cho 0 không chẵn không lẻ."
+  },
+  "S20": {
+   "tac_gia": "NFER",
+   "nam": 2020,
+   "ten": "A closer focus: common misconceptions in maths",
+   "noi_dang": "National Foundation for Educational Research (Anh)",
+   "url": "https://www.nfer.ac.uk/assessments/a-closer-focus-common-misconceptions-in-maths",
+   "tang": "B",
+   "pham_vi": "Quốc tế (Anh), lớp 3–6",
+   "tom_tat": "Từ bài kiểm tra NFER: nhân nhiều chữ số đặt chữ số hàng chục như hàng đơn vị; tính từ trái sang phải bỏ qua thứ tự thực hiện; đổi lít ra mililít nhân 100 thay vì 1000; cho rằng một giờ có 100 phút; viết giờ 12 giờ khi đề yêu cầu 24 giờ; không nhớ số ngày của các tháng."
+  },
+  "S21": {
+   "tac_gia": "J. M. Watson, B. A. Kelly",
+   "nam": 2003,
+   "ten": "Inference From a Pictograph: Statistical Literacy in Action",
+   "noi_dang": "Kỷ yếu MERGA 26",
+   "url": "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2003%20Annual%20Conference%20Proceedings/RR_watsonja.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Úc), lớp 3–9",
+   "tom_tat": "Học sinh rút kết luận từ biểu đồ tranh dựa vào kinh nghiệm riêng, kể chuyện hoặc 'cân bằng' thay vì dựa vào số liệu (rõ nhất ở lớp 3); dẫn Pereira-Mendoza & Mellor (1991) về lỗi đọc thang chia của biểu đồ ở lớp 4 và 6."
+  },
+  "S22": {
+   "tac_gia": "Wikipedia (tổng hợp các thí nghiệm bảo toàn của Piaget)",
+   "nam": 2026,
+   "ten": "Conservation (psychology)",
+   "noi_dang": "Wikipedia tiếng Anh",
+   "url": "https://en.wikipedia.org/wiki/Conservation_(psychology)",
+   "tang": "C",
+   "pham_vi": "Quốc tế, 4–11 tuổi",
+   "tom_tat": "Trẻ chưa bảo toàn cho rằng hàng đồ vật trải dài hơn thì nhiều hơn, cốc cao hẹp chứa nhiều nước hơn, vật đổi hình thì đổi lượng hoặc khối lượng; bảo toàn số lượng thường đạt khoảng 6–8 tuổi, khối lượng khoảng 9 tuổi, thể tích khoảng 11 tuổi."
+  },
+  "S23": {
+   "tac_gia": "S. J. Russell, J. Mokros",
+   "nam": 1996,
+   "ten": "What do children understand about average?",
+   "noi_dang": "Teaching Children Mathematics, 2(6): 360–364 (tóm tắt tại CAUSEweb)",
+   "url": "https://www.causeweb.org/cause/node/6253",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Mỹ), lớp 4–8",
+   "tom_tat": "Học sinh lẫn 'trung bình' với số xuất hiện nhiều nhất hoặc số ở giữa; khó nối dãy số liệu với giá trị trung bình của nó."
+  },
+  "S24": {
+   "tac_gia": "M. Soltanlou, S. Pixner, H.-C. Nuerk",
+   "nam": 2015,
+   "ten": "Contribution of working memory in multiplication fact network in children may shift from verbal to visuo-spatial",
+   "noi_dang": "Frontiers in Psychology, 6: 1062",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.01062/full",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Áo), lớp 3–4",
+   "tom_tat": "Lỗi bảng nhân phổ biến là lỗi 'cùng bảng của thừa số': kết quả sai là một tích liền kề trong bảng của một thừa số (7 × 4 trả lời 24)."
+  },
+  "S25": {
+   "tac_gia": "The Open University (TESS-India)",
+   "nam": 2024,
+   "ten": "Common misconceptions about proportional reasoning",
+   "noi_dang": "OpenLearn Create",
+   "url": "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57317&section=3",
+   "tang": "B",
+   "pham_vi": "Tài liệu bồi dưỡng giáo viên",
+   "tom_tat": "Học sinh so sánh theo hiệu (hơn kém bao nhiêu) khi cần so sánh theo lần; chỉ hiểu phép nhân là cộng lặp nên khó với quan hệ 'gấp bao nhiêu lần'."
+  },
+  "S26": {
+   "tac_gia": "N. C. Johnson, A. C. Turrou, B. G. McMillan, M. C. Raygoza, M. L. Franke",
+   "nam": 2019,
+   "ten": "\"Can you help me count these pennies?\": Surfacing preschoolers' understandings of counting",
+   "noi_dang": "Mathematical Thinking and Learning, 21(4): 237–264",
+   "url": "https://www.sci.sdsu.edu/crmse/msed/papers/johnson_et_al_2019_mtl.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Mỹ), mẫu giáo",
+   "tom_tat": "Khi đếm trẻ hay đếm lặp một vật, mất tương ứng một–một sau một số vật, bỏ số trong dãy đếm (hay bỏ 13, 15); dẫn Gelman & Gallistel (1978) và Fuson (1988)."
+  },
+  "S27": {
+   "tac_gia": "M. Mitchelmore",
+   "nam": 1992,
+   "ten": "Why Children Do Not Draw Parallels",
+   "noi_dang": "Kỷ yếu MERGA 15",
+   "url": "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/1992%20Annual%20Conference%20Proceedings/RP_Mitchelmore_1992.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Úc), lớp 1 và 4",
+   "tom_tat": "Trẻ khó nhận và vẽ cặp đường song song đặt xiên; nhận nhầm cặp đường xiên không song song là song song; vẽ lệch quá 5 độ (62%) nhưng vẫn cho là song song; hình có nhiều đường làm trẻ khó tách cặp đường cần xét."
+  },
+  "S28": {
+   "tac_gia": "A. Ho, H. McMaster",
+   "nam": 2019,
+   "ten": "Is 'Capacity' Volume? Understandings of 11 to 12-year-old Children",
+   "noi_dang": "Kỷ yếu MERGA 42 (ERIC ED604312)",
+   "url": "https://files.eric.ed.gov/fulltext/ED604312.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Úc), lớp 6–7",
+   "tom_tat": "Học sinh lẫn thể tích với dung tích; nghĩ đơn vị khối chỉ dùng được khi xếp vừa khít khối lập phương; không nối 1 ml với 1 cm³."
+  },
+  "S29": {
+   "tac_gia": "L. Smith (NCETM)",
+   "nam": 2026,
+   "ten": "Teaching time without tears: rethinking how we teach time in Key Stages 1 and 2",
+   "noi_dang": "NCETM (Anh), 14/5/2026",
+   "url": "https://www.ncetm.org.uk/features/teaching-time-without-tears-rethinking-how-we-teach-time-in-key-stages-1-and-2",
+   "tang": "B",
+   "pham_vi": "Quốc tế (Anh), lớp 1–6",
+   "tom_tat": "Trẻ lẫn kim giờ với kim phút vì cùng gọi là 'kim' nhưng đo hai đại lượng khác nhau; 0 phút và 60 phút nằm cùng một vị trí trên mặt đồng hồ gây khó hiểu."
+  },
+  "S30": {
+   "tac_gia": "M. Ding, X. Li, R. Hassler, E. Barnett",
+   "nam": 2019,
+   "ten": "Understanding the properties of operations: a cross-cultural analysis",
+   "noi_dang": "International Journal of Mathematical Education in Science and Technology",
+   "url": "https://sites.temple.edu/nsfcareerakt/files/2019/08/Ding-et-al_2019_Property.pdf",
+   "tang": "A",
+   "pham_vi": "Quốc tế (Mỹ, Trung Quốc), tiểu học",
+   "tom_tat": "Học sinh Mỹ lẫn tính chất giao hoán với kết hợp; hiểu tính chất phân phối yếu, chủ yếu coi là 'tách số', ít dùng được chiều ngược lại."
+  }
+ },
+ "loi": [
+  {
+   "id": "TH_01_SO_CHUC_DONVI#L1",
+   "kc": "TH_01_SO_CHUC_DONVI",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Coi một bó 10 que như một que",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_CHUC_DONVI#L2",
+   "kc": "TH_01_SO_CHUC_DONVI",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhầm số tròn chục 40 với 4",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_DEMVIET_10#L1",
+   "kc": "TH_01_SO_DEMVIET_10",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đếm lặp hoặc bỏ sót đồ vật",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S26"
+   ],
+   "can_cu": "Trẻ đếm lặp một vật hoặc mất tương ứng một–một.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_DEMVIET_10#L2",
+   "kc": "TH_01_SO_DEMVIET_10",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Viết ngược chữ số (2 và 5, 6 và 9)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_DEMVIET_20#L1",
+   "kc": "TH_01_SO_DEMVIET_20",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết \"mười lăm\" thành 105",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S07"
+   ],
+   "can_cu": "Viết số theo thứ tự đọc và chèn thêm 0 hoặc 100.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_DEMVIET_20#L2",
+   "kc": "TH_01_SO_DEMVIET_20",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Viết 15 thành 51",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn liệt kê đảo chữ số như một lỗi giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_DEMVIET_100#L1",
+   "kc": "TH_01_SO_DEMVIET_100",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết theo cách đọc: \"ba mươi tư\" thành 304",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S07"
+   ],
+   "can_cu": "Viết số theo thứ tự đọc và chèn thêm 0 hoặc 100.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_DEMVIET_100#L2",
+   "kc": "TH_01_SO_DEMVIET_100",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Đọc 55 thành \"năm mươi năm\"",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nguồn Việt Nam ghi nhận học sinh tiểu học đọc sai số (khoảng 25%); chưa tách riêng kiểu lỗi này.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_01_SO_SOSANH_10#L1",
+   "kc": "TH_01_SO_SOSANH_10",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "So sánh theo cỡ đồ vật thay vì số lượng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S22"
+   ],
+   "can_cu": "Trẻ chưa bảo toàn số lượng cho rằng hàng trải dài hơn thì nhiều hơn.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_SOSANH_10#L2",
+   "kc": "TH_01_SO_SOSANH_10",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhầm dấu > và <",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_SOSANH_100#L1",
+   "kc": "TH_01_SO_SOSANH_100",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "So sánh chữ số hàng đơn vị trước (cho 29 > 31)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_SOSANH_100#L2",
+   "kc": "TH_01_SO_SOSANH_100",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhầm dấu > và <",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_CONGTRU_YNGHIA#L1",
+   "kc": "TH_01_SO_CONGTRU_YNGHIA",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Thấy \"thêm\" hay \"bớt\" vẫn chọn sai phép",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S15",
+    "S02"
+   ],
+   "can_cu": "Cùng họ chọn phép tính không theo nghĩa bài toán.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_01_SO_CONGTRU_YNGHIA#L2",
+   "kc": "TH_01_SO_CONGTRU_YNGHIA",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Lấy số bé trừ số lớn (3 − 5)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_CONGTRU_2DAU#L1",
+   "kc": "TH_01_SO_CONGTRU_2DAU",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Tính từ phải sang trái",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_CONGTRU_2DAU#L2",
+   "kc": "TH_01_SO_CONGTRU_2DAU",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Quên kết quả bước đầu, tính lại từ số đầu",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_BAITOAN_YN#L1",
+   "kc": "TH_01_SO_BAITOAN_YN",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Thấy hai số là chọn phép cộng",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S15",
+    "S02"
+   ],
+   "can_cu": "Cùng họ chọn phép tính không theo nghĩa bài toán.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_01_SO_BAITOAN_YN#L2",
+   "kc": "TH_01_SO_BAITOAN_YN",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Viết phép tính không khớp tranh",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Cùng họ chuyển sơ đồ, hình vẽ sang phép tính sai.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_01_SO_BAITOANLOIVAN#L1",
+   "kc": "TH_01_SO_BAITOANLOIVAN",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Chọn phép tính theo từ khoá (\"thêm\" luôn là cộng)",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S15"
+   ],
+   "can_cu": "Chọn phép tính theo từ khoá gây sai khi từ khoá đánh lừa hoặc bài nhiều bước.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_BAITOANLOIVAN#L2",
+   "kc": "TH_01_SO_BAITOANLOIVAN",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Câu trả lời không đúng câu hỏi",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh nhầm câu hỏi với câu lời giải.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_01_SO_CONG100_KN#L1",
+   "kc": "TH_01_SO_CONG100_KN",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đặt tính lệch hàng, cộng chục với đơn vị",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02",
+    "S04"
+   ],
+   "can_cu": "Khoảng 40% học sinh đặt tính sai hoặc viết sai ký hiệu phép tính (gồm lệch cột); mô hình lỗi căn lề trái.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_01_SO_CONG100_KN#L2",
+   "kc": "TH_01_SO_CONG100_KN",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Ghép sai kết quả các cột",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S04"
+   ],
+   "can_cu": "Cùng họ lỗi thủ tục cộng trừ theo cột.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_TRU100_KN#L1",
+   "kc": "TH_01_SO_TRU100_KN",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đặt tính lệch hàng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02",
+    "S04"
+   ],
+   "can_cu": "Khoảng 40% học sinh đặt tính sai hoặc viết sai ký hiệu phép tính (gồm lệch cột); mô hình lỗi căn lề trái.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_01_SO_TRU100_KN#L2",
+   "kc": "TH_01_SO_TRU100_KN",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Ở mỗi cột lấy số lớn trừ số bé bất kể trên dưới",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S04",
+    "S05"
+   ],
+   "can_cu": "Lỗi lấy số lớn trừ số bé ở mỗi cột bất kể trên dưới.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_NHAMCONG10#L1",
+   "kc": "TH_01_SO_NHAMCONG10",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đếm thêm tính cả số bắt đầu (4 + 3 = 6)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_NHAMTRU10#L1",
+   "kc": "TH_01_SO_NHAMTRU10",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đếm lùi tính cả số bắt đầu (7 − 3 = 5)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_NHAMCONG_TRONCHUC#L1",
+   "kc": "TH_01_SO_NHAMCONG_TRONCHUC",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết thiếu chữ số 0 (30 + 20 = 5)",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_SO_NHAMTRU_TRONCHUC#L1",
+   "kc": "TH_01_SO_NHAMTRU_TRONCHUC",
+   "lop": 1,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết thiếu chữ số 0 (50 − 20 = 3)",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_VITRI_KHONGGIAN#L1",
+   "kc": "TH_01_HH_DL_VITRI_KHONGGIAN",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhầm phải trái khi nhìn người đối diện",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_VITRI_KHONGGIAN#L2",
+   "kc": "TH_01_HH_DL_VITRI_KHONGGIAN",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm trước sau khi đổi hướng nhìn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_HINHPHANG_COBAN#L1",
+   "kc": "TH_01_HH_DL_HINHPHANG_COBAN",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Không nhận ra hình vuông khi xoay nghiêng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Không nhận hình vuông đặt nghiêng do phụ thuộc hình mẫu.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_HINHPHANG_COBAN#L2",
+   "kc": "TH_01_HH_DL_HINHPHANG_COBAN",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Gọi hình chữ nhật là hình vuông",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Cùng họ không thấy hình đặc biệt vẫn thuộc họ hình rộng hơn.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_HINHKHOI_COBAN#L1",
+   "kc": "TH_01_HH_DL_HINHKHOI_COBAN",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhầm khối lập phương với hình vuông",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_HINHKHOI_COBAN#L2",
+   "kc": "TH_01_HH_DL_HINHKHOI_COBAN",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm khối hộp chữ nhật với khối lập phương",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_LAPGHEP#L1",
+   "kc": "TH_01_HH_DL_LAPGHEP",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Ghép chồng hình hoặc để hở",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_LAPGHEP#L2",
+   "kc": "TH_01_HH_DL_LAPGHEP",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Không xoay hình cho vừa chỗ",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_DAINGAN#L1",
+   "kc": "TH_01_HH_DL_DAINGAN",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "So sánh mà không đặt hai vật thẳng một đầu",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S08"
+   ],
+   "can_cu": "Cùng họ lỗi không căn điểm đầu khi đo, so độ dài.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_DAINGAN#L2",
+   "kc": "TH_01_HH_DL_DAINGAN",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Cho vật to hơn là dài hơn",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S22"
+   ],
+   "can_cu": "Cùng họ phán đoán theo một chiều nhìn thấy (chưa bảo toàn).",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_DODAI_CM#L1",
+   "kc": "TH_01_HH_DL_DODAI_CM",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Viết số đo thiếu đơn vị cm",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_01_HH_DL_TUANLE#L1",
+   "kc": "TH_01_HH_DL_TUANLE",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho rằng tuần chỉ có các ngày đi học",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_TUANLE#L2",
+   "kc": "TH_01_HH_DL_TUANLE",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm thứ tự các ngày trong tuần",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_GIODUNG#L1",
+   "kc": "TH_01_HH_DL_GIODUNG",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhầm kim ngắn với kim dài",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S29"
+   ],
+   "can_cu": "Lẫn kim giờ với kim phút.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_GIODUNG#L2",
+   "kc": "TH_01_HH_DL_GIODUNG",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đọc theo kim phút",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S29"
+   ],
+   "can_cu": "Cùng họ lẫn vai trò kim giờ, kim phút.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_DODAI_TUQUOC#L1",
+   "kc": "TH_01_HH_DL_DODAI_TUQUOC",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đặt gang tay chồng lên nhau hoặc để hở",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_DODAI_TUQUOC#L2",
+   "kc": "TH_01_HH_DL_DODAI_TUQUOC",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Không đếm số lần đo",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_DODAI_THUOC_CM#L1",
+   "kc": "TH_01_HH_DL_DODAI_THUOC_CM",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đặt vật không bắt đầu từ vạch 0",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S08"
+   ],
+   "can_cu": "Đặt vật ở vạch 1 hoặc tính vạch đầu là 1 nên thừa một đơn vị.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_DODAI_THUOC_CM#L2",
+   "kc": "TH_01_HH_DL_DODAI_THUOC_CM",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đếm vạch thay vì đếm khoảng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S08"
+   ],
+   "can_cu": "Đặt vật ở vạch 1 hoặc tính vạch đầu là 1 nên thừa một đơn vị.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_DOC_GIODUNG#L1",
+   "kc": "TH_01_HH_DL_DOC_GIODUNG",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đọc theo kim phút thành \"12 giờ\"",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S29"
+   ],
+   "can_cu": "Cùng họ lẫn vai trò kim giờ, kim phút.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_XEMLICH_NGAY#L1",
+   "kc": "TH_01_HH_DL_XEMLICH_NGAY",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhầm thứ với ngày (ngày 5 đọc là thứ Năm)",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nguồn ghi nhận học sinh khó với bài toán lịch (ngày ứng với thứ).",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_01_HH_DL_BAITOAN_DOLUONG#L1",
+   "kc": "TH_01_HH_DL_BAITOAN_DOLUONG",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Chọn sai đại lượng cho tình huống",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_01_HH_DL_BAITOAN_DOLUONG#L2",
+   "kc": "TH_01_HH_DL_BAITOAN_DOLUONG",
+   "lop": 1,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Quên đơn vị trong câu trả lời",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_SO_DEMVIET1000#L1",
+   "kc": "TH_02_SO_DEMVIET1000",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết \"ba trăm linh năm\" thành 3005",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S07"
+   ],
+   "can_cu": "Viết số theo thứ tự đọc và chèn thêm 0 hoặc 100.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_DEMVIET1000#L2",
+   "kc": "TH_02_SO_DEMVIET1000",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bỏ chữ số 0 ở giữa (305 viết 35)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_TRONTRAM#L1",
+   "kc": "TH_02_SO_TRONTRAM",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm 400 với 40",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_LIENTRUOC_SAU#L1",
+   "kc": "TH_02_SO_LIENTRUOC_SAU",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Số liền sau của 199 viết thành 1910",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S07"
+   ],
+   "can_cu": "Cùng họ viết ghép theo cách đọc.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_LIENTRUOC_SAU#L2",
+   "kc": "TH_02_SO_LIENTRUOC_SAU",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhầm liền trước với liền sau",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_VIETSO_TONG#L1",
+   "kc": "TH_02_SO_VIETSO_TONG",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết 352 = 3 + 5 + 2",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_VIETSO_TONG#L2",
+   "kc": "TH_02_SO_VIETSO_TONG",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bỏ hàng có chữ số 0 (405 viết 40 + 5)",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_TIASO#L1",
+   "kc": "TH_02_SO_TIASO",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đếm vạch sai khi mỗi vạch không là 1 đơn vị",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S08",
+    "S21"
+   ],
+   "can_cu": "Cùng họ lỗi đọc vạch chia, thang đo.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_TIASO#L2",
+   "kc": "TH_02_SO_TIASO",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bắt đầu đếm từ vạch 1 thay vì 0",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S08"
+   ],
+   "can_cu": "Đặt vật ở vạch 1 hoặc tính vạch đầu là 1 nên thừa một đơn vị.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_SOSANH1000#L1",
+   "kc": "TH_02_SO_SOSANH1000",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "So sánh từ hàng đơn vị",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_SOSANH1000#L2",
+   "kc": "TH_02_SO_SOSANH1000",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Cho số có tổng chữ số lớn hơn là số lớn hơn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_LONHON_BENHAT#L1",
+   "kc": "TH_02_SO_LONHON_BENHAT",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Bỏ sót một số trong nhóm",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_LONHON_BENHAT#L2",
+   "kc": "TH_02_SO_LONHON_BENHAT",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhầm yêu cầu lớn nhất với bé nhất",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_SAPXEP1000#L1",
+   "kc": "TH_02_SO_SAPXEP1000",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Sắp ngược chiều yêu cầu",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_SAPXEP1000#L2",
+   "kc": "TH_02_SO_SAPXEP1000",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bỏ sót hoặc lặp số",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_UOCLUONG_DOVAT#L1",
+   "kc": "TH_02_SO_UOCLUONG_DOVAT",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đếm từng cái thay vì nhóm theo chục",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_UOCLUONG_DOVAT#L2",
+   "kc": "TH_02_SO_UOCLUONG_DOVAT",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Ước lượng xa thực tế",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_CONGTRU_THANHPHAN#L1",
+   "kc": "TH_02_SO_CONGTRU_THANHPHAN",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm số bị trừ với số trừ",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Cùng họ lỗi dùng ngôn ngữ, thuật ngữ toán học.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_SO_CONGTRU_THANHPHAN#L2",
+   "kc": "TH_02_SO_CONGTRU_THANHPHAN",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Gọi kết quả phép trừ là tổng",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Cùng họ lỗi dùng ngôn ngữ, thuật ngữ toán học.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_SO_CONGTRU_2DAU_1000#L1",
+   "kc": "TH_02_SO_CONGTRU_2DAU_1000",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Tính từ phải sang trái",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_NHANCHIA_YNGHIA#L1",
+   "kc": "TH_02_SO_NHANCHIA_YNGHIA",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm 3 × 4 thành 3 + 4",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_NHANCHIA_YNGHIA#L2",
+   "kc": "TH_02_SO_NHANCHIA_YNGHIA",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chia không đều mà vẫn coi là phép chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S11"
+   ],
+   "can_cu": "Cùng họ chia mà không bảo đảm các phần bằng nhau.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_NHANCHIA_THANHPHAN#L1",
+   "kc": "TH_02_SO_NHANCHIA_THANHPHAN",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm số bị chia với số chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Cùng họ lỗi dùng ngôn ngữ, thuật ngữ toán học.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_SO_NHANCHIA_THANHPHAN#L2",
+   "kc": "TH_02_SO_NHANCHIA_THANHPHAN",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhầm thừa số với tích",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Cùng họ lỗi dùng ngôn ngữ, thuật ngữ toán học.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_SO_YNTHUC_PT#L1",
+   "kc": "TH_02_SO_YNTHUC_PT",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Chọn phép nhân khi các nhóm không bằng nhau",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_YNTHUC_PT#L2",
+   "kc": "TH_02_SO_YNTHUC_PT",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chọn phép tính theo từ khoá",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S15"
+   ],
+   "can_cu": "Chọn phép tính theo từ khoá gây sai khi từ khoá đánh lừa hoặc bài nhiều bước.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_BAITOAN_1BUOC#L1",
+   "kc": "TH_02_SO_BAITOAN_1BUOC",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Chọn phép tính theo từ khoá",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S15"
+   ],
+   "can_cu": "Chọn phép tính theo từ khoá gây sai khi từ khoá đánh lừa hoặc bài nhiều bước.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_BAITOAN_1BUOC#L2",
+   "kc": "TH_02_SO_BAITOAN_1BUOC",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Câu trả lời thiếu đơn vị",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_SO_BANGNHAN_2#L1",
+   "kc": "TH_02_SO_BANGNHAN_2",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm nhân với cộng (2 × 4 = 6)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_BANGNHAN_2#L2",
+   "kc": "TH_02_SO_BANGNHAN_2",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhớ sai tích liền kề",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S24"
+   ],
+   "can_cu": "Lỗi bảng nhân phổ biến là ra một tích liền kề trong bảng của thừa số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_BANGNHAN_5#L1",
+   "kc": "TH_02_SO_BANGNHAN_5",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm nhân với cộng (5 × 3 = 8)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_BANGNHAN_5#L2",
+   "kc": "TH_02_SO_BANGNHAN_5",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhớ sai tích liền kề (5 × 7 = 30)",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S24"
+   ],
+   "can_cu": "Lỗi bảng nhân phổ biến là ra một tích liền kề trong bảng của thừa số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_BANGCHIA_2#L1",
+   "kc": "TH_02_SO_BANGCHIA_2",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Không dùng bảng nhân để suy ra phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_BANGCHIA_2#L2",
+   "kc": "TH_02_SO_BANGCHIA_2",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Trừ thay vì chia (8 : 2 = 6)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_BANGCHIA_5#L1",
+   "kc": "TH_02_SO_BANGCHIA_5",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Không dùng bảng nhân để suy ra phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_BANGCHIA_5#L2",
+   "kc": "TH_02_SO_BANGCHIA_5",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Trừ thay vì chia (15 : 5 = 10)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_CONG1000_KN#L1",
+   "kc": "TH_02_SO_CONG1000_KN",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đặt tính lệch hàng khi hai số khác số chữ số",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02",
+    "S04"
+   ],
+   "can_cu": "Khoảng 40% học sinh đặt tính sai hoặc viết sai ký hiệu phép tính (gồm lệch cột); mô hình lỗi căn lề trái.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_SO_TRU1000_KN#L1",
+   "kc": "TH_02_SO_TRU1000_KN",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đặt tính lệch hàng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02",
+    "S04"
+   ],
+   "can_cu": "Khoảng 40% học sinh đặt tính sai hoặc viết sai ký hiệu phép tính (gồm lệch cột); mô hình lỗi căn lề trái.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_SO_TRU1000_KN#L2",
+   "kc": "TH_02_SO_TRU1000_KN",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Ở mỗi cột lấy số lớn trừ số bé",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S04",
+    "S05"
+   ],
+   "can_cu": "Lỗi lấy số lớn trừ số bé ở mỗi cột bất kể trên dưới.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_CONG1000_CN#L1",
+   "kc": "TH_02_SO_CONG1000_CN",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Quên nhớ sang hàng trên",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S05",
+    "S02"
+   ],
+   "can_cu": "Quên nhớ là mẫu lỗi tính toán được liệt kê; nguồn Việt Nam ghi nhận lỗi cộng có nhớ.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_SO_CONG1000_CN#L2",
+   "kc": "TH_02_SO_CONG1000_CN",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Viết cả hai chữ số của tổng một cột",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S04"
+   ],
+   "can_cu": "Cùng họ lỗi nhớ (số nhớ bị viết thành chữ số của kết quả).",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_TRU1000_CN#L1",
+   "kc": "TH_02_SO_TRU1000_CN",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Lấy chữ số lớn trừ chữ số bé thay vì mượn",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S04",
+    "S05"
+   ],
+   "can_cu": "Lỗi lấy số lớn trừ số bé ở mỗi cột bất kể trên dưới.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_TRU1000_CN#L2",
+   "kc": "TH_02_SO_TRU1000_CN",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Mượn nhưng quên trừ 1 ở hàng trên",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05",
+    "S04"
+   ],
+   "can_cu": "Cùng họ lỗi mượn khi trừ có nhớ.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_NHAMCONG20#L1",
+   "kc": "TH_02_SO_NHAMCONG20",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đếm thêm sai khi qua 10",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_NHAMCONG20#L2",
+   "kc": "TH_02_SO_NHAMCONG20",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Không tách số để làm tròn 10",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_NHAMTRU20#L1",
+   "kc": "TH_02_SO_NHAMTRU20",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đếm lùi sai khi qua 10",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_NHAMCONG_TRONCHUC_TRAM#L1",
+   "kc": "TH_02_SO_NHAMCONG_TRONCHUC_TRAM",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết thiếu hoặc thừa chữ số 0",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_NHAMCONG_TRONCHUC_TRAM#L2",
+   "kc": "TH_02_SO_NHAMCONG_TRONCHUC_TRAM",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Cộng trăm với chục",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_NHAMTRU_TRONCHUC_TRAM#L1",
+   "kc": "TH_02_SO_NHAMTRU_TRONCHUC_TRAM",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết thiếu hoặc thừa chữ số 0",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_SO_NHAMTRU_TRONCHUC_TRAM#L2",
+   "kc": "TH_02_SO_NHAMTRU_TRONCHUC_TRAM",
+   "lop": 2,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Trừ trăm với chục",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_DIEM_DOANTHANG#L1",
+   "kc": "TH_02_HH_DL_DIEM_DOANTHANG",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhầm đoạn thẳng với đường thẳng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_DIEM_DOANTHANG#L2",
+   "kc": "TH_02_HH_DL_DIEM_DOANTHANG",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Gọi đường gấp khúc là đường cong",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_TUGIAC#L1",
+   "kc": "TH_02_HH_DL_TUGIAC",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Không coi hình vuông, hình chữ nhật là tứ giác",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Cùng họ không thấy hình đặc biệt vẫn thuộc họ hình rộng hơn.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_TUGIAC#L2",
+   "kc": "TH_02_HH_DL_TUGIAC",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đếm sai số cạnh",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_KHOI_TRU_CAU#L1",
+   "kc": "TH_02_HH_DL_KHOI_TRU_CAU",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhầm khối trụ với khối cầu",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_KHOI_TRU_CAU#L2",
+   "kc": "TH_02_HH_DL_KHOI_TRU_CAU",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm khối cầu với hình tròn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_VE_DOANTHANG#L1",
+   "kc": "TH_02_HH_DL_VE_DOANTHANG",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Vẽ bắt đầu từ vạch 1",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S08"
+   ],
+   "can_cu": "Đặt vật ở vạch 1 hoặc tính vạch đầu là 1 nên thừa một đơn vị.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_VE_DOANTHANG#L2",
+   "kc": "TH_02_HH_DL_VE_DOANTHANG",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Vẽ lệch, không thẳng thước",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_GAPCAT_TAOHINH#L1",
+   "kc": "TH_02_HH_DL_GAPCAT_TAOHINH",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Gấp không trùng mép",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_BAITOAN_HHTQ_L2#L1",
+   "kc": "TH_02_HH_DL_BAITOAN_HHTQ_L2",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhận dạng hình theo màu hoặc cỡ thay vì đặc điểm",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Cùng họ phụ thuộc hình mẫu và hướng đặt.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_NANGNHE#L1",
+   "kc": "TH_02_HH_DL_NANGNHE",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho vật to hơn là nặng hơn",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S22"
+   ],
+   "can_cu": "Cùng họ phán đoán theo một chiều nhìn thấy (chưa bảo toàn).",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_KHOILUONG_KG#L1",
+   "kc": "TH_02_HH_DL_KHOILUONG_KG",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Thiếu đơn vị kg",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_HH_DL_KHOILUONG_KG#L2",
+   "kc": "TH_02_HH_DL_KHOILUONG_KG",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đọc cân sai vạch",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S08",
+    "S21"
+   ],
+   "can_cu": "Cùng họ lỗi đọc vạch chia, thang đo.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_DUNGTICH_LIT#L1",
+   "kc": "TH_02_HH_DL_DUNGTICH_LIT",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho bình cao hơn là chứa nhiều hơn",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S22"
+   ],
+   "can_cu": "Trẻ chưa bảo toàn cho rằng cốc cao hẹp chứa nhiều hơn.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_DUNGTICH_LIT#L2",
+   "kc": "TH_02_HH_DL_DUNGTICH_LIT",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Thiếu đơn vị l",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_HH_DL_DODAI_DM_M_KM#L1",
+   "kc": "TH_02_HH_DL_DODAI_DM_M_KM",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi sai 1 m = 10 cm",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02",
+    "S20"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị; nguồn có ví dụ lít–mililít.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_HH_DL_DODAI_DM_M_KM#L2",
+   "kc": "TH_02_HH_DL_DODAI_DM_M_KM",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Chọn sai đơn vị cho vật (bút dài 15 m)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_NGAYGIO#L1",
+   "kc": "TH_02_HH_DL_NGAYGIO",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho rằng 1 giờ có 100 phút",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S20"
+   ],
+   "can_cu": "Cho rằng một giờ có 100 phút.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_NGAYTHANG#L1",
+   "kc": "TH_02_HH_DL_NGAYTHANG",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho rằng tháng nào cũng có 30 ngày",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20"
+   ],
+   "can_cu": "Nguồn ghi nhận học sinh không nhớ số ngày các tháng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_TIEN_VN#L1",
+   "kc": "TH_02_HH_DL_TIEN_VN",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhận tờ tiền theo màu, nhầm mệnh giá",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_TIEN_VN#L2",
+   "kc": "TH_02_HH_DL_TIEN_VN",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Cho nhiều tờ hơn là nhiều tiền hơn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_DUNGCU_DODE#L1",
+   "kc": "TH_02_HH_DL_DUNGCU_DODE",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đọc cân khi kim chưa đứng yên",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_DUNGCU_DODE#L2",
+   "kc": "TH_02_HH_DL_DUNGCU_DODE",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đọc sai vạch chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S08",
+    "S21"
+   ],
+   "can_cu": "Cùng họ lỗi đọc vạch chia, thang đo.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_DOCGIO_KIM#L1",
+   "kc": "TH_02_HH_DL_DOCGIO_KIM",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đọc kim phút chỉ số 3 là \"3 phút\"",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S29"
+   ],
+   "can_cu": "Cùng họ lẫn vai trò kim giờ, kim phút.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_DOCGIO_KIM#L2",
+   "kc": "TH_02_HH_DL_DOCGIO_KIM",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đọc sai kim giờ khi kim nằm giữa hai số",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S29"
+   ],
+   "can_cu": "Cùng họ lẫn vai trò kim giờ, kim phút.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_DOIDONVI_DODAI_L2#L1",
+   "kc": "TH_02_HH_DL_DOIDONVI_DODAI_L2",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi sai chiều, nhân thay vì chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20",
+    "S02"
+   ],
+   "can_cu": "Đổi đơn vị sai giá trị hàng nên kết quả lệch 10 lần.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_HH_DL_DOIDONVI_DODAI_L2#L2",
+   "kc": "TH_02_HH_DL_DOIDONVI_DODAI_L2",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Cộng hai số đo khác đơn vị",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị khi tính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_HH_DL_DOIDONVI_KL_L2#L1",
+   "kc": "TH_02_HH_DL_DOIDONVI_KL_L2",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Tính đúng số nhưng quên đơn vị kg",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_HH_DL_DOIDONVI_DUNGTICH_L2#L1",
+   "kc": "TH_02_HH_DL_DOIDONVI_DUNGTICH_L2",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Tính đúng số nhưng quên đơn vị l",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_HH_DL_UOCLUONG_L2#L1",
+   "kc": "TH_02_HH_DL_UOCLUONG_L2",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Chọn sai đơn vị nên ước lượng xa thực tế",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_DODAI_GAPKHUC#L1",
+   "kc": "TH_02_HH_DL_DODAI_GAPKHUC",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Bỏ sót một đoạn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_DODAI_GAPKHUC#L2",
+   "kc": "TH_02_HH_DL_DODAI_GAPKHUC",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đo đoạn nối hai đầu thay vì cộng từng đoạn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_HH_DL_BAITOAN_DOLUONG_L2#L1",
+   "kc": "TH_02_HH_DL_BAITOAN_DOLUONG_L2",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Chọn sai phép tính",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Chuyển lời văn sang phép tính sai.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_HH_DL_BAITOAN_DOLUONG_L2#L2",
+   "kc": "TH_02_HH_DL_BAITOAN_DOLUONG_L2",
+   "lop": 2,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Quên đơn vị",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_02_TK_XS_THUTHAP_KIEMDEM#L1",
+   "kc": "TH_02_TK_XS_THUTHAP_KIEMDEM",
+   "lop": 2,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Đếm trùng hoặc bỏ sót khi kiểm đếm",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S26"
+   ],
+   "can_cu": "Cùng họ lỗi đếm lặp, bỏ sót khi đếm đồ vật; nguồn nói về đếm đồ vật, chưa nói về kiểm đếm số liệu.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_TK_XS_THUTHAP_KIEMDEM#L2",
+   "kc": "TH_02_TK_XS_THUTHAP_KIEMDEM",
+   "lop": 2,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L2",
+   "loi": "Xếp một đối tượng vào hai nhóm",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_TK_XS_BDTRANH_DOC#L1",
+   "kc": "TH_02_TK_XS_BDTRANH_DOC",
+   "lop": 2,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Đếm hình mà không để ý mỗi hình ứng với mấy đối tượng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_TK_XS_BDTRANH_NHANXET#L1",
+   "kc": "TH_02_TK_XS_BDTRANH_NHANXET",
+   "lop": 2,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Nhận xét không dựa vào số liệu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S21"
+   ],
+   "can_cu": "Rút kết luận theo kinh nghiệm riêng thay vì số liệu.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_TK_XS_XS_THUATNGU#L1",
+   "kc": "TH_02_TK_XS_XS_THUATNGU",
+   "lop": 2,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Nhầm \"có thể\" với \"chắc chắn\"",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S14"
+   ],
+   "can_cu": "Cùng họ ngộ nhận trực giác về khả năng xảy ra.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_02_TK_XS_XS_THUATNGU#L2",
+   "kc": "TH_02_TK_XS_XS_THUATNGU",
+   "lop": 2,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L2",
+   "loi": "Cho sự việc hiếm là \"không thể\"",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S14"
+   ],
+   "can_cu": "Cùng họ ngộ nhận trực giác về khả năng xảy ra.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_TRONNGHIN#L1",
+   "kc": "TH_03_SO_TRONNGHIN",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm 7000 với 700",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_TRONNGHIN#L2",
+   "kc": "TH_03_SO_TRONNGHIN",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Đếm sai số chữ số 0",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_CAUTAO_TP#L1",
+   "kc": "TH_03_SO_CAUTAO_TP",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Bỏ hàng có chữ số 0 khi viết thành tổng",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_CAUTAO_TP#L2",
+   "kc": "TH_03_SO_CAUTAO_TP",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Viết 45 300 = 4 + 5 + 3",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_SO_LAMA#L1",
+   "kc": "TH_03_SO_SO_LAMA",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết 4 thành IIII",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_SO_LAMA#L2",
+   "kc": "TH_03_SO_SO_LAMA",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Đọc IX thành 11",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_SOSANH100K#L1",
+   "kc": "TH_03_SO_SOSANH100K",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "So sánh từ hàng đơn vị",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_SOSANH100K#L2",
+   "kc": "TH_03_SO_SOSANH100K",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Không đếm số chữ số trước khi so sánh",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_MIN_MAX_100K#L1",
+   "kc": "TH_03_SO_MIN_MAX_100K",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Bỏ sót một số trong nhóm",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_MIN_MAX_100K#L2",
+   "kc": "TH_03_SO_MIN_MAX_100K",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhầm yêu cầu lớn nhất với bé nhất",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_SAPXEP_100K#L1",
+   "kc": "TH_03_SO_SAPXEP_100K",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Sắp ngược chiều yêu cầu",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_SAPXEP_100K#L2",
+   "kc": "TH_03_SO_SAPXEP_100K",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bỏ sót hoặc lặp số",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_LAMTRON_L3#L1",
+   "kc": "TH_03_SO_LAMTRON_L3",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Làm tròn sai hàng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_LAMTRON_L3#L2",
+   "kc": "TH_03_SO_LAMTRON_L3",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chữ số 5 thì làm tròn xuống",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_DEMVIET_10K#L1",
+   "kc": "TH_03_SO_DEMVIET_10K",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết \"hai nghìn không trăm linh năm\" thành 20005",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S07"
+   ],
+   "can_cu": "Viết số theo thứ tự đọc và chèn thêm 0 hoặc 100.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_DEMVIET_10K#L2",
+   "kc": "TH_03_SO_DEMVIET_10K",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bỏ chữ số 0 ở giữa (3 050 viết 350)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_DEMVIET_100K#L1",
+   "kc": "TH_03_SO_DEMVIET_100K",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đọc sai lớp nghìn (45 000 đọc \"bốn nghìn năm trăm\")",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nguồn Việt Nam ghi nhận học sinh tiểu học đọc sai số (khoảng 25%); chưa tách riêng kiểu lỗi này.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_SO_DEMVIET_100K#L2",
+   "kc": "TH_03_SO_DEMVIET_100K",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bỏ chữ số 0 ở giữa",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_TINHCHAT_CONGTRU#L1",
+   "kc": "TH_03_SO_TINHCHAT_CONGTRU",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Áp tính chất giao hoán cho cả phép trừ",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_TINHCHAT_CONGTRU#L2",
+   "kc": "TH_03_SO_TINHCHAT_CONGTRU",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Không dùng phép cộng để thử lại phép trừ",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_NHAN1CS#L1",
+   "kc": "TH_03_SO_NHAN1CS",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Quên cộng phần nhớ",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S05",
+    "S02"
+   ],
+   "can_cu": "Quên nhớ là mẫu lỗi tính toán được liệt kê; nguồn Việt Nam ghi nhận lỗi cộng có nhớ.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_SO_NHAN1CS#L2",
+   "kc": "TH_03_SO_NHAN1CS",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhân chữ số hàng chục mà bỏ qua hàng đơn vị",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_CHIA1CS#L1",
+   "kc": "TH_03_SO_CHIA1CS",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Bỏ chữ số 0 trong thương (612 : 6 = 12)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_CHIA1CS#L2",
+   "kc": "TH_03_SO_CHIA1CS",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chia từ hàng đơn vị",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_CHIA_HETDU#L1",
+   "kc": "TH_03_SO_CHIA_HETDU",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Số dư lớn hơn hoặc bằng số chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_CHIA_HETDU#L2",
+   "kc": "TH_03_SO_CHIA_HETDU",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bỏ qua số dư",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_TINHCHAT_NHANCHIA#L1",
+   "kc": "TH_03_SO_TINHCHAT_NHANCHIA",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Áp tính chất giao hoán cho cả phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_TINHCHAT_NHANCHIA#L2",
+   "kc": "TH_03_SO_TINHCHAT_NHANCHIA",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Không dùng phép nhân để thử lại phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_NHAM_DGIAN#L1",
+   "kc": "TH_03_SO_NHAM_DGIAN",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết thiếu hoặc thừa chữ số 0 khi nhẩm số tròn",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_NHAM_DGIAN#L2",
+   "kc": "TH_03_SO_NHAM_DGIAN",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhầm phép tính khi nhẩm nhanh",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BTSO_KHAINIEM#L1",
+   "kc": "TH_03_SO_BTSO_KHAINIEM",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Cho rằng biểu thức phải có dấu bằng",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S13"
+   ],
+   "can_cu": "Cùng họ quan niệm dấu bằng là \"ra kết quả\".",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BTSO_KHAINIEM#L2",
+   "kc": "TH_03_SO_BTSO_KHAINIEM",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Không phân biệt biểu thức với giá trị của nó",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S13"
+   ],
+   "can_cu": "Cùng họ quan niệm dấu bằng là \"ra kết quả\".",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BTSO_KOTH_NGOAC#L1",
+   "kc": "TH_03_SO_BTSO_KOTH_NGOAC",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Tính từ trái sang phải bất kể nhân chia (2 + 3 × 4 = 20)",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S20",
+    "S02"
+   ],
+   "can_cu": "Tính từ trái sang phải bỏ qua thứ tự thực hiện.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_SO_BTSO_NGOAC#L1",
+   "kc": "TH_03_SO_BTSO_NGOAC",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Bỏ qua dấu ngoặc, tính từ trái sang phải",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20",
+    "S02"
+   ],
+   "can_cu": "Cùng họ lỗi thứ tự thực hiện phép tính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_SO_TIMX#L1",
+   "kc": "TH_03_SO_TIMX",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Tìm số bị trừ bằng phép trừ",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Tìm thành phần chưa biết bằng phép tính ngược sai.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_SO_TIMX#L2",
+   "kc": "TH_03_SO_TIMX",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Tìm số bị chia bằng phép chia",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Tìm thành phần chưa biết bằng phép tính ngược sai.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_SO_BAITOAN_2BUOC#L1",
+   "kc": "TH_03_SO_BAITOAN_2BUOC",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Dừng sau bước một, lấy kết quả trung gian làm đáp số",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BAITOAN_2BUOC#L2",
+   "kc": "TH_03_SO_BAITOAN_2BUOC",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chọn phép tính theo từ khoá",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S15"
+   ],
+   "can_cu": "Chọn phép tính theo từ khoá gây sai khi từ khoá đánh lừa hoặc bài nhiều bước.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGNHAN_3#L1",
+   "kc": "TH_03_SO_BANGNHAN_3",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm nhân với cộng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGNHAN_3#L2",
+   "kc": "TH_03_SO_BANGNHAN_3",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhớ sai tích liền kề",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S24"
+   ],
+   "can_cu": "Lỗi bảng nhân phổ biến là ra một tích liền kề trong bảng của thừa số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGNHAN_4#L1",
+   "kc": "TH_03_SO_BANGNHAN_4",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm nhân với cộng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGNHAN_4#L2",
+   "kc": "TH_03_SO_BANGNHAN_4",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhớ sai tích liền kề",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S24"
+   ],
+   "can_cu": "Lỗi bảng nhân phổ biến là ra một tích liền kề trong bảng của thừa số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGNHAN_9#L1",
+   "kc": "TH_03_SO_BANGNHAN_9",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhớ sai tích liền kề (9 × 7 = 64)",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S24"
+   ],
+   "can_cu": "Nguồn mô tả lỗi ra tích liền kề trong bảng của thừa số; 64 không thuộc bảng 9 hay bảng 7 nên chỉ cùng họ lỗi bảng nhân.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGNHAN_6#L1",
+   "kc": "TH_03_SO_BANGNHAN_6",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm 6 × 7 với 6 × 8",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S24"
+   ],
+   "can_cu": "Lỗi bảng nhân phổ biến là ra một tích liền kề trong bảng của thừa số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGNHAN_7#L1",
+   "kc": "TH_03_SO_BANGNHAN_7",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm 7 × 8 với 7 × 6",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S24"
+   ],
+   "can_cu": "Lỗi bảng nhân phổ biến là ra một tích liền kề trong bảng của thừa số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGNHAN_8#L1",
+   "kc": "TH_03_SO_BANGNHAN_8",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm 8 × 7 với 8 × 6",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S24"
+   ],
+   "can_cu": "Lỗi bảng nhân phổ biến là ra một tích liền kề trong bảng của thừa số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGCHIA_3#L1",
+   "kc": "TH_03_SO_BANGCHIA_3",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Không dùng bảng nhân để suy ra phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGCHIA_4#L1",
+   "kc": "TH_03_SO_BANGCHIA_4",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Không dùng bảng nhân để suy ra phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGCHIA_9#L1",
+   "kc": "TH_03_SO_BANGCHIA_9",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Không dùng bảng nhân để suy ra phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGCHIA_6#L1",
+   "kc": "TH_03_SO_BANGCHIA_6",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Không dùng bảng nhân để suy ra phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGCHIA_7#L1",
+   "kc": "TH_03_SO_BANGCHIA_7",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Không dùng bảng nhân để suy ra phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_BANGCHIA_8#L1",
+   "kc": "TH_03_SO_BANGCHIA_8",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Không dùng bảng nhân để suy ra phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_CONG_5CS#L1",
+   "kc": "TH_03_SO_CONG_5CS",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đặt tính lệch hàng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02",
+    "S04"
+   ],
+   "can_cu": "Khoảng 40% học sinh đặt tính sai hoặc viết sai ký hiệu phép tính (gồm lệch cột); mô hình lỗi căn lề trái.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_SO_CONG_5CS#L2",
+   "kc": "TH_03_SO_CONG_5CS",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Quên nhớ khi có hai lượt nhớ",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S05",
+    "S02"
+   ],
+   "can_cu": "Quên nhớ là mẫu lỗi tính toán được liệt kê; nguồn Việt Nam ghi nhận lỗi cộng có nhớ.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_SO_TRU_5CS#L1",
+   "kc": "TH_03_SO_TRU_5CS",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đặt tính lệch hàng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02",
+    "S04"
+   ],
+   "can_cu": "Khoảng 40% học sinh đặt tính sai hoặc viết sai ký hiệu phép tính (gồm lệch cột); mô hình lỗi căn lề trái.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_SO_TRU_5CS#L2",
+   "kc": "TH_03_SO_TRU_5CS",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Mượn nhưng quên trừ 1 ở hàng trên",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05",
+    "S04"
+   ],
+   "can_cu": "Cùng họ lỗi mượn khi trừ có nhớ.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_PS_1_PHAN_N#L1",
+   "kc": "TH_03_SO_PS_1_PHAN_N",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Chia hình thành các phần không bằng nhau vẫn gọi là 1/n",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S11"
+   ],
+   "can_cu": "Gọi phân số khi các phần chưa bằng nhau.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_PS_1_PHAN_N#L2",
+   "kc": "TH_03_SO_PS_1_PHAN_N",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Cho 1/4 lớn hơn 1/3 vì 4 lớn hơn 3",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S11",
+    "S01",
+    "S10"
+   ],
+   "can_cu": "Mẫu lớn hơn thì cho phân số lớn hơn (thiên lệch số tự nhiên).",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_SO_PS_LAYRA#L1",
+   "kc": "TH_03_SO_PS_LAYRA",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Lấy n đồ vật thay vì chia nhóm thành n phần đều",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S11"
+   ],
+   "can_cu": "Cùng họ chia mà không bảo đảm các phần bằng nhau.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_PS_LAYRA#L2",
+   "kc": "TH_03_SO_PS_LAYRA",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Lấy số phần làm kết quả",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DIEM_TRUNGDIEM#L1",
+   "kc": "TH_03_HH_DL_DIEM_TRUNGDIEM",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Coi mọi điểm ở giữa là trung điểm",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DIEM_TRUNGDIEM#L2",
+   "kc": "TH_03_HH_DL_DIEM_TRUNGDIEM",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Không đo để kiểm tra hai nửa bằng nhau",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_GOC_VUONG#L1",
+   "kc": "TH_03_HH_DL_GOC_VUONG",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho góc to hơn khi hai cạnh dài hơn",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S18",
+    "S17"
+   ],
+   "can_cu": "Cho rằng cạnh dài hơn hoặc khoảng trống rộng hơn thì góc lớn hơn.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_GOC_VUONG#L2",
+   "kc": "TH_03_HH_DL_GOC_VUONG",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Không nhận góc vuông khi xoay nghiêng",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Cùng họ phụ thuộc hình mẫu và hướng đặt.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_TAMGIAC_TUGIAC#L1",
+   "kc": "TH_03_HH_DL_TAMGIAC_TUGIAC",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đếm sai số cạnh",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_TAMGIAC_TUGIAC#L2",
+   "kc": "TH_03_HH_DL_TAMGIAC_TUGIAC",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Không nhận hình khi xoay nghiêng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Nhận dạng hình theo dáng và hướng đặt thay vì đặc điểm.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_HCN_HV_TRON_YEUTO#L1",
+   "kc": "TH_03_HH_DL_HCN_HV_TRON_YEUTO",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhầm tâm với một điểm bất kỳ trong hình tròn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_HCN_HV_TRON_YEUTO#L2",
+   "kc": "TH_03_HH_DL_HCN_HV_TRON_YEUTO",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm bán kính với đường kính",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S03"
+   ],
+   "can_cu": "Nhầm đường kính với bán kính (học sinh lớp 6).",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_HH_DL_KHOI_YEUTO#L1",
+   "kc": "TH_03_HH_DL_KHOI_YEUTO",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đếm sót mặt khuất",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_KHOI_YEUTO#L2",
+   "kc": "TH_03_HH_DL_KHOI_YEUTO",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm cạnh với mặt",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_VE_GOCVUONG_TRON#L1",
+   "kc": "TH_03_HH_DL_VE_GOCVUONG_TRON",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đặt êke lệch đỉnh góc",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S18",
+    "S16"
+   ],
+   "can_cu": "Cùng họ đặt dụng cụ lệch đỉnh, lệch cạnh.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_VE_GOCVUONG_TRON#L2",
+   "kc": "TH_03_HH_DL_VE_GOCVUONG_TRON",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Mở compa sai bán kính",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_EKE_COMPA#L1",
+   "kc": "TH_03_HH_DL_EKE_COMPA",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đặt êke không trùng đỉnh và cạnh",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S18",
+    "S16"
+   ],
+   "can_cu": "Cùng họ đặt dụng cụ lệch đỉnh, lệch cạnh.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_EKE_COMPA#L2",
+   "kc": "TH_03_HH_DL_EKE_COMPA",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Xê dịch kim compa khi vẽ",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_VE_HV_HCN_LUOI#L1",
+   "kc": "TH_03_HH_DL_VE_HV_HCN_LUOI",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đếm điểm lưới thay vì đếm ô",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S08"
+   ],
+   "can_cu": "Cùng họ đếm vạch thay vì đếm khoảng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_VE_HV_HCN_LUOI#L2",
+   "kc": "TH_03_HH_DL_VE_HV_HCN_LUOI",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Vẽ hình vuông có cạnh không bằng nhau",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_BAITOAN_HH_L3#L1",
+   "kc": "TH_03_HH_DL_BAITOAN_HH_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Ghép hình chồng mép hoặc để hở",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DIENTICH_CM2#L1",
+   "kc": "TH_03_HH_DL_DIENTICH_CM2",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhầm diện tích với chu vi",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S12"
+   ],
+   "can_cu": "Lẫn diện tích với chu vi.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DIENTICH_CM2#L2",
+   "kc": "TH_03_HH_DL_DIENTICH_CM2",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Cho hình dài hơn là có diện tích lớn hơn",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12"
+   ],
+   "can_cu": "Cùng họ chưa hiểu chu vi là độ dài, diện tích là đơn vị vuông.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DT_CM2_DONVI#L1",
+   "kc": "TH_03_HH_DL_DT_CM2_DONVI",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Viết cm thay cho cm²",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12"
+   ],
+   "can_cu": "Cùng họ chưa hiểu chu vi là độ dài, diện tích là đơn vị vuông.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DT_CM2_DONVI#L2",
+   "kc": "TH_03_HH_DL_DT_CM2_DONVI",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đếm cạnh ô thay vì đếm ô",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12"
+   ],
+   "can_cu": "Cùng họ chưa hiểu chu vi là độ dài, diện tích là đơn vị vuông.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DODAI_MM#L1",
+   "kc": "TH_03_HH_DL_DODAI_MM",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi 1 cm = 100 mm",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02",
+    "S20"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị; nguồn có ví dụ lít–mililít.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_HH_DL_DODAI_MM#L2",
+   "kc": "TH_03_HH_DL_DODAI_MM",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đọc thước bỏ sót vạch mm",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S08",
+    "S21"
+   ],
+   "can_cu": "Cùng họ lỗi đọc vạch chia, thang đo.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_KL_GAM#L1",
+   "kc": "TH_03_HH_DL_KL_GAM",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi 1 kg = 100 g",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02",
+    "S20"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị; nguồn có ví dụ lít–mililít.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_HH_DL_DT_ML#L1",
+   "kc": "TH_03_HH_DL_DT_ML",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi 1 l = 100 ml",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S20"
+   ],
+   "can_cu": "Đổi lít ra mililít nhân 100 thay vì 1000.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_NHIETDO#L1",
+   "kc": "TH_03_HH_DL_NHIETDO",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đọc nhiệt kế sai vạch",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S08",
+    "S21"
+   ],
+   "can_cu": "Cùng họ lỗi đọc vạch chia, thang đo.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_NHIETDO#L2",
+   "kc": "TH_03_HH_DL_NHIETDO",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Cho rằng số độ lớn hơn là mát hơn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_TIEN_100K#L1",
+   "kc": "TH_03_HH_DL_TIEN_100K",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhầm mệnh giá theo màu tờ tiền",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_TIEN_100K#L2",
+   "kc": "TH_03_HH_DL_TIEN_100K",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Cho nhiều tờ hơn là nhiều tiền hơn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_THANG_NAM#L1",
+   "kc": "TH_03_HH_DL_THANG_NAM",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho rằng tháng nào cũng có 30 ngày",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20"
+   ],
+   "can_cu": "Nguồn ghi nhận học sinh không nhớ số ngày các tháng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_THANG_NAM#L2",
+   "kc": "TH_03_HH_DL_THANG_NAM",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm thứ tự các tháng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DUNGCU_L3#L1",
+   "kc": "TH_03_HH_DL_DUNGCU_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đọc sai vạch chia khi mỗi vạch không là 1 đơn vị",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S08",
+    "S21"
+   ],
+   "can_cu": "Cùng họ lỗi đọc vạch chia, thang đo.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DOCGIO_PHUT#L1",
+   "kc": "TH_03_HH_DL_DOCGIO_PHUT",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đọc kim phút theo số trên mặt đồng hồ (số 4 là 4 phút)",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S29"
+   ],
+   "can_cu": "Cùng họ lẫn vai trò kim giờ, kim phút.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DOCGIO_PHUT#L2",
+   "kc": "TH_03_HH_DL_DOCGIO_PHUT",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đọc sai giờ khi kim giờ chưa tới số",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S29"
+   ],
+   "can_cu": "Cùng họ lẫn vai trò kim giờ, kim phút.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DOIDONVI_DODAI_L3#L1",
+   "kc": "TH_03_HH_DL_DOIDONVI_DODAI_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi sai chiều, nhân thay vì chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20",
+    "S02"
+   ],
+   "can_cu": "Đổi đơn vị sai giá trị hàng nên kết quả lệch 10 lần.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_HH_DL_DOIDONVI_DODAI_L3#L2",
+   "kc": "TH_03_HH_DL_DOIDONVI_DODAI_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Tính với hai số đo khác đơn vị",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị khi tính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_HH_DL_DOIDONVI_DT_L3#L1",
+   "kc": "TH_03_HH_DL_DOIDONVI_DT_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Quên đơn vị cm² trong kết quả",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_HH_DL_DOIDONVI_KL_L3#L1",
+   "kc": "TH_03_HH_DL_DOIDONVI_KL_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cộng kg với g mà không đổi",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị khi tính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_HH_DL_DOIDONVI_DUNGTICH_L3#L1",
+   "kc": "TH_03_HH_DL_DOIDONVI_DUNGTICH_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cộng l với ml mà không đổi",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị khi tính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_HH_DL_DOIDONVI_TG_L3#L1",
+   "kc": "TH_03_HH_DL_DOIDONVI_TG_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi 1 giờ = 100 phút",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S20"
+   ],
+   "can_cu": "Cho rằng một giờ có 100 phút.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DOIDONVI_TG_L3#L2",
+   "kc": "TH_03_HH_DL_DOIDONVI_TG_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Tính giờ phút như số thập phân",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20"
+   ],
+   "can_cu": "Cùng họ tính thời gian theo hệ 10.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DOIDONVI_TIEN_L3#L1",
+   "kc": "TH_03_HH_DL_DOIDONVI_TIEN_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Trả lại tiền thừa tính sai",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DOIDONVI_TIEN_L3#L2",
+   "kc": "TH_03_HH_DL_DOIDONVI_TIEN_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Quên đơn vị đồng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_HH_DL_CHUVI_DAGIAC#L1",
+   "kc": "TH_03_HH_DL_CHUVI_DAGIAC",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Chỉ cộng hai cạnh của hình chữ nhật",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12"
+   ],
+   "can_cu": "Cùng họ chưa hiểu chu vi là độ dài, diện tích là đơn vị vuông.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_CHUVI_DAGIAC#L2",
+   "kc": "TH_03_HH_DL_CHUVI_DAGIAC",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm chu vi với diện tích",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S12"
+   ],
+   "can_cu": "Lẫn diện tích với chu vi.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DIENTICH_HCN_HV#L1",
+   "kc": "TH_03_HH_DL_DIENTICH_HCN_HV",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cộng dài với rộng thay vì nhân",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12"
+   ],
+   "can_cu": "Cùng họ chưa hiểu chu vi là độ dài, diện tích là đơn vị vuông.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_DIENTICH_HCN_HV#L2",
+   "kc": "TH_03_HH_DL_DIENTICH_HCN_HV",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Ghi đơn vị cm thay vì cm²",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12"
+   ],
+   "can_cu": "Cùng họ chưa hiểu chu vi là độ dài, diện tích là đơn vị vuông.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_UOCLUONG_L3#L1",
+   "kc": "TH_03_HH_DL_UOCLUONG_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Chọn sai đơn vị nên ước lượng xa thực tế",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_HH_DL_BAITOAN_DOLUONG_L3#L1",
+   "kc": "TH_03_HH_DL_BAITOAN_DOLUONG_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Không đổi về cùng đơn vị trước khi tính",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị khi tính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_HH_DL_BAITOAN_DOLUONG_L3#L2",
+   "kc": "TH_03_HH_DL_BAITOAN_DOLUONG_L3",
+   "lop": 3,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Quên đơn vị trong đáp số",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_03_TK_XS_TKE_THUTHAP_L3#L1",
+   "kc": "TH_03_TK_XS_TKE_THUTHAP_L3",
+   "lop": 3,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Ghi trùng hoặc bỏ sót khi kiểm đếm",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S26"
+   ],
+   "can_cu": "Cùng họ lỗi đếm lặp, bỏ sót khi đếm đồ vật; nguồn nói về đếm đồ vật, chưa nói về kiểm đếm số liệu.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_TK_XS_BANGSL_DOC#L1",
+   "kc": "TH_03_TK_XS_BANGSL_DOC",
+   "lop": 3,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Đọc nhầm hàng với cột",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_TK_XS_BANGSL_NHANXET#L1",
+   "kc": "TH_03_TK_XS_BANGSL_NHANXET",
+   "lop": 3,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Nhận xét không dựa vào số liệu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S21"
+   ],
+   "can_cu": "Rút kết luận theo kinh nghiệm riêng thay vì số liệu.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_TK_XS_XS_TUNGTHINGHIEM#L1",
+   "kc": "TH_03_TK_XS_XS_TUNGTHINGHIEM",
+   "lop": 3,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Cho rằng kết quả vừa ra sẽ không ra lần sau",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S14"
+   ],
+   "can_cu": "Ngộ nhận con bạc (hiệu ứng gần âm).",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_TK_XS_XS_TUNGTHINGHIEM#L2",
+   "kc": "TH_03_TK_XS_XS_TUNGTHINGHIEM",
+   "lop": 3,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L2",
+   "loi": "Bỏ sót khả năng có thể xảy ra",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_GAPMOTSOLENMOTSOLAN#L1",
+   "kc": "TH_03_SO_GAPMOTSOLENMOTSOLAN",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm \"gấp lên\" với \"thêm\" (gấp 3 lần là cộng 3)",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S25"
+   ],
+   "can_cu": "Cùng họ so sánh theo hiệu thay vì theo lần.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_03_SO_GIAMMOTSODIMOTSOLAN#L1",
+   "kc": "TH_03_SO_GIAMMOTSODIMOTSOLAN",
+   "lop": 3,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm \"giảm đi\" với \"bớt\" (giảm 2 lần là trừ 2)",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S25"
+   ],
+   "can_cu": "Cùng họ so sánh theo hiệu thay vì theo lần.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_DEMVIET_TRIEU#L1",
+   "kc": "TH_04_SO_DEMVIET_TRIEU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đọc sai lớp triệu, lớp nghìn",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nguồn Việt Nam ghi nhận học sinh tiểu học đọc sai số (khoảng 25%); chưa tách riêng kiểu lỗi này.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_DEMVIET_TRIEU#L2",
+   "kc": "TH_04_SO_DEMVIET_TRIEU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bỏ chữ số 0 ở giữa khi viết",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_CAUTAO_TP_GIATRI#L1",
+   "kc": "TH_04_SO_CAUTAO_TP_GIATRI",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm giá trị của chữ số với chính chữ số (chữ số 5 trong 3 500 có giá trị 5)",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_CAUTAO_TP_GIATRI#L2",
+   "kc": "TH_04_SO_CAUTAO_TP_GIATRI",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Đếm sai hàng",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_SO_CHANLE#L1",
+   "kc": "TH_04_SO_SO_CHANLE",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Xét chữ số đầu thay vì chữ số tận cùng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_SO_CHANLE#L2",
+   "kc": "TH_04_SO_SO_CHANLE",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Không coi 0 là số chẵn",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S19"
+   ],
+   "can_cu": "Khoảng một nửa học sinh lớp 2–6 không xác định 0 là số chẵn.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_DAY_STN#L1",
+   "kc": "TH_04_SO_DAY_STN",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Cho rằng dãy số tự nhiên bắt đầu từ 1",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_DAY_STN#L2",
+   "kc": "TH_04_SO_DAY_STN",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Cho rằng có số tự nhiên lớn nhất",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_SOSANH_TRIEU#L1",
+   "kc": "TH_04_SO_SOSANH_TRIEU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "So sánh từ hàng đơn vị",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_SOSANH_TRIEU#L2",
+   "kc": "TH_04_SO_SOSANH_TRIEU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Không đếm số chữ số trước khi so sánh",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_SAPXEP_TRIEU#L1",
+   "kc": "TH_04_SO_SAPXEP_TRIEU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Sắp ngược chiều yêu cầu",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_SAPXEP_TRIEU#L2",
+   "kc": "TH_04_SO_SAPXEP_TRIEU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bỏ sót hoặc lặp số",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_LAMTRON_L4#L1",
+   "kc": "TH_04_SO_LAMTRON_L4",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Làm tròn sai hàng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_LAMTRON_L4#L2",
+   "kc": "TH_04_SO_LAMTRON_L4",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chữ số 5 thì làm tròn xuống",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_TINHCHAT_CONG_GH_KH#L1",
+   "kc": "TH_04_SO_TINHCHAT_CONG_GH_KH",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Áp tính chất giao hoán cho phép trừ",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_TINHCHAT_CONG_GH_KH#L2",
+   "kc": "TH_04_SO_TINHCHAT_CONG_GH_KH",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhóm các số không tạo ra số tròn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_TRUNGBINH_CONG#L1",
+   "kc": "TH_04_SO_TRUNGBINH_CONG",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Cộng xong quên chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S23"
+   ],
+   "can_cu": "Nguồn ghi nhận học sinh hiểu sai khái niệm trung bình; chưa mô tả đúng lỗi quên chia.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_TRUNGBINH_CONG#L2",
+   "kc": "TH_04_SO_TRUNGBINH_CONG",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chia cho sai số các số hạng",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S23"
+   ],
+   "can_cu": "Nguồn ghi nhận học sinh hiểu sai khái niệm trung bình; chưa mô tả đúng lỗi quên chia.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_NHAN2CS#L1",
+   "kc": "TH_04_SO_NHAN2CS",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết tích riêng thứ hai không lùi sang trái một cột",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S20"
+   ],
+   "can_cu": "Khi nhân nhiều chữ số, đặt chữ số hàng chục như hàng đơn vị.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_NHAN2CS#L2",
+   "kc": "TH_04_SO_NHAN2CS",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Quên cộng các tích riêng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_CHIA2CS#L1",
+   "kc": "TH_04_SO_CHIA2CS",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Ước lượng thương sai rồi không thử lại",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_CHIA2CS#L2",
+   "kc": "TH_04_SO_CHIA2CS",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bỏ chữ số 0 trong thương",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_NHAN_10_100_1K#L1",
+   "kc": "TH_04_SO_NHAN_10_100_1K",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Thêm sai số chữ số 0",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_CHIA_10_100_1K#L1",
+   "kc": "TH_04_SO_CHIA_10_100_1K",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Bớt sai số chữ số 0",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn nêu chung nhóm lỗi hiểu sai giá trị hàng.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_TINHCHAT_NHAN_GH_KH#L1",
+   "kc": "TH_04_SO_TINHCHAT_NHAN_GH_KH",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Áp tính chất giao hoán cho phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_TINHCHAT_NHAN_GH_KH#L2",
+   "kc": "TH_04_SO_TINHCHAT_NHAN_GH_KH",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhóm các thừa số không tạo ra số tròn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_TINH_HOPLI#L1",
+   "kc": "TH_04_SO_TINH_HOPLI",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đổi chỗ cả số trừ, số chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_TINH_HOPLI#L2",
+   "kc": "TH_04_SO_TINH_HOPLI",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhóm số nhưng không tính nhanh hơn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_UOCLUONG_TINH#L1",
+   "kc": "TH_04_SO_UOCLUONG_TINH",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Làm tròn quá xa nên kết quả ước lượng lệch nhiều",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_BTCHU_TINH#L1",
+   "kc": "TH_04_SO_BTCHU_TINH",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Hiểu 3 × a là ghép chữ số (a = 5 thì 3 × a = 35)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_BTCHU_TINH#L2",
+   "kc": "TH_04_SO_BTCHU_TINH",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Thay số đúng nhưng tính sai thứ tự",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20",
+    "S02"
+   ],
+   "can_cu": "Cùng họ lỗi thứ tự thực hiện phép tính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PHAN_PHOI_NHAN_CONG#L1",
+   "kc": "TH_04_SO_PHAN_PHOI_NHAN_CONG",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Chỉ nhân với số hạng đầu: 3 × (4 + 5) = 12 + 5",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S30"
+   ],
+   "can_cu": "Nguồn ghi nhận học sinh hiểu tính chất phân phối yếu.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_BAITOAN_TBC#L1",
+   "kc": "TH_04_SO_BAITOAN_TBC",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Cộng xong quên chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S23"
+   ],
+   "can_cu": "Nguồn ghi nhận học sinh hiểu sai khái niệm trung bình; chưa mô tả đúng lỗi quên chia.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_BAITOAN_TBC#L2",
+   "kc": "TH_04_SO_BAITOAN_TBC",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chia cho sai số lượng",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S23"
+   ],
+   "can_cu": "Nguồn ghi nhận học sinh hiểu sai khái niệm trung bình; chưa mô tả đúng lỗi quên chia.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_BAITOAN_TONG_HIEU#L1",
+   "kc": "TH_04_SO_BAITOAN_TONG_HIEU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Lấy tổng chia 2 rồi dừng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_BAITOAN_TONG_HIEU#L2",
+   "kc": "TH_04_SO_BAITOAN_TONG_HIEU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Tìm số lớn bằng cách trừ hiệu thay vì cộng hiệu",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_BAITOAN_RUTVEDONVI#L1",
+   "kc": "TH_04_SO_BAITOAN_RUTVEDONVI",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Bỏ bước tìm giá trị một đơn vị",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_BAITOAN_RUTVEDONVI#L2",
+   "kc": "TH_04_SO_BAITOAN_RUTVEDONVI",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhân thay vì chia ở bước rút về đơn vị",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_CONG_NHIEU_CS#L1",
+   "kc": "TH_04_SO_CONG_NHIEU_CS",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đặt tính lệch hàng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02",
+    "S04"
+   ],
+   "can_cu": "Khoảng 40% học sinh đặt tính sai hoặc viết sai ký hiệu phép tính (gồm lệch cột); mô hình lỗi căn lề trái.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_CONG_NHIEU_CS#L2",
+   "kc": "TH_04_SO_CONG_NHIEU_CS",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Quên nhớ khi có ba lượt nhớ",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S05",
+    "S02"
+   ],
+   "can_cu": "Quên nhớ là mẫu lỗi tính toán được liệt kê; nguồn Việt Nam ghi nhận lỗi cộng có nhớ.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_TRU_NHIEU_CS#L1",
+   "kc": "TH_04_SO_TRU_NHIEU_CS",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Mượn qua chữ số 0 sai",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Mượn qua chữ số 0 sai là mẫu lỗi được liệt kê.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_TRU_NHIEU_CS#L2",
+   "kc": "TH_04_SO_TRU_NHIEU_CS",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Lấy chữ số lớn trừ chữ số bé",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S04",
+    "S05"
+   ],
+   "can_cu": "Lỗi lấy số lớn trừ số bé ở mỗi cột bất kể trên dưới.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_KHAINIEM#L1",
+   "kc": "TH_04_SO_PS_KHAINIEM",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhầm tử số với mẫu số",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_KHAINIEM#L2",
+   "kc": "TH_04_SO_PS_KHAINIEM",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chia hình không đều vẫn viết phân số",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S11"
+   ],
+   "can_cu": "Gọi phân số khi các phần chưa bằng nhau.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_DOCVIET#L1",
+   "kc": "TH_04_SO_PS_DOCVIET",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đọc 3/5 thành \"năm phần ba\"",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nguồn Việt Nam ghi nhận học sinh tiểu học đọc sai số (khoảng 25%); chưa tách riêng kiểu lỗi này.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PS_DOCVIET#L2",
+   "kc": "TH_04_SO_PS_DOCVIET",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Viết ngược tử và mẫu",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_TINHCHAT#L1",
+   "kc": "TH_04_SO_PS_TINHCHAT",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhân tử mà không nhân mẫu",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn liệt kê lỗi nhân phân số không nhân mẫu; ở đây là tính chất phân số bằng nhau.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_TINHCHAT#L2",
+   "kc": "TH_04_SO_PS_TINHCHAT",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Cộng cùng một số vào tử và mẫu",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S10",
+    "S11"
+   ],
+   "can_cu": "Cùng họ đem cách nghĩ số tự nhiên sang phân số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_RUTGON_L4#L1",
+   "kc": "TH_04_SO_PS_RUTGON_L4",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Chia tử và mẫu cho hai số khác nhau",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_RUTGON_L4#L2",
+   "kc": "TH_04_SO_PS_RUTGON_L4",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Dừng khi chưa tối giản",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_QUYDONG_L4#L1",
+   "kc": "TH_04_SO_PS_QUYDONG_L4",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_QUYDONG_L4#L2",
+   "kc": "TH_04_SO_PS_QUYDONG_L4",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhân tử với số khác số đã nhân mẫu",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_BAITOAN_PS#L1",
+   "kc": "TH_04_SO_BAITOAN_PS",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Tìm phân số của một số bằng phép chia",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Tìm phân số của một số chỉ biết chia.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_BAITOAN_PS#L2",
+   "kc": "TH_04_SO_BAITOAN_PS",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Cộng phân số với số tự nhiên bằng cách cộng vào tử và mẫu",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S10",
+    "S11"
+   ],
+   "can_cu": "Cùng họ đem cách nghĩ số tự nhiên sang phân số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_CONG_CUNGMAU#L1",
+   "kc": "TH_04_SO_PS_CONG_CUNGMAU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Cộng tử với tử, mẫu với mẫu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01",
+    "S11",
+    "S05"
+   ],
+   "can_cu": "Cộng trừ riêng tử với tử, mẫu với mẫu.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PS_TRU_CUNGMAU#L1",
+   "kc": "TH_04_SO_PS_TRU_CUNGMAU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Trừ cả mẫu số với nhau",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01",
+    "S11",
+    "S05"
+   ],
+   "can_cu": "Cộng trừ riêng tử với tử, mẫu với mẫu.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PS_CONG_KHACMAU#L1",
+   "kc": "TH_04_SO_PS_CONG_KHACMAU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Cộng tử với tử, mẫu với mẫu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01",
+    "S11",
+    "S05"
+   ],
+   "can_cu": "Cộng trừ riêng tử với tử, mẫu với mẫu.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PS_CONG_KHACMAU#L2",
+   "kc": "TH_04_SO_PS_CONG_KHACMAU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_TRU_KHACMAU#L1",
+   "kc": "TH_04_SO_PS_TRU_KHACMAU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Trừ tử với tử, mẫu với mẫu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01",
+    "S11",
+    "S05"
+   ],
+   "can_cu": "Cộng trừ riêng tử với tử, mẫu với mẫu.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PS_TRU_KHACMAU#L2",
+   "kc": "TH_04_SO_PS_TRU_KHACMAU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Đổi mẫu số khi quy đồng nhưng giữ nguyên tử số",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_SOSANH_CUNGMAU#L1",
+   "kc": "TH_04_SO_PS_SOSANH_CUNGMAU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhìn mẫu số thay vì tử số",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S11",
+    "S01",
+    "S10"
+   ],
+   "can_cu": "Mẫu lớn hơn thì cho phân số lớn hơn (thiên lệch số tự nhiên).",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PS_SOSANH_KHACMAU#L1",
+   "kc": "TH_04_SO_PS_SOSANH_KHACMAU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Cho phân số có mẫu lớn hơn là lớn hơn",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S11",
+    "S01",
+    "S10"
+   ],
+   "can_cu": "Mẫu lớn hơn thì cho phân số lớn hơn (thiên lệch số tự nhiên).",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PS_SOSANH_KHACMAU#L2",
+   "kc": "TH_04_SO_PS_SOSANH_KHACMAU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "So sánh tử số khi chưa quy đồng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01",
+    "S10"
+   ],
+   "can_cu": "So sánh phân số bằng so riêng tử và mẫu.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PS_MIN_MAX_CUNGMAU#L1",
+   "kc": "TH_04_SO_PS_MIN_MAX_CUNGMAU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Chọn theo mẫu số",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S11",
+    "S01",
+    "S10"
+   ],
+   "can_cu": "Mẫu lớn hơn thì cho phân số lớn hơn (thiên lệch số tự nhiên).",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PS_MIN_MAX_KHACMAU#L1",
+   "kc": "TH_04_SO_PS_MIN_MAX_KHACMAU",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Chọn theo tử số khi chưa quy đồng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01",
+    "S10"
+   ],
+   "can_cu": "So sánh phân số bằng so riêng tử và mẫu.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PS_NHAN#L1",
+   "kc": "TH_04_SO_PS_NHAN",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Quy đồng rồi nhân tử, giữ nguyên mẫu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01"
+   ],
+   "can_cu": "Mang quy tắc cộng (quy đồng) sang phép nhân phân số.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_SO_PS_NHAN#L2",
+   "kc": "TH_04_SO_PS_NHAN",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Nhân chéo tử với mẫu",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_CHIA#L1",
+   "kc": "TH_04_SO_PS_CHIA",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đảo ngược phân số bị chia thay vì phân số chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Cùng họ lỗi đảo phân số khi chia.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_PS_CHIA#L2",
+   "kc": "TH_04_SO_PS_CHIA",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Quên đảo ngược, nhân thẳng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01",
+    "S05"
+   ],
+   "can_cu": "Chia phân số mà nhân thẳng, không đảo phân số chia.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_GOC_NHON_TU_BET#L1",
+   "kc": "TH_04_HH_DL_GOC_NHON_TU_BET",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho góc có cạnh dài hơn là góc lớn hơn",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S18",
+    "S17"
+   ],
+   "can_cu": "Cho rằng cạnh dài hơn hoặc khoảng trống rộng hơn thì góc lớn hơn.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_GOC_NHON_TU_BET#L2",
+   "kc": "TH_04_HH_DL_GOC_NHON_TU_BET",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Không coi góc bẹt là một góc",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S16"
+   ],
+   "can_cu": "Cùng họ quan niệm góc là \"góc nhọn\" hay \"chỗ hai đường gặp nhau\".",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_VE_LAPGHEP_L4#L1",
+   "kc": "TH_04_HH_DL_VE_LAPGHEP_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Ghép hình chồng mép hoặc để hở",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_VE_LAPGHEP_L4#L2",
+   "kc": "TH_04_HH_DL_VE_LAPGHEP_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đo vẽ lệch đơn vị",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_BAITOAN_HH_L4#L1",
+   "kc": "TH_04_HH_DL_BAITOAN_HH_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhận dạng hình theo dáng thay vì theo đặc điểm cạnh và góc",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Nhận dạng hình theo dáng và hướng đặt thay vì đặc điểm.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_KL_YEN_TA_TAN#L1",
+   "kc": "TH_04_HH_DL_KL_YEN_TA_TAN",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi 1 tạ = 10 kg",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02",
+    "S20"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị; nguồn có ví dụ lít–mililít.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_KL_YEN_TA_TAN#L2",
+   "kc": "TH_04_HH_DL_KL_YEN_TA_TAN",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đổi 1 tấn = 100 kg",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02",
+    "S20"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị; nguồn có ví dụ lít–mililít.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_DT_DM2_M2_MM2#L1",
+   "kc": "TH_04_HH_DL_DT_DM2_M2_MM2",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi 1 dm² = 10 cm²",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12",
+    "S02"
+   ],
+   "can_cu": "Chưa hiểu thứ nguyên của đơn vị diện tích, thể tích; nhầm quan hệ đơn vị.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_TG_GIAY_THEKI#L1",
+   "kc": "TH_04_HH_DL_TG_GIAY_THEKI",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho năm 2026 thuộc thế kỉ XX",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_TG_GIAY_THEKI#L2",
+   "kc": "TH_04_HH_DL_TG_GIAY_THEKI",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đổi 1 phút = 100 giây",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20"
+   ],
+   "can_cu": "Cùng họ tính thời gian theo hệ 10.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_DOGOC_DO#L1",
+   "kc": "TH_04_HH_DL_DOGOC_DO",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho số đo góc phụ thuộc độ dài cạnh",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S18",
+    "S17"
+   ],
+   "can_cu": "Cho rằng cạnh dài hơn hoặc khoảng trống rộng hơn thì góc lớn hơn.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_DUNGCU_L4#L1",
+   "kc": "TH_04_HH_DL_DUNGCU_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đọc sai vạch chia khi mỗi vạch không là 1 đơn vị",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S08",
+    "S21"
+   ],
+   "can_cu": "Cùng họ lỗi đọc vạch chia, thang đo.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_THUOC_DOGOC#L1",
+   "kc": "TH_04_HH_DL_THUOC_DOGOC",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đọc nhầm vòng số (60° thành 120°)",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S18"
+   ],
+   "can_cu": "Đặt thước đo góc lệch đỉnh hoặc đọc nhầm thang số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_THUOC_DOGOC#L2",
+   "kc": "TH_04_HH_DL_THUOC_DOGOC",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Không đặt tâm thước trùng đỉnh góc",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S18"
+   ],
+   "can_cu": "Đặt thước đo góc lệch đỉnh hoặc đọc nhầm thang số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_DOIDONVI_DODAI_L4#L1",
+   "kc": "TH_04_HH_DL_DOIDONVI_DODAI_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi sai số chữ số 0",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20",
+    "S02"
+   ],
+   "can_cu": "Đổi đơn vị sai giá trị hàng nên kết quả lệch 10 lần.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_DOIDONVI_DODAI_L4#L2",
+   "kc": "TH_04_HH_DL_DOIDONVI_DODAI_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đổi sai chiều, nhân thay vì chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20",
+    "S02"
+   ],
+   "can_cu": "Đổi đơn vị sai giá trị hàng nên kết quả lệch 10 lần.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_DOIDONVI_DT_L4#L1",
+   "kc": "TH_04_HH_DL_DOIDONVI_DT_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi diện tích như độ dài (gấp 10 thay vì gấp 100)",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12",
+    "S02"
+   ],
+   "can_cu": "Chưa hiểu thứ nguyên của đơn vị diện tích, thể tích; nhầm quan hệ đơn vị.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_DOIDONVI_KL_L4#L1",
+   "kc": "TH_04_HH_DL_DOIDONVI_KL_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi sai bậc giữa yến, tạ, tấn",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02",
+    "S20"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị; nguồn có ví dụ lít–mililít.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_DOIDONVI_DUNGTICH_L4#L1",
+   "kc": "TH_04_HH_DL_DOIDONVI_DUNGTICH_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cộng l với ml mà không đổi",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị khi tính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_DOIDONVI_TG_L4#L1",
+   "kc": "TH_04_HH_DL_DOIDONVI_TG_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi giờ, phút, giây theo hệ 10",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20"
+   ],
+   "can_cu": "Cùng họ tính thời gian theo hệ 10.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_DOIDONVI_TIEN_L4#L1",
+   "kc": "TH_04_HH_DL_DOIDONVI_TIEN_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Tính tiền trả lại sai",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_DOIDONVI_TIEN_L4#L2",
+   "kc": "TH_04_HH_DL_DOIDONVI_TIEN_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Quên đơn vị đồng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_UOCLUONG_L4#L1",
+   "kc": "TH_04_HH_DL_UOCLUONG_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Chọn sai đơn vị nên ước lượng xa thực tế",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_BAITOAN_DOLUONG_L4#L1",
+   "kc": "TH_04_HH_DL_BAITOAN_DOLUONG_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Không đổi về cùng đơn vị trước khi tính",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị khi tính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_BAITOAN_DOLUONG_L4#L2",
+   "kc": "TH_04_HH_DL_BAITOAN_DOLUONG_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Quên đơn vị trong đáp số",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_04_HH_DL_VUONGGOC#L1",
+   "kc": "TH_04_HH_DL_VUONGGOC",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho hai đường cắt nhau là vuông góc",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S27",
+    "S09"
+   ],
+   "can_cu": "Cùng họ khó nhận quan hệ đường thẳng khi đặt xiên.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_VUONGGOC#L2",
+   "kc": "TH_04_HH_DL_VUONGGOC",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Không nhận khi hình xoay nghiêng",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S27",
+    "S09"
+   ],
+   "can_cu": "Cùng họ khó nhận quan hệ đường thẳng khi đặt xiên.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_SONGSONG#L1",
+   "kc": "TH_04_HH_DL_SONGSONG",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Cho hai đoạn ngắn không cắt nhau là song song",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S27"
+   ],
+   "can_cu": "Trẻ nhận nhầm cặp đường không song song và vẽ lệch vẫn cho là song song.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_SONGSONG#L2",
+   "kc": "TH_04_HH_DL_SONGSONG",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm song song với vuông góc",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_VE_VUONGGOC#L1",
+   "kc": "TH_04_HH_DL_VE_VUONGGOC",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đặt êke lệch đường thẳng cho trước",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S18",
+    "S16"
+   ],
+   "can_cu": "Cùng họ đặt dụng cụ lệch đỉnh, lệch cạnh.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_VE_SONGSONG#L1",
+   "kc": "TH_04_HH_DL_VE_SONGSONG",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Vẽ bằng mắt, không dùng êke",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S27"
+   ],
+   "can_cu": "Trẻ nhận nhầm cặp đường không song song và vẽ lệch vẫn cho là song song.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_HINHBINHHANH#L1",
+   "kc": "TH_04_HH_DL_HINHBINHHANH",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Không coi hình chữ nhật là hình bình hành",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Cùng họ không thấy hình đặc biệt vẫn thuộc họ hình rộng hơn.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_HINHBINHHANH#L2",
+   "kc": "TH_04_HH_DL_HINHBINHHANH",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhận hình theo dáng nghiêng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Nhận dạng hình theo dáng và hướng đặt thay vì đặc điểm.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_HINHTHOI#L1",
+   "kc": "TH_04_HH_DL_HINHTHOI",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Không coi hình vuông là hình thoi",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Cùng họ không thấy hình đặc biệt vẫn thuộc họ hình rộng hơn.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_HINHTHOI#L2",
+   "kc": "TH_04_HH_DL_HINHTHOI",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm hình thoi với hình bình hành",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_TK_XS_DAYSL_NHANBIET#L1",
+   "kc": "TH_04_TK_XS_DAYSL_NHANBIET",
+   "lop": 4,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Bỏ sót số liệu trong dãy",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_TK_XS_DAYSL_SAPXEP#L1",
+   "kc": "TH_04_TK_XS_DAYSL_SAPXEP",
+   "lop": 4,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Sắp theo sai tiêu chí",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_TK_XS_DAYSL_SAPXEP#L2",
+   "kc": "TH_04_TK_XS_DAYSL_SAPXEP",
+   "lop": 4,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L2",
+   "loi": "Sắp ngược chiều",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_TK_XS_BDCOT_DOC#L1",
+   "kc": "TH_04_TK_XS_BDCOT_DOC",
+   "lop": 4,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Đọc chiều cao cột sai khi mỗi vạch không là 1 đơn vị",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S21"
+   ],
+   "can_cu": "Lỗi đọc thang chia của biểu đồ (Pereira-Mendoza & Mellor 1991, dẫn trong nguồn).",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_TK_XS_BDCOT_SAPXEP#L1",
+   "kc": "TH_04_TK_XS_BDCOT_SAPXEP",
+   "lop": 4,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Gán số liệu nhầm cột",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_TK_XS_BDCOT_NHANXET#L1",
+   "kc": "TH_04_TK_XS_BDCOT_NHANXET",
+   "lop": 4,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Nhận xét không dựa vào số liệu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S21"
+   ],
+   "can_cu": "Rút kết luận theo kinh nghiệm riêng thay vì số liệu.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_TK_XS_BDCOT_TRUNGBINH#L1",
+   "kc": "TH_04_TK_XS_BDCOT_TRUNGBINH",
+   "lop": 4,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Cộng xong quên chia cho số cột",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S23"
+   ],
+   "can_cu": "Nguồn ghi nhận học sinh hiểu sai khái niệm trung bình; chưa mô tả đúng lỗi quên chia.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_TK_XS_BDCOT_QUYLUAT#L1",
+   "kc": "TH_04_TK_XS_BDCOT_QUYLUAT",
+   "lop": 4,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Kết luận quy luật từ một cột",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S21"
+   ],
+   "can_cu": "Cùng họ kết luận không dựa đủ số liệu.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_TK_XS_BDCOT_GIAIVD#L1",
+   "kc": "TH_04_TK_XS_BDCOT_GIAIVD",
+   "lop": 4,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Lấy số liệu ở sai cột",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_TK_XS_XS_KIEMDEM#L1",
+   "kc": "TH_04_TK_XS_XS_KIEMDEM",
+   "lop": 4,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Ghi sót hoặc ghi trùng lần xảy ra",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S26"
+   ],
+   "can_cu": "Cùng họ lỗi đếm lặp, bỏ sót khi đếm đồ vật; nguồn nói về đếm đồ vật, chưa nói về kiểm đếm số liệu.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_BAITOAN_3BUOCTINH#L1",
+   "kc": "TH_04_SO_BAITOAN_3BUOCTINH",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Dừng ở kết quả trung gian",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_SO_BAITOAN_3BUOCTINH#L2",
+   "kc": "TH_04_SO_BAITOAN_3BUOCTINH",
+   "lop": 4,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chọn phép tính theo từ khoá",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S15"
+   ],
+   "can_cu": "Chọn phép tính theo từ khoá gây sai khi từ khoá đánh lừa hoặc bài nhiều bước.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_TINHTOAN_TIEN_L4#L1",
+   "kc": "TH_04_HH_DL_TINHTOAN_TIEN_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Tính tiền trả lại sai",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_04_HH_DL_TINHTOAN_TIEN_L4#L2",
+   "kc": "TH_04_HH_DL_TINHTOAN_TIEN_L4",
+   "lop": 4,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Quên đơn vị đồng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_STN_ONTAP_DOCVIET#L1",
+   "kc": "TH_05_SO_STN_ONTAP_DOCVIET",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đọc sai lớp triệu, lớp nghìn",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nguồn Việt Nam ghi nhận học sinh tiểu học đọc sai số (khoảng 25%); chưa tách riêng kiểu lỗi này.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_STN_ONTAP_DOCVIET#L2",
+   "kc": "TH_05_SO_STN_ONTAP_DOCVIET",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "So sánh từ hàng đơn vị",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STN_ONTAP_4PHEPTINH#L1",
+   "kc": "TH_05_SO_STN_ONTAP_4PHEPTINH",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Tính từ trái sang phải bất kể nhân chia",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S20",
+    "S02"
+   ],
+   "can_cu": "Tính từ trái sang phải bỏ qua thứ tự thực hiện.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_STN_ONTAP_4PHEPTINH#L2",
+   "kc": "TH_05_SO_STN_ONTAP_4PHEPTINH",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Bỏ chữ số 0 trong thương",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STN_ONTAP_UOCLUONG#L1",
+   "kc": "TH_05_SO_STN_ONTAP_UOCLUONG",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Làm tròn sai hàng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_BAITOAN_4BUOC#L1",
+   "kc": "TH_05_SO_BAITOAN_4BUOC",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Dừng ở kết quả trung gian",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_BAITOAN_4BUOC#L2",
+   "kc": "TH_05_SO_BAITOAN_4BUOC",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Làm các bước sai thứ tự",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_PS_ONTAP_RUTGON#L1",
+   "kc": "TH_05_SO_PS_ONTAP_RUTGON",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Dừng khi chưa tối giản",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_PS_ONTAP_RUTGON#L2",
+   "kc": "TH_05_SO_PS_ONTAP_RUTGON",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chia tử và mẫu cho hai số khác nhau",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_PS_ONTAP_QUYDONG_SS#L1",
+   "kc": "TH_05_SO_PS_ONTAP_QUYDONG_SS",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Cho phân số có mẫu lớn hơn là lớn hơn",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S11",
+    "S01",
+    "S10"
+   ],
+   "can_cu": "Mẫu lớn hơn thì cho phân số lớn hơn (thiên lệch số tự nhiên).",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_PS_ONTAP_QUYDONG_SS#L2",
+   "kc": "TH_05_SO_PS_ONTAP_QUYDONG_SS",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Quy đồng giữ nguyên tử",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_PS_CONGTRU_TICH_MS#L1",
+   "kc": "TH_05_SO_PS_CONGTRU_TICH_MS",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Nhân hai mẫu nhưng giữ nguyên tử",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_PS_CONGTRU_TICH_MS#L2",
+   "kc": "TH_05_SO_PS_CONGTRU_TICH_MS",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Cộng tử với tử, mẫu với mẫu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01",
+    "S11",
+    "S05"
+   ],
+   "can_cu": "Cộng trừ riêng tử với tử, mẫu với mẫu.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_PS_THAPPHAN#L1",
+   "kc": "TH_05_SO_PS_THAPPHAN",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Không nhận 25/100 là phân số thập phân",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_PS_THAPPHAN#L2",
+   "kc": "TH_05_SO_PS_THAPPHAN",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Viết hỗn số sai phần nguyên",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Nguồn liệt kê lỗi đổi hỗn số.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_BAITOAN_PS_L5#L1",
+   "kc": "TH_05_SO_BAITOAN_PS_L5",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Tìm phân số của một số bằng phép chia",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Tìm phân số của một số chỉ biết chia.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_PS_CONG_L5#L1",
+   "kc": "TH_05_SO_PS_CONG_L5",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Cộng tử với tử, mẫu với mẫu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01",
+    "S11",
+    "S05"
+   ],
+   "can_cu": "Cộng trừ riêng tử với tử, mẫu với mẫu.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_PS_TRU_L5#L1",
+   "kc": "TH_05_SO_PS_TRU_L5",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Trừ tử với tử, mẫu với mẫu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01",
+    "S11",
+    "S05"
+   ],
+   "can_cu": "Cộng trừ riêng tử với tử, mẫu với mẫu.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_PS_NHAN_L5#L1",
+   "kc": "TH_05_SO_PS_NHAN_L5",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Quy đồng rồi nhân tử, giữ nguyên mẫu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S01"
+   ],
+   "can_cu": "Mang quy tắc cộng (quy đồng) sang phép nhân phân số.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_PS_CHIA_L5#L1",
+   "kc": "TH_05_SO_PS_CHIA_L5",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đảo ngược nhầm phân số bị chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Cùng họ lỗi đảo phân số khi chia.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_DOCVIET#L1",
+   "kc": "TH_05_SO_STP_DOCVIET",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đọc 3,05 thành \"ba phẩy năm\"",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nguồn Việt Nam ghi nhận học sinh tiểu học đọc sai số (khoảng 25%); chưa tách riêng kiểu lỗi này.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_STP_DOCVIET#L2",
+   "kc": "TH_05_SO_STP_DOCVIET",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Viết \"hai phẩy không bảy\" thành 2,7",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nguồn Việt Nam ghi nhận học sinh tiểu học đọc sai số (khoảng 25%); chưa tách riêng kiểu lỗi này.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_STP_CAUTAO#L1",
+   "kc": "TH_05_SO_STP_CAUTAO",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Gọi hàng phần mười là hàng chục",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_CAUTAO#L2",
+   "kc": "TH_05_SO_STP_CAUTAO",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Cho chữ số càng xa dấu phẩy càng lớn",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S06"
+   ],
+   "can_cu": "Cùng họ tư duy số tự nhiên với số thập phân.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_DOLUONG#L1",
+   "kc": "TH_05_SO_STP_DOLUONG",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết 2 m 5 cm thành 2,5 m",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_SOSANH#L1",
+   "kc": "TH_05_SO_STP_SOSANH",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Cho số nhiều chữ số thập phân hơn là lớn hơn (2,15 > 2,5)",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S06"
+   ],
+   "can_cu": "Kiểu \"dài hơn là lớn hơn\", gốc tư duy số tự nhiên.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_SOSANH#L2",
+   "kc": "TH_05_SO_STP_SOSANH",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "So sánh phần thập phân như số tự nhiên",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S06"
+   ],
+   "can_cu": "Kiểu \"dài hơn là lớn hơn\", gốc tư duy số tự nhiên.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_SAPXEP#L1",
+   "kc": "TH_05_SO_STP_SAPXEP",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Sắp theo độ dài phần thập phân",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S06"
+   ],
+   "can_cu": "Kiểu \"dài hơn là lớn hơn\", gốc tư duy số tự nhiên.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_LAMTRON#L1",
+   "kc": "TH_05_SO_STP_LAMTRON",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Làm tròn sai hàng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_LAMTRON#L2",
+   "kc": "TH_05_SO_STP_LAMTRON",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Chữ số 5 thì làm tròn xuống",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_NHAN#L1",
+   "kc": "TH_05_SO_STP_NHAN",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đặt dấu phẩy theo một thừa số, không đếm tổng chữ số thập phân",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Không đếm tổng chữ số thập phân khi nhân chia.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_NHAN#L2",
+   "kc": "TH_05_SO_STP_NHAN",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Thẳng hàng dấu phẩy như phép cộng",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Cùng họ lỗi đặt dấu phẩy khi nhân chia số thập phân.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_CHIA#L1",
+   "kc": "TH_05_SO_STP_CHIA",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Dời dấu phẩy ở số chia mà quên dời ở số bị chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Cùng họ lỗi đặt dấu phẩy khi nhân chia số thập phân.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_CHIA#L2",
+   "kc": "TH_05_SO_STP_CHIA",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Đặt dấu phẩy sai trong thương",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Không đếm tổng chữ số thập phân khi nhân chia.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_TINHCHAT#L1",
+   "kc": "TH_05_SO_STP_TINHCHAT",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Áp tính chất giao hoán cho phép trừ, phép chia",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_NHAMNHAN_10#L1",
+   "kc": "TH_05_SO_STP_NHAMNHAN_10",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Thêm chữ số 0 vào cuối thay vì dời dấu phẩy",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S06"
+   ],
+   "can_cu": "Cùng họ đem tư duy số tự nhiên sang số thập phân.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_NHAMNHAN_10#L2",
+   "kc": "TH_05_SO_STP_NHAMNHAN_10",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Dời dấu phẩy sai chiều",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Cùng họ lỗi đặt dấu phẩy khi nhân chia số thập phân.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_NHAMCHIA_10#L1",
+   "kc": "TH_05_SO_STP_NHAMCHIA_10",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Dời dấu phẩy sai chiều",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Cùng họ lỗi đặt dấu phẩy khi nhân chia số thập phân.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_NHAMCHIA_10#L2",
+   "kc": "TH_05_SO_STP_NHAMCHIA_10",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Dời sai số chữ số",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Cùng họ lỗi đặt dấu phẩy khi nhân chia số thập phân.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_BAITOAN_STP#L1",
+   "kc": "TH_05_SO_BAITOAN_STP",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đặt dấu phẩy sai trong đáp số",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Không đếm tổng chữ số thập phân khi nhân chia.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_BAITOAN_STP#L2",
+   "kc": "TH_05_SO_BAITOAN_STP",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Quên đơn vị",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Học sinh bỏ đơn vị khi tính và trả lời.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_STP_CONG#L1",
+   "kc": "TH_05_SO_STP_CONG",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Đặt tính thẳng lề phải thay vì thẳng dấu phẩy",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Không thẳng dấu phẩy khi cộng trừ số thập phân.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_TRU#L1",
+   "kc": "TH_05_SO_STP_TRU",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Không viết thêm chữ số 0 khi phần thập phân ngắn hơn",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Cùng họ lỗi đặt tính cộng trừ số thập phân.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_STP_TRU#L2",
+   "kc": "TH_05_SO_STP_TRU",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Đặt tính lệch dấu phẩy",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S05"
+   ],
+   "can_cu": "Không thẳng dấu phẩy khi cộng trừ số thập phân.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_TS_PHANTRAM_KHAINIEM#L1",
+   "kc": "TH_05_SO_TS_PHANTRAM_KHAINIEM",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Viết tỉ số ngược thứ tự",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_TS_PHANTRAM_KHAINIEM#L2",
+   "kc": "TH_05_SO_TS_PHANTRAM_KHAINIEM",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Đổi 1/4 thành 4%",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S03"
+   ],
+   "can_cu": "Nguồn ghi nhận học sinh dùng dấu % sai.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_BAITOAN_TONG_HIEU_TI#L1",
+   "kc": "TH_05_SO_BAITOAN_TONG_HIEU_TI",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Lấy tổng chia cho tỉ số",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_BAITOAN_TONG_HIEU_TI#L2",
+   "kc": "TH_05_SO_BAITOAN_TONG_HIEU_TI",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Quên cộng số phần",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_TI_LE_BANDO#L1",
+   "kc": "TH_05_SO_TI_LE_BANDO",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Chia thay vì nhân với tỉ lệ",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_TI_LE_BANDO#L2",
+   "kc": "TH_05_SO_TI_LE_BANDO",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Quên đổi đơn vị",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị khi tính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_SO_MTCT#L1",
+   "kc": "TH_05_SO_MTCT",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L1",
+   "loi": "Bấm phím sai thứ tự",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_SO_MTCT#L2",
+   "kc": "TH_05_SO_MTCT",
+   "lop": 5,
+   "mach": "Số và phép tính",
+   "ma_loi": "L2",
+   "loi": "Không kiểm tra lại bằng ước lượng",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_HINHTHANG_TRON_TG#L1",
+   "kc": "TH_05_HH_DL_HINHTHANG_TRON_TG",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Không nhận hình thang khi xoay nghiêng",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Nhận dạng hình theo dáng và hướng đặt thay vì đặc điểm.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_HINHTHANG_TRON_TG#L2",
+   "kc": "TH_05_HH_DL_HINHTHANG_TRON_TG",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm tam giác tù với tam giác nhọn",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_HINHKHAITRIEN#L1",
+   "kc": "TH_05_HH_DL_HINHKHAITRIEN",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Chọn hình khai triển có hai mặt chồng lên nhau",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_VE_THANG_BHANH_THOI#L1",
+   "kc": "TH_05_HH_DL_VE_THANG_BHANH_THOI",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Vẽ cạnh đối không song song",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S27"
+   ],
+   "can_cu": "Cùng họ vẽ lệch vẫn cho là song song.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_VE_DUONGCAO_TG#L1",
+   "kc": "TH_05_HH_DL_VE_DUONGCAO_TG",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Vẽ đường cao không vuông góc với đáy",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_VE_DUONGCAO_TG#L2",
+   "kc": "TH_05_HH_DL_VE_DUONGCAO_TG",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Không kéo dài đáy khi đường cao nằm ngoài",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_VE_DUONGTRON_BK#L1",
+   "kc": "TH_05_HH_DL_VE_DUONGTRON_BK",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Mở compa bằng đường kính thay vì bán kính",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S03"
+   ],
+   "can_cu": "Cùng họ nhầm đường kính với bán kính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_HH_DL_BAITOAN_HH_L5#L1",
+   "kc": "TH_05_HH_DL_BAITOAN_HH_L5",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhận dạng hình theo dáng thay vì theo đặc điểm",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S09"
+   ],
+   "can_cu": "Nhận dạng hình theo dáng và hướng đặt thay vì đặc điểm.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_DT_KM2_HA#L1",
+   "kc": "TH_05_HH_DL_DT_KM2_HA",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi 1 ha = 1000 m²",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12",
+    "S02"
+   ],
+   "can_cu": "Chưa hiểu thứ nguyên của đơn vị diện tích, thể tích; nhầm quan hệ đơn vị.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_HH_DL_DT_KM2_HA#L2",
+   "kc": "TH_05_HH_DL_DT_KM2_HA",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Đổi 1 km² = 1000 m²",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12",
+    "S02"
+   ],
+   "can_cu": "Chưa hiểu thứ nguyên của đơn vị diện tích, thể tích; nhầm quan hệ đơn vị.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_HH_DL_THETICH_KHAINIEM#L1",
+   "kc": "TH_05_HH_DL_THETICH_KHAINIEM",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhầm thể tích với diện tích",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S28"
+   ],
+   "can_cu": "Nguồn ghi nhận học sinh lẫn thể tích với dung tích và đơn vị đo.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_THETICH_KHAINIEM#L2",
+   "kc": "TH_05_HH_DL_THETICH_KHAINIEM",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Cho vật cao hơn là có thể tích lớn hơn",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S22"
+   ],
+   "can_cu": "Cùng họ phán đoán theo một chiều nhìn thấy (chưa bảo toàn).",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_TV_CM3_DM3_M3#L1",
+   "kc": "TH_05_HH_DL_TV_CM3_DM3_M3",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi 1 dm³ = 10 cm³",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12",
+    "S02"
+   ],
+   "can_cu": "Chưa hiểu thứ nguyên của đơn vị diện tích, thể tích; nhầm quan hệ đơn vị.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_HH_DL_VANTOC_KMH_MS#L1",
+   "kc": "TH_05_HH_DL_VANTOC_KMH_MS",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Lấy thời gian chia quãng đường",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_VANTOC_KMH_MS#L2",
+   "kc": "TH_05_HH_DL_VANTOC_KMH_MS",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm km/giờ với km",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_DUNGCU_L5#L1",
+   "kc": "TH_05_HH_DL_DUNGCU_L5",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đọc sai vạch chia",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S08",
+    "S21"
+   ],
+   "can_cu": "Cùng họ lỗi đọc vạch chia, thang đo.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_DOIDONVI_TV_TG#L1",
+   "kc": "TH_05_HH_DL_DOIDONVI_TV_TG",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Đổi thể tích gấp 10 thay vì gấp 1000",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12",
+    "S02"
+   ],
+   "can_cu": "Chưa hiểu thứ nguyên của đơn vị diện tích, thể tích; nhầm quan hệ đơn vị.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_HH_DL_DT_TAMGIAC_THANG#L1",
+   "kc": "TH_05_HH_DL_DT_TAMGIAC_THANG",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Quên chia 2",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_DT_TAMGIAC_THANG#L2",
+   "kc": "TH_05_HH_DL_DT_TAMGIAC_THANG",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Dùng cạnh bên thay cho chiều cao",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_CHUVI_DT_TRON#L1",
+   "kc": "TH_05_HH_DL_CHUVI_DT_TRON",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Nhầm bán kính với đường kính",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S03"
+   ],
+   "can_cu": "Nhầm đường kính với bán kính (học sinh lớp 6).",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_HH_DL_CHUVI_DT_TRON#L2",
+   "kc": "TH_05_HH_DL_CHUVI_DT_TRON",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Lẫn công thức chu vi và diện tích",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S12"
+   ],
+   "can_cu": "Lẫn diện tích với chu vi.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_DT_TV_HOPCN_LP#L1",
+   "kc": "TH_05_HH_DL_DT_TV_HOPCN_LP",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Tính diện tích toàn phần chỉ với 4 mặt",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_DT_TV_HOPCN_LP#L2",
+   "kc": "TH_05_HH_DL_DT_TV_HOPCN_LP",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Nhầm đơn vị m² với m³",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S12"
+   ],
+   "can_cu": "Cùng họ chưa hiểu chu vi là độ dài, diện tích là đơn vị vuông.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_UOCLUONG_TV#L1",
+   "kc": "TH_05_HH_DL_UOCLUONG_TV",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Chọn sai đơn vị nên ước lượng xa thực tế",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_BAITOAN_TV_TG_DT#L1",
+   "kc": "TH_05_HH_DL_BAITOAN_TV_TG_DT",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Không đổi về cùng đơn vị trước khi tính",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S02"
+   ],
+   "can_cu": "Nhầm quan hệ giữa các đơn vị khi tính.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_HH_DL_BAITOAN_CHUYENDONG#L1",
+   "kc": "TH_05_HH_DL_BAITOAN_CHUYENDONG",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L1",
+   "loi": "Không đổi giờ phút ra giờ",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S20"
+   ],
+   "can_cu": "Cùng họ tính thời gian theo hệ 10.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_HH_DL_BAITOAN_CHUYENDONG#L2",
+   "kc": "TH_05_HH_DL_BAITOAN_CHUYENDONG",
+   "lop": 5,
+   "mach": "Hình học và đo lường",
+   "ma_loi": "L2",
+   "loi": "Cộng vận tốc khi hai vật đi cùng chiều",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_TK_XS_TKE_THUTHAP_L5#L1",
+   "kc": "TH_05_TK_XS_TKE_THUTHAP_L5",
+   "lop": 5,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Phân loại trùng nhóm",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_TK_XS_TKE_THUTHAP_L5#L2",
+   "kc": "TH_05_TK_XS_TKE_THUTHAP_L5",
+   "lop": 5,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L2",
+   "loi": "Ghi sót số liệu",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_TK_XS_BDQUAT_DOC#L1",
+   "kc": "TH_05_TK_XS_BDQUAT_DOC",
+   "lop": 5,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Đọc theo cảm giác to nhỏ thay vì số phần trăm",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_TK_XS_BDQUAT_DOC#L2",
+   "kc": "TH_05_TK_XS_BDQUAT_DOC",
+   "lop": 5,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L2",
+   "loi": "Không kiểm tổng 100%",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_TK_XS_BDQUAT_SAPXEP#L1",
+   "kc": "TH_05_TK_XS_BDQUAT_SAPXEP",
+   "lop": 5,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Gán số liệu nhầm phần",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_TK_XS_TKE_CHONBIEUDIEN#L1",
+   "kc": "TH_05_TK_XS_TKE_CHONBIEUDIEN",
+   "lop": 5,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Dùng biểu đồ quạt cho số liệu theo thời gian",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_TK_XS_BDQUAT_NHANXET#L1",
+   "kc": "TH_05_TK_XS_BDQUAT_NHANXET",
+   "lop": 5,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Nhận xét không dựa vào số liệu",
+   "trang_thai": "co_nguon",
+   "nguon": [
+    "S21"
+   ],
+   "can_cu": "Rút kết luận theo kinh nghiệm riêng thay vì số liệu.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_TK_XS_BDQUAT_QUYLUAT#L1",
+   "kc": "TH_05_TK_XS_BDQUAT_QUYLUAT",
+   "lop": 5,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Kết luận quy luật từ một phần",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S21"
+   ],
+   "can_cu": "Cùng họ kết luận không dựa đủ số liệu.",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_TK_XS_BDQUAT_GIAIVD#L1",
+   "kc": "TH_05_TK_XS_BDQUAT_GIAIVD",
+   "lop": 5,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Tính số lượng từ phần trăm sai",
+   "trang_thai": "nguon_gan",
+   "nguon": [
+    "S03"
+   ],
+   "can_cu": "Nhầm bài tìm phần trăm của một số với bài tìm số khi biết phần trăm.",
+   "nguon_viet_nam": true
+  },
+  {
+   "id": "TH_05_TK_XS_TKE_LIENHE#L1",
+   "kc": "TH_05_TK_XS_TKE_LIENHE",
+   "lop": 5,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Không nhận ra số liệu đã học ở môn khác",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  },
+  {
+   "id": "TH_05_TK_XS_XS_TISO#L1",
+   "kc": "TH_05_TK_XS_XS_TISO",
+   "lop": 5,
+   "mach": "Thống kê và xác suất",
+   "ma_loi": "L1",
+   "loi": "Viết tỉ số ngược (tổng số lần trên số lần xảy ra)",
+   "trang_thai": "chua_co_nguon",
+   "nguon": [],
+   "can_cu": "",
+   "nguon_viet_nam": false
+  }
+ ],
+ "de_xuat_them": [
+  {
+   "kc": "TH_05_SO_PS_ONTAP_QUYDONG_SS",
+   "loi": "Cho rằng giữa hai phân số cùng mẫu liền nhau (2/5 và 4/5) chỉ có một phân số",
+   "nguon": [
+    "S01"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_04_SO_PS_CHIA",
+   "loi": "Chia phân số bằng cách chia riêng tử cho tử, mẫu cho mẫu",
+   "nguon": [
+    "S01"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_04_SO_PS_TINHCHAT",
+   "loi": "Cho rằng hai phân số bằng nhau thì phải cùng mẫu số",
+   "nguon": [
+    "S11"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_01_HH_DL_DODAI_THUOC_CM",
+   "loi": "Vật không đặt ở vạch 0 nhưng chỉ đọc số ở đầu cuối của vật",
+   "nguon": [
+    "S08"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_01_SO_DEMVIET_20",
+   "loi": "Bỏ số khi đọc dãy số (hay bỏ 13, 15)",
+   "nguon": [
+    "S26"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_03_SO_BTSO_KHAINIEM",
+   "loi": "Hiểu dấu bằng là \"ra kết quả\", điền sai bài dạng 3 + 4 = □ + 5",
+   "nguon": [
+    "S13"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_05_SO_TS_PHANTRAM_KHAINIEM",
+   "loi": "Gắn dấu % vào kết quả như một đơn vị (viết 0,505% thay cho 50,5%)",
+   "nguon": [
+    "S03"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_05_SO_TS_PHANTRAM_KHAINIEM",
+   "loi": "Nhầm bài tìm phần trăm của một số với bài tìm một số khi biết phần trăm của nó",
+   "nguon": [
+    "S03"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_05_HH_DL_TV_CM3_DM3_M3",
+   "loi": "Không nối 1 ml với 1 cm³; cho rằng đơn vị khối chỉ đo được khi xếp vừa khít khối lập phương",
+   "nguon": [
+    "S28"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_03_TK_XS_XS_TUNGTHINGHIEM",
+   "loi": "Cho rằng dãy kết quả \"trông ngẫu nhiên\" dễ xảy ra hơn dãy đều đặn",
+   "nguon": [
+    "S14"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_03_HH_DL_DOCGIO_PHUT",
+   "loi": "Lúng túng vì 0 phút và 60 phút cùng một vị trí kim phút",
+   "nguon": [
+    "S29"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_04_HH_DL_DOIDONVI_TG_L4",
+   "loi": "Viết giờ theo cách 12 giờ khi đề yêu cầu cách 24 giờ (giờ chiều)",
+   "nguon": [
+    "S20"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  },
+  {
+   "kc": "TH_04_HH_DL_SONGSONG",
+   "loi": "Nhận nhầm hai đường xiên gần song song là song song",
+   "nguon": [
+    "S27"
+   ],
+   "ly_do": "Nguồn mô tả lỗi này nhưng danh mục chưa có; chờ giáo viên quyết định có thêm hay không."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "video_id": "TH_04_SO_PS_RUTGON_L4__L1",
+ "kc": "TH_04_SO_PS_RUTGON_L4",
+ "lop": 4,
+ "loai": "loi",
+ "ma_loi": "L1",
+ "ten_loi": "Chia tử và mẫu cho hai số khác nhau",
+ "khuon": "video_loi",
+ "tieu_de": "Lỗi hay gặp: Chia tử và mẫu cho hai số khác nhau",
+ "yccd": "Thực hiện được việc rút gọn phân số trong những trường hợp đơn giản.",
+ "muc_tieu": "Học sinh nhận ra và tránh lỗi \"Chia tử và mẫu cho hai số khác nhau\".",
+ "nguon_loi": "Nháp AI, chờ giáo viên duyệt",
+ "giong": {
+  "voice_id": "558B1EcdabtcSdleer40",
+  "model": "eleven_v4"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "nhip": "thay_loi",
+   "loi_doc": "Tũn rút gọn sáu phần chín: chia tử số cho hai được ba, chia mẫu số cho ba được ba. Tũn viết ba phần ba.",
+   "hinh": "Tũn viết 6/9 → 3/3 với \":2\" ở tử và \":3\" ở mẫu, cười đắc ý.",
+   "chu": "6/9 thành 3/3 ?",
+   "vat": {},
+   "lang_s": 0
+  },
+  {
+   "id": 2,
+   "nhip": "kiem_hinh",
+   "loi_doc": "Ba phần ba là cả chiếc bánh. Mà sáu phần chín thì chưa tới cả chiếc bánh. Hai kết quả không bằng nhau.",
+   "hinh": "Hai bánh cạnh nhau: bánh 9 phần sáng 6 phần, bánh 3 phần sáng cả 3. Rõ ràng khác nhau.",
+   "chu": "6/9 chưa tới cả bánh",
+   "vat": {
+    "phan": 9,
+    "to_mau": 6
+   },
+   "lang_s": 0
+  },
+  {
+   "id": 3,
+   "nhip": "cach_dung",
+   "loi_doc": "Phải chia cả tử số và mẫu số cho cùng một số. Sáu và chín cùng chia hết cho ba: được hai phần ba.",
+   "hinh": "Thẻ 6/9 → 2/3 với \":3\" ở cả tử và mẫu. Bánh 9 phần gom từng nhóm 3 thành 3 phần, 2 phần sáng.",
+   "chu": "6/9 = 2/3 (cùng chia cho 3)",
+   "vat": {
+    "phan": 3,
+    "to_mau": 2
+   },
+   "lang_s": 0
+  },
+  {
+   "id": 4,
+   "nhip": "cau_hoi",
+   "loi_doc": "Nhớ nhé: cùng một số chia cả trên lẫn dưới. Đố con: rút gọn tám phần mười hai được phân số tối giản nào?",
+   "hinh": "Thẻ 8/12. Đồng hồ cát, đếm 3-2-1.",
+   "chu": "Cùng một số chia trên và dưới",
+   "vat": {},
+   "lang_s": 3
+  }
+ ],
+ "cau_hoi": {
+  "hoi": "Rút gọn tám phần mười hai được phân số tối giản nào?",
+  "lang_s": 3,
+  "dap_an": "2/3",
+  "giai": "Hai phần ba. Tám và mười hai cùng chia hết cho bốn: được hai phần ba.",
+  "phuong_an": [
+   {
+    "text": "2/3",
+    "ma_loi": null
+   },
+   {
+    "text": "4/4",
+    "ma_loi": "L1"
+   },
+   {
+    "text": "4/6",
+    "ma_loi": "L2"
+   }
+  ]
+ },
+ "chot": "Cùng một số chia trên và dưới"
+}
